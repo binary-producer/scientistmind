@@ -31,31 +31,31 @@ mode = einstein
 单模式：
 
 ```text
-python persona_agent.py "How can we improve the lifetime of perovskite solar cells?" --mode goodenough --save
+.\.venv\Scripts\python.exe phase5_persona_agent\persona_agent.py "How can we improve the lifetime of perovskite solar cells?" --mode goodenough --save
 ```
 
 自动选择模式：
 
 ```text
-python persona_agent.py "Why does this mRNA delivery platform repeatedly cause inflammation?" --save
+.\.venv\Scripts\python.exe phase5_persona_agent\persona_agent.py "Why does this mRNA delivery platform repeatedly cause inflammation?" --save
 ```
 
 只查看自动路由结果：
 
 ```text
-python auto_router.py "How can we improve the lifetime of perovskite solar cells?"
+.\.venv\Scripts\python.exe phase5_persona_agent\auto_router.py "How can we improve the lifetime of perovskite solar cells?"
 ```
 
 比较多个模式：
 
 ```text
-python compare_personas.py "How can we improve the lifetime of perovskite solar cells?" --save
+.\.venv\Scripts\python.exe phase5_persona_agent\compare_personas.py "How can we improve the lifetime of perovskite solar cells?" --save
 ```
 
 检查：
 
 ```text
-python evaluate_persona_agent.py
+.\.venv\Scripts\python.exe phase5_persona_agent\evaluate_persona_agent.py
 ```
 
 ## 当前实现

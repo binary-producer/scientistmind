@@ -46,7 +46,7 @@ ScientistMind Persona Agent
 ## 运行
 
 ```text
-python run_evaluation.py
+.\.venv\Scripts\python.exe phase6_evaluation\run_evaluation.py
 ```
 
 ## 说明

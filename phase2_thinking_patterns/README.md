@@ -77,7 +77,7 @@
 示例：
 
 ```text
-python select_pattern.py "How can we improve the lifetime of perovskite solar cells?"
+.\.venv\Scripts\python.exe phase2_thinking_patterns\select_pattern.py "How can we improve the lifetime of perovskite solar cells?"
 ```
 
 输出会给出推荐模式、匹配关键词、核心问题和动作链。

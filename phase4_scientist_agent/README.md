@@ -22,19 +22,19 @@ Research Problem
 ## 运行
 
 ```text
-python scientist_agent.py "How can we improve the lifetime of perovskite solar cells?"
+.\.venv\Scripts\python.exe phase4_scientist_agent\scientist_agent.py "How can we improve the lifetime of perovskite solar cells?"
 ```
 
 保存报告：
 
 ```text
-python scientist_agent.py "How can we improve the lifetime of perovskite solar cells?" --save
+.\.venv\Scripts\python.exe phase4_scientist_agent\scientist_agent.py "How can we improve the lifetime of perovskite solar cells?" --save
 ```
 
 检查：
 
 ```text
-python evaluate_agent.py
+.\.venv\Scripts\python.exe phase4_scientist_agent\evaluate_agent.py
 ```
 
 ## 当前能力

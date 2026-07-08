@@ -9,42 +9,73 @@
 - 展示 Scientist Agent 的问题拆解、假设、实验、指标、风险和时间线。
 - 对比不同科学家人格下的研究方案差异。
 - 展示四系统比较、分层评估、全面评估和鲁棒性评估结果。
+- 默认尝试使用 BM25 + 本地 CPU embedding 混合检索；如果 embedding 索引不存在，会自动回退到 BM25。
 
 ## 页面结构
 
 - `项目总览`：展示暑研路线、核心指标和评估摘要。
 - `自动路由`：展示课题性质检测、推荐人格和推荐思维模式。
+- `RAG 证据`：展示检索命中的思维模式、上下文和检索模式。
 - `研究方案`：展示 Scientist Agent 的完整研究计划。
 - `科学家人格`：切换不同科学家模式，查看人格化假设和实验设计。
 - `人格对比`：横向比较六种科学家思维方式。
 - `评估结果`：展示项目内置评估数据。
 - `数据库浏览`：浏览科学家人格库、思维模式库、案例库和物理诺奖资料索引。
 
-## 运行方式
+## 推荐运行方式
 
-在项目根目录一键创建虚拟环境、安装依赖并启动：
+在项目根目录运行：
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\setup_env.ps1 -RunApp
 ```
 
-如需启用本地 CPU embedding 混合检索，先构建索引：
+如果已经安装过依赖，也可以直接运行：
+
+```powershell
+.\.venv\Scripts\python.exe streamlit_app\run_app.py
+```
+
+然后打开：
+
+```text
+http://localhost:8501
+```
+
+## 启用 embedding / hybrid 检索
+
+如果页面显示 `bm25_fallback`，说明 embedding 索引还没有生成。先停止 Streamlit，然后在项目根目录运行：
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\setup_env.ps1 -BuildEmbeddingIndex
 ```
 
-如果已经安装依赖，也可以在项目根目录或本目录中运行：
+或者直接运行：
 
 ```powershell
-python -m streamlit run streamlit_app/app.py
+.\.venv\Scripts\python.exe phase3_rag_prototype\build_embedding_index.py
 ```
 
-如果本机没有 Streamlit：
+构建成功后重新启动网站：
 
 ```powershell
-python -m pip install --target streamlit_app/.vendor -r streamlit_app/requirements.txt
-python streamlit_app/run_app.py
+.\.venv\Scripts\python.exe streamlit_app\run_app.py
+```
+
+不要直接使用系统 Python 运行索引脚本：
+
+```powershell
+python phase3_rag_prototype\build_embedding_index.py
+```
+
+因为系统 Python 可能没有安装项目依赖，会出现 `ModuleNotFoundError: No module named 'numpy'`。
+
+## 手动安装依赖
+
+通常不需要手动安装，优先使用 `setup_env.ps1`。如果确实需要手动安装，请使用项目虚拟环境：
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r streamlit_app\requirements.txt
 ```
 
 ## 展示建议
