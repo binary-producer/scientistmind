@@ -6,6 +6,7 @@ import sys
 import warnings
 
 from simple_retriever import load_corpus
+from academic_rank import ACCEPTED_PATH
 
 
 BASE = pathlib.Path(__file__).resolve().parent
@@ -25,6 +26,13 @@ def sha256_file(path):
         for chunk in iter(lambda: f.read(1024 * 1024), b""):
             digest.update(chunk)
     return digest.hexdigest()
+
+
+def sha256_optional(path):
+    path = pathlib.Path(path)
+    if not path.exists():
+        return ""
+    return sha256_file(path)
 
 
 def build_embedding_text(doc):
@@ -76,12 +84,15 @@ def load_index(index_path=None, meta_path=None, corpus_path=None):
             "Embedding index not found. Build it with: python phase3_rag_prototype/build_embedding_index.py"
         )
 
-    docs = load_corpus(corpus_path)
     meta = json.loads(meta_path.read_text(encoding="utf-8"))
+    include_user_index = bool(meta.get("include_user_index"))
+    docs = load_corpus(corpus_path, include_user_index=include_user_index)
     current_hash = sha256_file(corpus_path)
+    current_user_hash = sha256_optional(ACCEPTED_PATH)
     doc_ids = [doc["id"] for doc in docs]
 
-    if meta.get("corpus_sha256") != current_hash or meta.get("document_ids") != doc_ids:
+    user_hash_matches = (not include_user_index) or meta.get("accepted_user_index_sha256") == current_user_hash
+    if meta.get("corpus_sha256") != current_hash or not user_hash_matches or meta.get("document_ids") != doc_ids:
         raise VectorIndexError(
             "Embedding index is stale. Rebuild it with: python phase3_rag_prototype/build_embedding_index.py"
         )

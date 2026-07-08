@@ -60,6 +60,8 @@ powershell -ExecutionPolicy Bypass -File .\setup_env.ps1 -RunApp
 powershell -ExecutionPolicy Bypass -File .\setup_env.ps1 -BuildEmbeddingIndex
 ```
 
+如需联网补充学术资料，可在 Streamlit 的 `资料进化` 页面搜索候选论文，人工接受后再重建索引。
+
 如需手动安装依赖：
 
 ```powershell

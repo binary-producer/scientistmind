@@ -24,3 +24,6 @@ Thumbs.db
 *.bak
 phase3_rag_prototype/embedding_index.npz
 phase3_rag_prototype/embedding_index_meta.json
+phase3_rag_prototype/academic_source_config.local.json
+phase3_rag_prototype/pending_academic_sources.jsonl
+phase3_rag_prototype/accepted_academic_sources.jsonl

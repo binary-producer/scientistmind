@@ -7,6 +7,7 @@ import warnings
 
 from simple_retriever import load_corpus
 from vector_retriever import DEFAULT_MODEL_NAME, build_embedding_text
+from academic_rank import ACCEPTED_PATH
 
 
 BASE = pathlib.Path(__file__).resolve().parent
@@ -21,6 +22,13 @@ def sha256_file(path):
         for chunk in iter(lambda: f.read(1024 * 1024), b""):
             digest.update(chunk)
     return digest.hexdigest()
+
+
+def sha256_optional(path):
+    path = pathlib.Path(path)
+    if not path.exists():
+        return ""
+    return sha256_file(path)
 
 
 def load_text_embedding(model_name):
@@ -48,14 +56,14 @@ def normalize_rows(matrix):
     return matrix / norms
 
 
-def build_index(corpus_path, index_path, meta_path, model_name):
+def build_index(corpus_path, index_path, meta_path, model_name, include_user_index=False):
     import numpy as np
 
     corpus_path = pathlib.Path(corpus_path)
     index_path = pathlib.Path(index_path)
     meta_path = pathlib.Path(meta_path)
 
-    docs = load_corpus(corpus_path)
+    docs = load_corpus(corpus_path, include_user_index=include_user_index)
     texts = [build_embedding_text(doc) for doc in docs]
     model = load_text_embedding(model_name)
     embeddings = np.array(list(model.embed(texts)), dtype="float32")
@@ -66,6 +74,9 @@ def build_index(corpus_path, index_path, meta_path, model_name):
         "model_name": model_name,
         "corpus_path": str(corpus_path),
         "corpus_sha256": sha256_file(corpus_path),
+        "include_user_index": include_user_index,
+        "accepted_user_index_path": str(ACCEPTED_PATH),
+        "accepted_user_index_sha256": sha256_optional(ACCEPTED_PATH),
         "document_count": len(docs),
         "document_ids": [doc["id"] for doc in docs],
         "embedding_dim": int(embeddings.shape[1]) if embeddings.size else 0,
@@ -83,9 +94,10 @@ def main():
     parser.add_argument("--index", default=str(DEFAULT_INDEX_PATH), help="Output .npz index path")
     parser.add_argument("--meta", default=str(DEFAULT_META_PATH), help="Output metadata JSON path")
     parser.add_argument("--model", default=DEFAULT_MODEL_NAME, help="FastEmbed model name")
+    parser.add_argument("--include-user-index", action="store_true", help="Include accepted academic sources")
     args = parser.parse_args()
 
-    meta = build_index(args.corpus, args.index, args.meta, args.model)
+    meta = build_index(args.corpus, args.index, args.meta, args.model, include_user_index=args.include_user_index)
     print(json.dumps(meta, ensure_ascii=False, indent=2))
 
 

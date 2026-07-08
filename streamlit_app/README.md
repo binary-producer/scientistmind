@@ -17,6 +17,7 @@
 - `研究方案`：展示 Scientist Agent 的完整研究计划。
 - `科学家人格`：切换不同科学家模式，查看人格化假设和实验设计。
 - `人格对比`：横向比较六种科学家思维方式。
+- `资料进化`：联网搜索学术元数据，审核后加入本地 RAG 用户索引。
 - `评估结果`：展示项目内置评估数据。
 - `数据库浏览`：浏览科学家人格库、思维模式库、案例库和物理诺奖资料索引。
 
@@ -33,6 +34,8 @@ powershell -ExecutionPolicy Bypass -File .\setup_env.ps1 -RunApp
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\setup_env.ps1 -BuildEmbeddingIndex
 ```
+
+`资料进化` 页面可以联网搜索 OpenAlex / Semantic Scholar / Crossref / arXiv 元数据。搜索结果会进入候选队列，用户接受后才加入本地 RAG 用户索引。
 
 如果已经安装依赖，也可以在项目根目录或本目录中运行：
 
