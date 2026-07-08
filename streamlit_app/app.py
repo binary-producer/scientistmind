@@ -262,6 +262,27 @@ def show_tags(items: list[Any]):
     st.markdown(html, unsafe_allow_html=True)
 
 
+def route_pattern_labels(route: dict[str, Any]) -> list[str]:
+    merged_ids = route.get("merged_pattern_ids") or []
+    selected = route.get("selected_thinking_patterns") or []
+    label_by_id = {}
+    for item in selected:
+        if isinstance(item, dict):
+            pattern_id = item.get("pattern_id")
+            label = item.get("chinese_name") or item.get("display_name") or pattern_id
+            if pattern_id and label:
+                label_by_id[pattern_id] = label
+
+    pattern_ids = merged_ids or route.get("selected_pattern_ids") or route.get("selected_patterns") or []
+    labels = []
+    for item in pattern_ids:
+        if isinstance(item, dict):
+            labels.append(item.get("chinese_name") or item.get("display_name") or item.get("pattern_id") or json.dumps(item, ensure_ascii=False))
+        else:
+            labels.append(label_by_id.get(item, item))
+    return labels
+
+
 def show_stage_grid():
     cards = []
     for stage, name, desc in PROJECT_STAGES:
@@ -408,10 +429,12 @@ def page_overview(problem: str):
     robustness = evals["robustness"].get("summary", {})
     layered = evals["layered"].get("summary", {})
     comparison = evals["comparison"].get("aggregate_scores", {})
+    patterns = load_json(ROOT / "phase2_thinking_patterns" / "thinking_patterns.json", [])
+    cases = load_json(ROOT / "phase1_scientist_thinking" / "scientist_cases.json", [])
 
     col1, col2, col3, col4 = st.columns(4)
-    col1.metric("思维模式", "9")
-    col2.metric("科学家人格", "6")
+    col1.metric("思维模式", len(patterns))
+    col2.metric("深度案例", len(cases))
     col3.metric("综合评估", f"{comprehensive.get('passed', 0)}/{comprehensive.get('total', 0)}")
     col4.metric("鲁棒性评估", f"{robustness.get('passed', 0)}/{robustness.get('total', 0)}")
 
@@ -423,8 +446,19 @@ def page_overview(problem: str):
     c1, c2, c3 = st.columns(3)
     c1.metric("研究领域", route.get("detected_domain", "unknown"))
     c2.metric("建议人格", route.get("selected_persona_id", "unknown"))
-    c3.metric("思维模板数", len(route.get("selected_pattern_ids") or route.get("selected_patterns") or []))
-    st.caption(route.get("explanation", ""))
+    selected_pattern_count = len(
+        route.get("merged_pattern_ids")
+        or route.get("selected_thinking_patterns")
+        or route.get("selected_pattern_ids")
+        or route.get("selected_patterns")
+        or []
+    )
+    c3.metric("思维模板数", selected_pattern_count)
+    explanation = route.get("routing_explanation") or route.get("explanation") or {}
+    if isinstance(explanation, dict):
+        st.caption(explanation.get("summary", ""))
+    else:
+        st.caption(explanation)
 
     section("项目路线")
     show_stage_grid()
@@ -469,7 +503,8 @@ def page_router(problem: str):
     col3.metric("研究性质数量", len(route.get("detected_research_natures", [])))
 
     section("路由解释")
-    st.write(route.get("explanation", "暂无解释"))
+    explanation = route.get("routing_explanation") or route.get("explanation") or "暂无解释"
+    st.write(explanation)
 
     left, right = st.columns(2)
     with left:
@@ -477,8 +512,7 @@ def page_router(problem: str):
         show_tags(route.get("detected_research_natures", []))
     with right:
         section("推荐思维模式")
-        patterns = route.get("selected_pattern_ids") or route.get("selected_patterns") or []
-        show_tags(patterns)
+        show_tags(route_pattern_labels(route))
 
     with st.expander("查看完整路由 JSON"):
         st.json(route)
