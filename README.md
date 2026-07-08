@@ -42,7 +42,19 @@ Persona Agent 与自动路由
 
 ## Streamlit 展示界面
 
-安装依赖：
+一键创建虚拟环境并安装依赖：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\setup_env.ps1
+```
+
+安装后直接启动展示界面：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\setup_env.ps1 -RunApp
+```
+
+如需手动安装依赖：
 
 ```powershell
 python -m pip install -r streamlit_app/requirements.txt
