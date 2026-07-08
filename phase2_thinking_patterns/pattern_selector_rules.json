@@ -82,11 +82,122 @@
       "prefer_patterns": [
         "phenomenon_driven_discovery"
       ]
+    },
+    {
+      "if_problem_contains": [
+        "trace",
+        "impurity",
+        "active compound",
+        "isolate",
+        "fraction",
+        "spectral line",
+        "unknown component",
+        "radioactivity",
+        "微量",
+        "杂质",
+        "活性成分",
+        "分离",
+        "未知成分"
+      ],
+      "prefer_patterns": [
+        "signal_guided_trace_isolation"
+      ]
+    },
+    {
+      "if_problem_contains": [
+        "traditional",
+        "historical",
+        "herbal",
+        "natural product",
+        "old literature",
+        "artemisinin",
+        "传统",
+        "古籍",
+        "草药",
+        "天然产物",
+        "历史经验"
+      ],
+      "prefer_patterns": [
+        "historical_knowledge_to_active_mechanism"
+      ]
+    },
+    {
+      "if_problem_contains": [
+        "phenotype",
+        "mosaic",
+        "transposon",
+        "chromosome",
+        "developmental",
+        "inheritance",
+        "表型",
+        "遗传",
+        "染色体",
+        "发育",
+        "斑驳"
+      ],
+      "prefer_patterns": [
+        "pattern_rich_organism_observation"
+      ]
+    },
+    {
+      "if_problem_contains": [
+        "contamination",
+        "accidental",
+        "mold",
+        "unexpected inhibition",
+        "failed culture",
+        "污染",
+        "偶然",
+        "霉菌",
+        "抑菌",
+        "失败实验"
+      ],
+      "prefer_patterns": [
+        "contamination_as_clue_discovery"
+      ]
+    },
+    {
+      "if_problem_contains": [
+        "sequence",
+        "fragment",
+        "protein structure",
+        "amino acid",
+        "peptide",
+        "polymer",
+        "序列",
+        "片段",
+        "蛋白结构",
+        "氨基酸",
+        "多肽",
+        "高分子"
+      ],
+      "prefer_patterns": [
+        "molecular_decomposition_and_ordering"
+      ]
+    },
+    {
+      "if_problem_contains": [
+        "x-ray",
+        "diffraction",
+        "crystal",
+        "imaging",
+        "inverse problem",
+        "structure determination",
+        "衍射",
+        "晶体",
+        "成像",
+        "逆问题",
+        "结构解析"
+      ],
+      "prefer_patterns": [
+        "indirect_image_to_structure_inference"
+      ]
     }
   ],
   "fallback_patterns": [
-    "general_research_reasoning",
-    "theory_model_construction"
+    "research_reasoning_case",
+    "theory_model_construction",
+    "first_principles_model_reconstruction"
   ],
   "multi_pattern_strategy": {
     "early_stage": "Use 2-3 patterns to generate diverse hypotheses.",
@@ -102,6 +213,12 @@
     "instrument_method_invention",
     "phenomenon_driven_discovery",
     "research_reasoning_case",
-    "theory_model_construction"
+    "theory_model_construction",
+    "signal_guided_trace_isolation",
+    "historical_knowledge_to_active_mechanism",
+    "pattern_rich_organism_observation",
+    "contamination_as_clue_discovery",
+    "molecular_decomposition_and_ordering",
+    "indirect_image_to_structure_inference"
   ]
 }

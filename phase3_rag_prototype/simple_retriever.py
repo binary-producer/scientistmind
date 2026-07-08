@@ -9,6 +9,19 @@ BASE = pathlib.Path(__file__).resolve().parent
 TOKEN_RE = re.compile(r"[A-Za-z0-9_\-]+|[\u4e00-\u9fff]")
 
 QUERY_EXPANSIONS = {
+    "artemisinin": ["malaria", "herbal", "extract", "active", "compound", "tu"],
+    "malaria": ["artemisinin", "parasite", "herbal", "drug", "screening"],
+    "penicillin": ["fleming", "mold", "bacteria", "inhibition", "contamination"],
+    "mold": ["penicillin", "bacteria", "inhibition", "fleming"],
+    "insulin": ["sanger", "protein", "sequence", "amino", "acid", "chain"],
+    "sequence": ["fragment", "protein", "chain", "ordering", "sanger"],
+    "diffraction": ["x-ray", "crystal", "structure", "hodgkin"],
+    "crystal": ["x-ray", "diffraction", "structure", "molecule"],
+    "radium": ["curie", "radioactivity", "trace", "isolation", "polonium"],
+    "radioactivity": ["curie", "radium", "polonium", "trace", "signal"],
+    "transposon": ["mcclintock", "gene", "chromosome", "mobile", "element"],
+    "phenotype": ["pattern", "inheritance", "chromosome", "gene", "mcclintock"],
+    "higgs": ["particle", "mass", "mechanism", "prediction", "cern"],
     "battery": ["cathode", "anode", "electrode", "lithium", "ion", "energy", "density"],
     "cathode": ["battery", "electrode", "redox", "lithium", "structure"],
     "perovskite": ["solar", "photovoltaic", "stability", "degradation", "material", "interface"],
@@ -32,6 +45,19 @@ QUERY_EXPANSIONS = {
 }
 
 CHINESE_EXPANSIONS = {
+    "青蒿素": ["malaria", "artemisinin", "herbal", "drug", "tu"],
+    "疟疾": ["artemisinin", "parasite", "drug", "screening"],
+    "青蒿": ["artemisinin", "herbal", "active", "compound"],
+    "青霉素": ["penicillin", "fleming", "mold", "bacteria", "inhibition"],
+    "霉菌": ["penicillin", "bacteria", "inhibition"],
+    "胰岛素": ["insulin", "sanger", "protein", "sequence", "chain"],
+    "蛋白序列": ["protein", "sequence", "fragment", "sanger"],
+    "衍射": ["diffraction", "x-ray", "crystal", "structure"],
+    "晶体": ["crystal", "x-ray", "diffraction", "structure"],
+    "镭": ["radium", "curie", "radioactivity", "trace"],
+    "放射性": ["radioactivity", "curie", "radium", "signal"],
+    "转座子": ["transposon", "mcclintock", "chromosome", "gene"],
+    "表型": ["phenotype", "inheritance", "chromosome", "pattern"],
     "电池": ["正极", "负极", "电极", "锂", "能量密度", "材料"],
     "正极": ["电池", "电极", "氧化还原", "锂", "结构"],
     "钙钛矿": ["太阳能", "光伏", "稳定性", "降解", "材料", "界面"],

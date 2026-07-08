@@ -736,5 +736,461 @@
       "https://www.nobelprize.org/prizes/physics/2021/summary/"
     ],
     "support_count": 8
+  },
+  {
+    "id": "signal_guided_trace_isolation",
+    "display_name": "Signal-Guided Trace Isolation",
+    "chinese_name": "信号引导的微量成分分离",
+    "one_sentence_definition": "把异常强、稳定或可量化的信号当作追踪器，用连续分离和独立验证找到隐藏成分。",
+    "core_question": "Which hidden component follows the signal through every separation step?",
+    "research_logic": [
+      "先确认异常信号不是测量误差或已知成分导致。",
+      "把信号作为定量追踪指标，而不是只依赖肉眼观察或先验分类。",
+      "每完成一次分离就重新测量信号，判断目标成分进入了哪个部分。",
+      "在高度富集后，用光谱、结构、化学或功能证据独立确认身份。"
+    ],
+    "input_signals": [
+      "样品整体表现强于已知成分总和",
+      "目标成分含量很低但有清晰可测信号",
+      "需要从复杂混合物中找隐藏活性物质",
+      "问题涉及放射性、催化活性、药物活性、光谱峰或微量杂质"
+    ],
+    "best_for": [
+      "trace component discovery",
+      "natural products",
+      "analytical chemistry",
+      "materials characterization"
+    ],
+    "avoid_when": [
+      "the signal is not stable enough to track",
+      "there is no independent way to confirm identity"
+    ],
+    "output_focus": [
+      "excess signal",
+      "separation plan",
+      "tracking measurement",
+      "independent confirmation"
+    ],
+    "output_schema": [
+      "Signal anomaly",
+      "Known components to rule out",
+      "Separation and tracking strategy",
+      "Candidate hidden component",
+      "Independent confirmation evidence"
+    ],
+    "example_questions": [
+      "What impurity causes this unusually high catalytic activity?",
+      "How can we isolate the active compound in this plant extract?",
+      "Which trace phase explains this unexpected photoluminescence peak?"
+    ],
+    "failure_modes": [
+      "把不稳定噪声误当成可追踪信号",
+      "分离过程改变了真正活性成分",
+      "只看到信号富集，没有用独立方法确认身份"
+    ],
+    "critique_questions": [
+      "信号是否随同一成分稳定迁移？",
+      "有没有已知成分组合可以解释这个信号？",
+      "最终身份能否被第二种方法确认？"
+    ],
+    "source_level": "deep_case",
+    "source_scientists": [
+      "Marie Curie"
+    ],
+    "source_case_ids": [
+      "curie_radioactivity_trace_isolation"
+    ],
+    "pattern_steps": [
+      "Detect signal excess beyond known components",
+      "Treat the signal as a tracer",
+      "Separate candidate fractions",
+      "Measure after every separation",
+      "Concentrate the causal component",
+      "Confirm identity with independent evidence"
+    ],
+    "example_discovery": "Isolation and characterization of radium and polonium as new radioactive elements.",
+    "source_urls": [
+      "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/",
+      "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/facts/"
+    ]
+  },
+  {
+    "id": "historical_knowledge_to_active_mechanism",
+    "display_name": "Historical Knowledge to Active Mechanism",
+    "chinese_name": "历史经验到活性机制转译",
+    "one_sentence_definition": "把传统经验、旧文献或长期实践转化为可控候选物、实验条件和活性机制。",
+    "core_question": "Which part of historical knowledge can be translated into a testable active mechanism?",
+    "research_logic": [
+      "先把历史经验拆成材料、制备条件、适应症和观察指标。",
+      "保留经验线索，但用现代实验定义可测试变量。",
+      "系统改变制备或提取条件，寻找活性保持或消失的边界。",
+      "把有效经验进一步推进到活性成分、作用机制和标准化验证。"
+    ],
+    "input_signals": [
+      "传统知识或旧文献中存在反复出现的有效线索",
+      "现代问题缺少足够候选方向",
+      "需要从经验配方转向活性物质或机制",
+      "研究涉及天然产物、药物筛选、经验工程或历史实验记录"
+    ],
+    "best_for": [
+      "natural product discovery",
+      "drug screening",
+      "traditional knowledge translation",
+      "historical data mining"
+    ],
+    "avoid_when": [
+      "historical claim cannot be operationalized",
+      "ethical or safety constraints prevent testing"
+    ],
+    "output_focus": [
+      "historical clue",
+      "testable variable",
+      "activity assay",
+      "mechanistic validation"
+    ],
+    "output_schema": [
+      "Historical clue",
+      "Modern testable translation",
+      "Candidate preparation or intervention",
+      "Activity assay",
+      "Mechanism and standardization plan"
+    ],
+    "example_questions": [
+      "How can traditional plant knowledge guide antimalarial screening?",
+      "Which old alloy processing recipe might reveal a modern materials mechanism?",
+      "How can historical clinical observations become testable drug hypotheses?"
+    ],
+    "failure_modes": [
+      "把传统说法直接当成机制结论",
+      "忽略制备条件导致活性消失",
+      "只验证经验有效性，没有推进到可复用机制"
+    ],
+    "critique_questions": [
+      "历史线索中哪个变量最可能决定活性？",
+      "活性是否能在现代标准化条件下复现？",
+      "能否从经验效果走到明确机制？"
+    ],
+    "source_level": "deep_case",
+    "source_scientists": [
+      "Tu Youyou"
+    ],
+    "source_case_ids": [
+      "tu_artemisinin_tradition_to_active_compound"
+    ],
+    "pattern_steps": [
+      "Mine historical or empirical knowledge",
+      "Convert descriptions into candidate mechanisms",
+      "Design extraction or preparation tests",
+      "Screen for functional activity",
+      "Isolate active component",
+      "Validate in disease-relevant assays"
+    ],
+    "example_discovery": "Artemisinin as a highly effective antimalarial therapy.",
+    "source_urls": [
+      "https://www.nobelprize.org/prizes/medicine/2015/tu/facts/",
+      "https://www.nobelprize.org/prizes/medicine/2015/tu/lecture/"
+    ]
+  },
+  {
+    "id": "pattern_rich_organism_observation",
+    "display_name": "Pattern-Rich Organism Observation",
+    "chinese_name": "复杂表型模式追踪",
+    "one_sentence_definition": "把复杂表型中的斑驳、突变、可逆变化或世代差异视作机制线索，跨尺度追踪到物理载体。",
+    "core_question": "What hidden control mechanism explains the recurring phenotype pattern?",
+    "research_logic": [
+      "先记录复杂表型的空间、时间和世代模式。",
+      "判断这些模式是否稳定、可遗传、可逆或与环境挑战相关。",
+      "把宏观表型连接到细胞、染色体、分子或调控层面的载体。",
+      "提出能解释多数变化的动态控制机制，并用追踪实验验证。"
+    ],
+    "input_signals": [
+      "复杂生物表型看似噪声但反复出现",
+      "突变、表达或发育结果存在空间斑块或世代差异",
+      "需要连接表型、遗传和细胞物理结构",
+      "研究对象是植物、动物、细胞群体或发育系统"
+    ],
+    "best_for": [
+      "genetics",
+      "developmental biology",
+      "cell-state transitions",
+      "multi-scale biological mechanisms"
+    ],
+    "avoid_when": [
+      "phenotype variation is not measurable",
+      "lineage or generational tracking is impossible"
+    ],
+    "output_focus": [
+      "phenotype pattern",
+      "tracking design",
+      "physical or molecular substrate",
+      "dynamic mechanism"
+    ],
+    "output_schema": [
+      "Observed phenotype pattern",
+      "Tracking across scale or generation",
+      "Candidate substrate",
+      "Mechanism hypothesis",
+      "Validation with recurrence or reversibility"
+    ],
+    "example_questions": [
+      "Why do some cell colonies switch states in a patterned way?",
+      "How can mosaic plant phenotypes reveal genome regulation?",
+      "What explains recurring developmental defects across generations?"
+    ],
+    "failure_modes": [
+      "只描述表型，不追踪到机制载体",
+      "把随机个体差异误认为调控机制",
+      "缺少跨尺度验证，导致解释停留在故事层面"
+    ],
+    "critique_questions": [
+      "这个表型模式是否可重复追踪？",
+      "哪个物理或分子载体能承载这个变化？",
+      "是否存在可逆性或位置效应证据？"
+    ],
+    "source_level": "deep_case",
+    "source_scientists": [
+      "Barbara McClintock"
+    ],
+    "source_case_ids": [
+      "mcclintock_mobile_elements_cytogenetic_pattern"
+    ],
+    "pattern_steps": [
+      "Treat rich phenotype variation as data",
+      "Track patterns across generations",
+      "Map observations to physical substrate",
+      "Infer dynamic control mechanism",
+      "Validate reversibility or positional effects"
+    ],
+    "example_discovery": "Mobile genetic elements that can alter nearby gene activity.",
+    "source_urls": [
+      "https://www.nobelprize.org/prizes/medicine/1983/mcclintock/facts/",
+      "https://www.nobelprize.org/prizes/medicine/1983/mcclintock/lecture/"
+    ]
+  },
+  {
+    "id": "contamination_as_clue_discovery",
+    "display_name": "Contamination-as-Clue Discovery",
+    "chinese_name": "污染作为机制线索",
+    "one_sentence_definition": "把失败、污染或意外偏差中有结构的部分保留下来，判断它是否暴露了真实相互作用。",
+    "core_question": "Is the accident random noise, or does it reveal a reproducible interaction?",
+    "research_logic": [
+      "先区分无结构事故和有空间、时间或剂量关系的异常。",
+      "围绕异常位置或条件寻找相互作用对象。",
+      "把事故转化为可重复实验，而不是只记录一次偶然发现。",
+      "提取或控制导致异常的因素，评估作用范围和选择性。"
+    ],
+    "input_signals": [
+      "实验失败但失败结果呈现清晰结构",
+      "污染物、边界条件或偶然处理改变了目标系统",
+      "异常表现为空间抑制、局部增强、突变或选择性效应",
+      "研究涉及微生物、细胞、材料老化或复杂实验流程"
+    ],
+    "best_for": [
+      "unexpected observations",
+      "microbiology",
+      "failure analysis",
+      "natural product screening"
+    ],
+    "avoid_when": [
+      "the accident cannot be reconstructed",
+      "the deviation has no measurable structure"
+    ],
+    "output_focus": [
+      "structured accident",
+      "interaction hypothesis",
+      "reproduction protocol",
+      "causal factor"
+    ],
+    "output_schema": [
+      "Accidental observation",
+      "Evidence of structure",
+      "Interaction hypothesis",
+      "Reproduction and control experiment",
+      "Causal factor and scope"
+    ],
+    "example_questions": [
+      "Why did a contaminated culture inhibit nearby growth?",
+      "Can a failed synthesis reveal a stabilizing impurity?",
+      "Which accidental processing step improved device lifetime?"
+    ],
+    "failure_modes": [
+      "浪漫化偶然发现，忽略复现实验",
+      "没有区分污染源和真正因果因素",
+      "只关注结果，不研究相互作用边界"
+    ],
+    "critique_questions": [
+      "异常是否有清晰空间或条件结构？",
+      "能否故意重建这个事故？",
+      "真正因果因素是污染物本身还是实验环境改变？"
+    ],
+    "source_level": "deep_case",
+    "source_scientists": [
+      "Alexander Fleming"
+    ],
+    "source_case_ids": [
+      "fleming_penicillin_contamination_clue"
+    ],
+    "pattern_steps": [
+      "Notice an accidental deviation",
+      "Check whether the deviation has structure",
+      "Infer the interaction mechanism",
+      "Extract the causal factor",
+      "Test reproducibility and scope"
+    ],
+    "example_discovery": "Penicillin and its antibacterial effect.",
+    "source_urls": [
+      "https://www.nobelprize.org/prizes/medicine/1945/fleming/facts/"
+    ]
+  },
+  {
+    "id": "molecular_decomposition_and_ordering",
+    "display_name": "Molecular Decomposition and Ordering",
+    "chinese_name": "分子拆解与序列重构",
+    "one_sentence_definition": "把复杂分子拆成可识别片段，再用重叠关系、分离证据和独立验证重建整体结构。",
+    "core_question": "How can local fragments be assembled into the global molecular order?",
+    "research_logic": [
+      "选择足够重要且可被拆解的复杂对象。",
+      "用受控方法生成信息量高的片段。",
+      "通过分离、鉴定和重叠关系建立局部顺序。",
+      "用独立证据确认链连接、修饰或空间结构。"
+    ],
+    "input_signals": [
+      "目标对象太复杂，无法直接整体解析",
+      "可以稳定地产生片段、谱图、短序列或局部结构",
+      "需要从局部证据重建全局顺序",
+      "研究涉及蛋白、核酸、多糖、高分子或复杂材料单元"
+    ],
+    "best_for": [
+      "protein analysis",
+      "sequence reconstruction",
+      "polymer chemistry",
+      "biomolecular structure"
+    ],
+    "avoid_when": [
+      "fragmentation is uncontrolled",
+      "fragments cannot be linked by overlap or constraints"
+    ],
+    "output_focus": [
+      "decomposition plan",
+      "fragment identification",
+      "ordering logic",
+      "independent linkage validation"
+    ],
+    "output_schema": [
+      "Target complex object",
+      "Fragmentation strategy",
+      "Separation and identification",
+      "Assembly logic",
+      "Independent validation"
+    ],
+    "example_questions": [
+      "How can we infer a protein sequence from fragment data?",
+      "How can polymer chain architecture be reconstructed from partial measurements?",
+      "Which molecular fragments explain this natural product structure?"
+    ],
+    "failure_modes": [
+      "碎片生成不可控，导致重构不唯一",
+      "只靠局部相似性拼接，缺少重叠证据",
+      "没有验证关键连接点"
+    ],
+    "critique_questions": [
+      "片段是否覆盖了整个对象？",
+      "重叠关系是否足以排除替代排序？",
+      "关键连接是否有独立证据？"
+    ],
+    "source_level": "deep_case",
+    "source_scientists": [
+      "Frederick Sanger"
+    ],
+    "source_case_ids": [
+      "sanger_insulin_sequence_decomposition"
+    ],
+    "pattern_steps": [
+      "Choose a representative complex molecule",
+      "Break it into informative fragments",
+      "Separate fragments cleanly",
+      "Infer local order",
+      "Assemble global structure from overlaps",
+      "Validate linkages independently"
+    ],
+    "example_discovery": "Amino acid sequence and chain linkage of insulin.",
+    "source_urls": [
+      "https://www.nobelprize.org/prizes/chemistry/1958/sanger/facts/"
+    ]
+  },
+  {
+    "id": "indirect_image_to_structure_inference",
+    "display_name": "Indirect Image-to-Structure Inference",
+    "chinese_name": "间接图像到结构推断",
+    "one_sentence_definition": "从衍射、谱图、投影或其他间接图像中提取约束，结合计算和领域知识反推出隐藏结构。",
+    "core_question": "What hidden structure best satisfies the indirect measurement constraints?",
+    "research_logic": [
+      "把间接测量结果转化为几何、能量、化学或统计约束。",
+      "利用计算和领域知识缩小候选结构空间。",
+      "反复比较候选结构与观测图样的匹配程度。",
+      "用独立实验或化学合理性检查最终结构。"
+    ],
+    "input_signals": [
+      "关键结构不能直接观察，只能看到衍射、谱图或投影",
+      "有大量复杂图像或信号需要解释",
+      "计算、成像和领域知识都不可或缺",
+      "问题涉及结构生物学、材料相分析、医学影像或逆问题"
+    ],
+    "best_for": [
+      "structural biology",
+      "inverse problems",
+      "molecular imaging",
+      "materials phase identification"
+    ],
+    "avoid_when": [
+      "indirect data are too sparse to constrain models",
+      "there is no independent validation route"
+    ],
+    "output_focus": [
+      "indirect measurement",
+      "constraint extraction",
+      "candidate structures",
+      "validation route"
+    ],
+    "output_schema": [
+      "Indirect data source",
+      "Extracted constraints",
+      "Candidate structure model",
+      "Fit and uncertainty",
+      "Independent validation"
+    ],
+    "example_questions": [
+      "How can diffraction data reveal a complex molecule?",
+      "What structure explains these cryo-EM density features?",
+      "How can imaging projections reconstruct a hidden material phase?"
+    ],
+    "failure_modes": [
+      "约束不足导致多个结构都能解释数据",
+      "计算拟合很好但化学或物理上不合理",
+      "缺少独立验证，容易过拟合图像"
+    ],
+    "critique_questions": [
+      "间接数据提供了哪些硬约束？",
+      "哪些候选结构同样可能？",
+      "最终结构如何被独立验证？"
+    ],
+    "source_level": "deep_case",
+    "source_scientists": [
+      "Dorothy Crowfoot Hodgkin"
+    ],
+    "source_case_ids": [
+      "hodgkin_xray_structure_inference"
+    ],
+    "pattern_steps": [
+      "Capture indirect measurement pattern",
+      "Translate measurement into constraints",
+      "Combine computation with domain chemistry",
+      "Build candidate structure",
+      "Validate against independent evidence"
+    ],
+    "example_discovery": "X-ray structure determination of important biochemical substances including penicillin and vitamin B12.",
+    "source_urls": [
+      "https://www.nobelprize.org/prizes/chemistry/1964/hodgkin/facts/"
+    ]
   }
 ]

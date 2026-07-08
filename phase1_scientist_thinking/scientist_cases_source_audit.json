@@ -1,0 +1,78 @@
+[
+  {
+    "case_id": "curie_radioactivity_trace_isolation",
+    "scientist": "Marie Curie",
+    "source_type": "Nobel lecture and Nobel facts",
+    "sources": [
+      "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/",
+      "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/facts/"
+    ],
+    "notes": "Structured from official NobelPrize.org facts or lecture pages; paraphrased for ScientistMind schema."
+  },
+  {
+    "case_id": "einstein_photoelectric_quantum_reframe",
+    "scientist": "Albert Einstein",
+    "source_type": "Nobel facts and Nobel lecture page",
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+      "https://www.nobelprize.org/prizes/physics/1921/einstein/lecture/"
+    ],
+    "notes": "Structured from official NobelPrize.org facts or lecture pages; paraphrased for ScientistMind schema."
+  },
+  {
+    "case_id": "mcclintock_mobile_elements_cytogenetic_pattern",
+    "scientist": "Barbara McClintock",
+    "source_type": "Nobel facts and Nobel lecture page",
+    "sources": [
+      "https://www.nobelprize.org/prizes/medicine/1983/mcclintock/facts/",
+      "https://www.nobelprize.org/prizes/medicine/1983/mcclintock/lecture/"
+    ],
+    "notes": "Structured from official NobelPrize.org facts or lecture pages; paraphrased for ScientistMind schema."
+  },
+  {
+    "case_id": "tu_artemisinin_tradition_to_active_compound",
+    "scientist": "Tu Youyou",
+    "source_type": "Nobel facts and Nobel lecture page",
+    "sources": [
+      "https://www.nobelprize.org/prizes/medicine/2015/tu/facts/",
+      "https://www.nobelprize.org/prizes/medicine/2015/tu/lecture/"
+    ],
+    "notes": "Structured from official NobelPrize.org facts or lecture pages; paraphrased for ScientistMind schema."
+  },
+  {
+    "case_id": "fleming_penicillin_contamination_clue",
+    "scientist": "Alexander Fleming",
+    "source_type": "Nobel facts",
+    "sources": [
+      "https://www.nobelprize.org/prizes/medicine/1945/fleming/facts/"
+    ],
+    "notes": "Structured from official NobelPrize.org facts or lecture pages; paraphrased for ScientistMind schema."
+  },
+  {
+    "case_id": "sanger_insulin_sequence_decomposition",
+    "scientist": "Frederick Sanger",
+    "source_type": "Nobel facts",
+    "sources": [
+      "https://www.nobelprize.org/prizes/chemistry/1958/sanger/facts/"
+    ],
+    "notes": "Structured from official NobelPrize.org facts or lecture pages; paraphrased for ScientistMind schema."
+  },
+  {
+    "case_id": "hodgkin_xray_structure_inference",
+    "scientist": "Dorothy Crowfoot Hodgkin",
+    "source_type": "Nobel facts",
+    "sources": [
+      "https://www.nobelprize.org/prizes/chemistry/1964/hodgkin/facts/"
+    ],
+    "notes": "Structured from official NobelPrize.org facts or lecture pages; paraphrased for ScientistMind schema."
+  },
+  {
+    "case_id": "higgs_mechanism_prediction_confirmation",
+    "scientist": "Peter Higgs",
+    "source_type": "Nobel facts",
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/2013/higgs/facts/"
+    ],
+    "notes": "Structured from official NobelPrize.org facts or lecture pages; paraphrased for ScientistMind schema."
+  }
+]

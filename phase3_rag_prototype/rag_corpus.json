@@ -60,6 +60,122 @@
     }
   },
   {
+    "id": "deep_case::curie_radioactivity_trace_isolation",
+    "title": "Marie Curie - Signal-guided trace isolation",
+    "doc_type": "deep_scientist_case",
+    "text": "Scientist: Marie Curie\nField: Radiochemistry\nDiscovery: Isolation and characterization of radium and polonium as new radioactive elements.\nThinking pattern: Signal-guided trace isolation\nWhat was discovered: Curie treated radioactivity as an atomic property and used activity measurements to follow tiny amounts of unknown substances through chemical separations, leading to radium and polonium.\nHow it was discovered: She noticed that some minerals were more radioactive than their uranium or thorium content could explain, then used repeated chemical separation plus radiation measurements to concentrate the unknown active material.\nTurning points: Measured uranium and thorium compounds and found radioactivity persisted through chemical and physical changes.; Observed pitchblende and related minerals had excess activity beyond known radioactive elements.; Hypothesized that the excess signal came from a small amount of a new highly radioactive substance.; Followed activity through fractional chemical separations until radium and polonium could be distinguished.; Used spectral evidence and atomic-weight measurements to establish radium as a chemical element.\nHypothesis: If radioactivity is an atomic property, excess mineral activity can be used as a quantitative tracer for previously unknown elements.\nValidation: Measure activity after each separation step.; Check whether activity concentrates with a specific chemical fraction.; Confirm new spectral lines as enrichment increases.; Determine atomic weight and periodic-table placement.; Show that radioactivity persists independent of chemical combination.\nAgent template: Detect signal excess beyond known components -> Treat the signal as a tracer -> Separate candidate fractions -> Measure after every separation -> Concentrate the causal component -> Confirm identity with independent evidence\nSuitable tasks: trace discovery; analytical chemistry; hidden component identification; materials characterization",
+    "metadata": {
+      "scientist": "Marie Curie",
+      "field": "Radiochemistry",
+      "pattern": "Signal-guided trace isolation",
+      "sources": [
+        "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/",
+        "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/facts/"
+      ]
+    }
+  },
+  {
+    "id": "deep_case::einstein_photoelectric_quantum_reframe",
+    "title": "Albert Einstein - Anomaly-to-quantum reframing",
+    "doc_type": "deep_scientist_case",
+    "text": "Scientist: Albert Einstein\nField: Theoretical physics\nDiscovery: Law of the photoelectric effect through light quanta.\nThinking pattern: Anomaly-to-quantum reframing\nWhat was discovered: Einstein explained the photoelectric effect by treating light as packets of fixed energy related to frequency, making sense of observations that wave intensity alone could not explain.\nHow it was discovered: He reframed the conflict between observed electron emission thresholds and classical wave expectations by changing the representation of light energy.\nTurning points: Recognized that light intensity was not the decisive variable for electron liberation.; Focused on the frequency threshold as the key discriminating observation.; Adopted energy quanta as the explanatory unit.; Derived a testable relationship between photon energy and emitted electron behavior.; Connected the explanation to a broader theoretical shift toward quantum physics.\nHypothesis: A puzzling threshold phenomenon can be resolved if the interacting entity is represented as discrete energy packets rather than a continuous wave alone.\nValidation: Measure electron emission as a function of light frequency.; Test the existence of a minimum threshold frequency.; Compare kinetic energy predictions against observed stopping potentials.; Check whether intensity changes electron count rather than emission threshold.\nAgent template: Identify a variable that violates classical expectation -> Find the threshold or discontinuity -> Change the representation of the causal entity -> Derive a quantitative prediction -> Compare with decisive measurements\nSuitable tasks: anomaly explanation; theoretical reframing; threshold phenomena; mechanism clarification",
+    "metadata": {
+      "scientist": "Albert Einstein",
+      "field": "Theoretical physics",
+      "pattern": "Anomaly-to-quantum reframing",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+        "https://www.nobelprize.org/prizes/physics/1921/einstein/lecture/"
+      ]
+    }
+  },
+  {
+    "id": "deep_case::mcclintock_mobile_elements_cytogenetic_pattern",
+    "title": "Barbara McClintock - Pattern-rich organism observation",
+    "doc_type": "deep_scientist_case",
+    "text": "Scientist: Barbara McClintock\nField: Genetics\nDiscovery: Mobile genetic elements that can alter nearby gene activity.\nThinking pattern: Pattern-rich organism observation\nWhat was discovered: McClintock showed that genetic elements can change position on chromosomes and that this movement can activate or inactivate nearby genes.\nHow it was discovered: She combined detailed maize phenotype observation with chromosome-level cytogenetic analysis, treating irregular kernel color patterns as evidence of dynamic genome behavior rather than noise.\nTurning points: Tracked maize kernel color variation across generations.; Linked visible hereditary traits to chromosome changes.; Interpreted mutable loci as controlled genomic events.; Proposed that genome structure responds to internal challenge.; Maintained the explanation despite delayed community acceptance.\nHypothesis: Unexpected phenotype mosaics can reveal active genome-level control mechanisms when traced across organismal, cellular, and chromosomal scales.\nValidation: Follow inheritance patterns across generations.; Connect phenotype changes to chromosome behavior.; Test whether element movement changes nearby gene expression.; Look for reversible or recurring mutation patterns.\nAgent template: Treat rich phenotype variation as data -> Track patterns across generations -> Map observations to physical substrate -> Infer dynamic control mechanism -> Validate reversibility or positional effects\nSuitable tasks: genetics; developmental biology; complex phenotype analysis; multi-scale biological mechanisms",
+    "metadata": {
+      "scientist": "Barbara McClintock",
+      "field": "Genetics",
+      "pattern": "Pattern-rich organism observation",
+      "sources": [
+        "https://www.nobelprize.org/prizes/medicine/1983/mcclintock/facts/",
+        "https://www.nobelprize.org/prizes/medicine/1983/mcclintock/lecture/"
+      ]
+    }
+  },
+  {
+    "id": "deep_case::tu_artemisinin_tradition_to_active_compound",
+    "title": "Tu Youyou - Historical knowledge to active mechanism",
+    "doc_type": "deep_scientist_case",
+    "text": "Scientist: Tu Youyou\nField: Medicinal chemistry\nDiscovery: Artemisinin as a highly effective antimalarial therapy.\nThinking pattern: Historical knowledge to active mechanism\nWhat was discovered: Tu Youyou identified sweet wormwood as a source of artemisinin, a compound that inhibits the malaria parasite and became the basis for life-saving therapies.\nHow it was discovered: She screened traditional herbal knowledge under urgent biomedical constraints, then converted historical descriptions into extractable, testable chemical hypotheses.\nTurning points: Focused on malaria after existing therapies had become insufficient.; Searched traditional medical texts and candidate herbs for leads.; Selected sweet wormwood as a priority candidate.; Adjusted extraction logic to preserve the active antimalarial substance.; Validated artemisinin activity against malaria parasites.\nHypothesis: Historical therapeutic knowledge can become modern drug discovery evidence when translated into controlled extraction, activity testing, and chemical isolation.\nValidation: Screen candidate preparations for parasite inhibition.; Vary extraction conditions to preserve activity.; Isolate and characterize the active compound.; Confirm therapeutic effect in biological and clinical settings.\nAgent template: Mine historical or empirical knowledge -> Convert descriptions into candidate mechanisms -> Design extraction or preparation tests -> Screen for functional activity -> Isolate active component -> Validate in disease-relevant assays\nSuitable tasks: drug discovery; natural products; traditional knowledge translation; screening strategy",
+    "metadata": {
+      "scientist": "Tu Youyou",
+      "field": "Medicinal chemistry",
+      "pattern": "Historical knowledge to active mechanism",
+      "sources": [
+        "https://www.nobelprize.org/prizes/medicine/2015/tu/facts/",
+        "https://www.nobelprize.org/prizes/medicine/2015/tu/lecture/"
+      ]
+    }
+  },
+  {
+    "id": "deep_case::fleming_penicillin_contamination_clue",
+    "title": "Alexander Fleming - Contamination-as-clue discovery",
+    "doc_type": "deep_scientist_case",
+    "text": "Scientist: Alexander Fleming\nField: Microbiology\nDiscovery: Penicillin and its antibacterial effect.\nThinking pattern: Contamination-as-clue discovery\nWhat was discovered: Fleming observed that mold growing near bacterial cultures inhibited bacterial growth, leading to penicillin as a basis for antibacterial medicine.\nHow it was discovered: He treated an accidental culture contamination as a meaningful biological interaction rather than discarding it as failed technique.\nTurning points: Observed mold growth in a bacterial culture dish.; Noted a clear zone where bacterial growth was impeded near the mold.; Inferred that the mold produced an antibacterial substance.; Named the active substance penicillin.; Connected a local observation to treatment of bacterial infections.\nHypothesis: A contamination pattern can expose an antagonistic biological mechanism if the spatial relation between contaminant and target is systematic.\nValidation: Repeat growth inhibition with mold-containing material.; Separate the active substance from the mold.; Test effect against multiple bacterial strains.; Assess whether the effect is selective and reproducible.\nAgent template: Notice an accidental deviation -> Check whether the deviation has structure -> Infer the interaction mechanism -> Extract the causal factor -> Test reproducibility and scope\nSuitable tasks: microbiology; unexpected observation; natural product screening; failure reinterpretation",
+    "metadata": {
+      "scientist": "Alexander Fleming",
+      "field": "Microbiology",
+      "pattern": "Contamination-as-clue discovery",
+      "sources": [
+        "https://www.nobelprize.org/prizes/medicine/1945/fleming/facts/"
+      ]
+    }
+  },
+  {
+    "id": "deep_case::sanger_insulin_sequence_decomposition",
+    "title": "Frederick Sanger - Molecular decomposition and ordering",
+    "doc_type": "deep_scientist_case",
+    "text": "Scientist: Frederick Sanger\nField: Biochemistry\nDiscovery: Amino acid sequence and chain linkage of insulin.\nThinking pattern: Molecular decomposition and ordering\nWhat was discovered: Sanger determined the amino acid sequences in insulin's two chains and how they are linked, showing that proteins have defined chemical sequences.\nHow it was discovered: He broke insulin into smaller fragments, separated them by electrophoresis and chromatography, and reconstructed the molecular order from overlapping evidence.\nTurning points: Selected insulin as a tractable but meaningful protein target.; Used chemical cleavage to break the molecule into analyzable pieces.; Separated fragments using electrophoresis and chromatography.; Determined amino acid sequences in two chains.; Established how the chains were linked together.\nHypothesis: A complex biomolecule can be understood by decomposing it into fragments whose overlaps reconstruct a precise sequence and architecture.\nValidation: Generate reproducible fragments with controlled cleavage.; Separate and identify fragment composition.; Use overlaps to reconstruct sequence order.; Confirm linkage sites with independent chemical evidence.\nAgent template: Choose a representative complex molecule -> Break it into informative fragments -> Separate fragments cleanly -> Infer local order -> Assemble global structure from overlaps -> Validate linkages independently\nSuitable tasks: biochemistry; protein analysis; molecular structure; sequence reconstruction",
+    "metadata": {
+      "scientist": "Frederick Sanger",
+      "field": "Biochemistry",
+      "pattern": "Molecular decomposition and ordering",
+      "sources": [
+        "https://www.nobelprize.org/prizes/chemistry/1958/sanger/facts/"
+      ]
+    }
+  },
+  {
+    "id": "deep_case::hodgkin_xray_structure_inference",
+    "title": "Dorothy Crowfoot Hodgkin - Indirect image-to-structure inference",
+    "doc_type": "deep_scientist_case",
+    "text": "Scientist: Dorothy Crowfoot Hodgkin\nField: Structural chemistry\nDiscovery: X-ray structure determination of important biochemical substances including penicillin and vitamin B12.\nThinking pattern: Indirect image-to-structure inference\nWhat was discovered: Hodgkin used X-ray diffraction patterns, extensive calculations, and careful analysis to determine complex biochemical structures.\nHow it was discovered: She converted indirect diffraction images into molecular structures by combining crystallographic measurement, computation, and chemical reasoning.\nTurning points: Used crystal diffraction images as indirect structural evidence.; Worked on increasingly complex biochemical molecules.; Determined the structure of penicillin in 1946.; Solved vitamin B12 structure in 1956.; Showed that indirect physical measurements could reveal biological molecular architecture.\nHypothesis: A hidden molecular structure can be inferred from indirect measurement patterns if geometry, chemistry, and computation constrain the solution space.\nValidation: Collect high-quality diffraction patterns.; Use chemical constraints to limit possible structures.; Run calculations to fit observed diffraction data.; Check the inferred model against independent chemical knowledge.\nAgent template: Capture indirect measurement pattern -> Translate measurement into constraints -> Combine computation with domain chemistry -> Build candidate structure -> Validate against independent evidence\nSuitable tasks: structural biology; molecular imaging; inverse problems; instrument-enabled discovery",
+    "metadata": {
+      "scientist": "Dorothy Crowfoot Hodgkin",
+      "field": "Structural chemistry",
+      "pattern": "Indirect image-to-structure inference",
+      "sources": [
+        "https://www.nobelprize.org/prizes/chemistry/1964/hodgkin/facts/"
+      ]
+    }
+  },
+  {
+    "id": "deep_case::higgs_mechanism_prediction_confirmation",
+    "title": "Peter Higgs - Theory-predicted entity confirmation",
+    "doc_type": "deep_scientist_case",
+    "text": "Scientist: Peter Higgs\nField: Particle physics\nDiscovery: Theoretical mechanism explaining the origin of mass for subatomic particles, later confirmed by the Higgs particle.\nThinking pattern: Theory-predicted entity confirmation\nWhat was discovered: Higgs proposed a mechanism implying a fundamental particle; decades later, ATLAS and CMS experiments at CERN confirmed the predicted particle.\nHow it was discovered: He addressed a theoretical gap in how particles acquire mass by proposing a mechanism with a concrete experimental consequence.\nTurning points: Identified mass generation as a core gap in particle physics.; Proposed a mechanism compatible with field-theoretic structure.; Derived the implication of a new particle associated with the mechanism.; Waited for experimental capability sufficient to test the prediction.; Received confirmation through ATLAS and CMS observations at the Large Hadron Collider.\nHypothesis: A theory that closes a deep consistency gap gains scientific force when it predicts a new entity that later experiments can search for directly.\nValidation: Derive a specific predicted particle or signature.; Define expected energy range and decay channels.; Build experiments with sufficient sensitivity.; Require independent confirmation from separate detectors.\nAgent template: Locate a theoretical consistency gap -> Propose a mechanism that closes it -> Derive a concrete observable consequence -> Specify search signatures -> Use independent experiments for confirmation\nSuitable tasks: theory building; particle physics; prediction-driven discovery; large-scale experimental validation",
+    "metadata": {
+      "scientist": "Peter Higgs",
+      "field": "Particle physics",
+      "pattern": "Theory-predicted entity confirmation",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2013/higgs/facts/"
+      ]
+    }
+  },
+  {
     "id": "physics_index::1050",
     "title": "John Clarke - Physics Nobel 2025",
     "doc_type": "physics_nobel_index",
@@ -1279,6 +1395,84 @@
         "J. Michael Kosterlitz",
         "Roy J. Glauber",
         "Alexei Abrikosov"
+      ]
+    }
+  },
+  {
+    "id": "pattern::signal_guided_trace_isolation",
+    "title": "Signal-Guided Trace Isolation",
+    "doc_type": "thinking_pattern",
+    "text": "Pattern ID: signal_guided_trace_isolation\nPattern name: Signal-Guided Trace Isolation\nChinese name: 信号引导的微量成分分离\nDefinition: 把异常强、稳定或可量化的信号当作追踪器，用连续分离和独立验证找到隐藏成分。\nCore question: Which hidden component follows the signal through every separation step?\nResearch logic: 先确认异常信号不是测量误差或已知成分导致。; 把信号作为定量追踪指标，而不是只依赖肉眼观察或先验分类。; 每完成一次分离就重新测量信号，判断目标成分进入了哪个部分。; 在高度富集后，用光谱、结构、化学或功能证据独立确认身份。\nInput signals: 样品整体表现强于已知成分总和; 目标成分含量很低但有清晰可测信号; 需要从复杂混合物中找隐藏活性物质; 问题涉及放射性、催化活性、药物活性、光谱峰或微量杂质\nBest for: trace component discovery; natural products; analytical chemistry; materials characterization\nAvoid when: the signal is not stable enough to track; there is no independent way to confirm identity\nPattern steps: Detect signal excess beyond known components -> Treat the signal as a tracer -> Separate candidate fractions -> Measure after every separation -> Concentrate the causal component -> Confirm identity with independent evidence\nOutput schema: Signal anomaly; Known components to rule out; Separation and tracking strategy; Candidate hidden component; Independent confirmation evidence\nExample questions: What impurity causes this unusually high catalytic activity?; How can we isolate the active compound in this plant extract?; Which trace phase explains this unexpected photoluminescence peak?\nFailure modes: 把不稳定噪声误当成可追踪信号; 分离过程改变了真正活性成分; 只看到信号富集，没有用独立方法确认身份\nCritique questions: 信号是否随同一成分稳定迁移？; 有没有已知成分组合可以解释这个信号？; 最终身份能否被第二种方法确认？",
+    "metadata": {
+      "pattern_id": "signal_guided_trace_isolation",
+      "source_level": "deep_case",
+      "source_scientists": [
+        "Marie Curie"
+      ]
+    }
+  },
+  {
+    "id": "pattern::historical_knowledge_to_active_mechanism",
+    "title": "Historical Knowledge to Active Mechanism",
+    "doc_type": "thinking_pattern",
+    "text": "Pattern ID: historical_knowledge_to_active_mechanism\nPattern name: Historical Knowledge to Active Mechanism\nChinese name: 历史经验到活性机制转译\nDefinition: 把传统经验、旧文献或长期实践转化为可控候选物、实验条件和活性机制。\nCore question: Which part of historical knowledge can be translated into a testable active mechanism?\nResearch logic: 先把历史经验拆成材料、制备条件、适应症和观察指标。; 保留经验线索，但用现代实验定义可测试变量。; 系统改变制备或提取条件，寻找活性保持或消失的边界。; 把有效经验进一步推进到活性成分、作用机制和标准化验证。\nInput signals: 传统知识或旧文献中存在反复出现的有效线索; 现代问题缺少足够候选方向; 需要从经验配方转向活性物质或机制; 研究涉及天然产物、药物筛选、经验工程或历史实验记录\nBest for: natural product discovery; drug screening; traditional knowledge translation; historical data mining\nAvoid when: historical claim cannot be operationalized; ethical or safety constraints prevent testing\nPattern steps: Mine historical or empirical knowledge -> Convert descriptions into candidate mechanisms -> Design extraction or preparation tests -> Screen for functional activity -> Isolate active component -> Validate in disease-relevant assays\nOutput schema: Historical clue; Modern testable translation; Candidate preparation or intervention; Activity assay; Mechanism and standardization plan\nExample questions: How can traditional plant knowledge guide antimalarial screening?; Which old alloy processing recipe might reveal a modern materials mechanism?; How can historical clinical observations become testable drug hypotheses?\nFailure modes: 把传统说法直接当成机制结论; 忽略制备条件导致活性消失; 只验证经验有效性，没有推进到可复用机制\nCritique questions: 历史线索中哪个变量最可能决定活性？; 活性是否能在现代标准化条件下复现？; 能否从经验效果走到明确机制？",
+    "metadata": {
+      "pattern_id": "historical_knowledge_to_active_mechanism",
+      "source_level": "deep_case",
+      "source_scientists": [
+        "Tu Youyou"
+      ]
+    }
+  },
+  {
+    "id": "pattern::pattern_rich_organism_observation",
+    "title": "Pattern-Rich Organism Observation",
+    "doc_type": "thinking_pattern",
+    "text": "Pattern ID: pattern_rich_organism_observation\nPattern name: Pattern-Rich Organism Observation\nChinese name: 复杂表型模式追踪\nDefinition: 把复杂表型中的斑驳、突变、可逆变化或世代差异视作机制线索，跨尺度追踪到物理载体。\nCore question: What hidden control mechanism explains the recurring phenotype pattern?\nResearch logic: 先记录复杂表型的空间、时间和世代模式。; 判断这些模式是否稳定、可遗传、可逆或与环境挑战相关。; 把宏观表型连接到细胞、染色体、分子或调控层面的载体。; 提出能解释多数变化的动态控制机制，并用追踪实验验证。\nInput signals: 复杂生物表型看似噪声但反复出现; 突变、表达或发育结果存在空间斑块或世代差异; 需要连接表型、遗传和细胞物理结构; 研究对象是植物、动物、细胞群体或发育系统\nBest for: genetics; developmental biology; cell-state transitions; multi-scale biological mechanisms\nAvoid when: phenotype variation is not measurable; lineage or generational tracking is impossible\nPattern steps: Treat rich phenotype variation as data -> Track patterns across generations -> Map observations to physical substrate -> Infer dynamic control mechanism -> Validate reversibility or positional effects\nOutput schema: Observed phenotype pattern; Tracking across scale or generation; Candidate substrate; Mechanism hypothesis; Validation with recurrence or reversibility\nExample questions: Why do some cell colonies switch states in a patterned way?; How can mosaic plant phenotypes reveal genome regulation?; What explains recurring developmental defects across generations?\nFailure modes: 只描述表型，不追踪到机制载体; 把随机个体差异误认为调控机制; 缺少跨尺度验证，导致解释停留在故事层面\nCritique questions: 这个表型模式是否可重复追踪？; 哪个物理或分子载体能承载这个变化？; 是否存在可逆性或位置效应证据？",
+    "metadata": {
+      "pattern_id": "pattern_rich_organism_observation",
+      "source_level": "deep_case",
+      "source_scientists": [
+        "Barbara McClintock"
+      ]
+    }
+  },
+  {
+    "id": "pattern::contamination_as_clue_discovery",
+    "title": "Contamination-as-Clue Discovery",
+    "doc_type": "thinking_pattern",
+    "text": "Pattern ID: contamination_as_clue_discovery\nPattern name: Contamination-as-Clue Discovery\nChinese name: 污染作为机制线索\nDefinition: 把失败、污染或意外偏差中有结构的部分保留下来，判断它是否暴露了真实相互作用。\nCore question: Is the accident random noise, or does it reveal a reproducible interaction?\nResearch logic: 先区分无结构事故和有空间、时间或剂量关系的异常。; 围绕异常位置或条件寻找相互作用对象。; 把事故转化为可重复实验，而不是只记录一次偶然发现。; 提取或控制导致异常的因素，评估作用范围和选择性。\nInput signals: 实验失败但失败结果呈现清晰结构; 污染物、边界条件或偶然处理改变了目标系统; 异常表现为空间抑制、局部增强、突变或选择性效应; 研究涉及微生物、细胞、材料老化或复杂实验流程\nBest for: unexpected observations; microbiology; failure analysis; natural product screening\nAvoid when: the accident cannot be reconstructed; the deviation has no measurable structure\nPattern steps: Notice an accidental deviation -> Check whether the deviation has structure -> Infer the interaction mechanism -> Extract the causal factor -> Test reproducibility and scope\nOutput schema: Accidental observation; Evidence of structure; Interaction hypothesis; Reproduction and control experiment; Causal factor and scope\nExample questions: Why did a contaminated culture inhibit nearby growth?; Can a failed synthesis reveal a stabilizing impurity?; Which accidental processing step improved device lifetime?\nFailure modes: 浪漫化偶然发现，忽略复现实验; 没有区分污染源和真正因果因素; 只关注结果，不研究相互作用边界\nCritique questions: 异常是否有清晰空间或条件结构？; 能否故意重建这个事故？; 真正因果因素是污染物本身还是实验环境改变？",
+    "metadata": {
+      "pattern_id": "contamination_as_clue_discovery",
+      "source_level": "deep_case",
+      "source_scientists": [
+        "Alexander Fleming"
+      ]
+    }
+  },
+  {
+    "id": "pattern::molecular_decomposition_and_ordering",
+    "title": "Molecular Decomposition and Ordering",
+    "doc_type": "thinking_pattern",
+    "text": "Pattern ID: molecular_decomposition_and_ordering\nPattern name: Molecular Decomposition and Ordering\nChinese name: 分子拆解与序列重构\nDefinition: 把复杂分子拆成可识别片段，再用重叠关系、分离证据和独立验证重建整体结构。\nCore question: How can local fragments be assembled into the global molecular order?\nResearch logic: 选择足够重要且可被拆解的复杂对象。; 用受控方法生成信息量高的片段。; 通过分离、鉴定和重叠关系建立局部顺序。; 用独立证据确认链连接、修饰或空间结构。\nInput signals: 目标对象太复杂，无法直接整体解析; 可以稳定地产生片段、谱图、短序列或局部结构; 需要从局部证据重建全局顺序; 研究涉及蛋白、核酸、多糖、高分子或复杂材料单元\nBest for: protein analysis; sequence reconstruction; polymer chemistry; biomolecular structure\nAvoid when: fragmentation is uncontrolled; fragments cannot be linked by overlap or constraints\nPattern steps: Choose a representative complex molecule -> Break it into informative fragments -> Separate fragments cleanly -> Infer local order -> Assemble global structure from overlaps -> Validate linkages independently\nOutput schema: Target complex object; Fragmentation strategy; Separation and identification; Assembly logic; Independent validation\nExample questions: How can we infer a protein sequence from fragment data?; How can polymer chain architecture be reconstructed from partial measurements?; Which molecular fragments explain this natural product structure?\nFailure modes: 碎片生成不可控，导致重构不唯一; 只靠局部相似性拼接，缺少重叠证据; 没有验证关键连接点\nCritique questions: 片段是否覆盖了整个对象？; 重叠关系是否足以排除替代排序？; 关键连接是否有独立证据？",
+    "metadata": {
+      "pattern_id": "molecular_decomposition_and_ordering",
+      "source_level": "deep_case",
+      "source_scientists": [
+        "Frederick Sanger"
+      ]
+    }
+  },
+  {
+    "id": "pattern::indirect_image_to_structure_inference",
+    "title": "Indirect Image-to-Structure Inference",
+    "doc_type": "thinking_pattern",
+    "text": "Pattern ID: indirect_image_to_structure_inference\nPattern name: Indirect Image-to-Structure Inference\nChinese name: 间接图像到结构推断\nDefinition: 从衍射、谱图、投影或其他间接图像中提取约束，结合计算和领域知识反推出隐藏结构。\nCore question: What hidden structure best satisfies the indirect measurement constraints?\nResearch logic: 把间接测量结果转化为几何、能量、化学或统计约束。; 利用计算和领域知识缩小候选结构空间。; 反复比较候选结构与观测图样的匹配程度。; 用独立实验或化学合理性检查最终结构。\nInput signals: 关键结构不能直接观察，只能看到衍射、谱图或投影; 有大量复杂图像或信号需要解释; 计算、成像和领域知识都不可或缺; 问题涉及结构生物学、材料相分析、医学影像或逆问题\nBest for: structural biology; inverse problems; molecular imaging; materials phase identification\nAvoid when: indirect data are too sparse to constrain models; there is no independent validation route\nPattern steps: Capture indirect measurement pattern -> Translate measurement into constraints -> Combine computation with domain chemistry -> Build candidate structure -> Validate against independent evidence\nOutput schema: Indirect data source; Extracted constraints; Candidate structure model; Fit and uncertainty; Independent validation\nExample questions: How can diffraction data reveal a complex molecule?; What structure explains these cryo-EM density features?; How can imaging projections reconstruct a hidden material phase?\nFailure modes: 约束不足导致多个结构都能解释数据; 计算拟合很好但化学或物理上不合理; 缺少独立验证，容易过拟合图像\nCritique questions: 间接数据提供了哪些硬约束？; 哪些候选结构同样可能？; 最终结构如何被独立验证？",
+    "metadata": {
+      "pattern_id": "indirect_image_to_structure_inference",
+      "source_level": "deep_case",
+      "source_scientists": [
+        "Dorothy Crowfoot Hodgkin"
       ]
     }
   }

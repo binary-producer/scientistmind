@@ -162,6 +162,333 @@
       "https://www.nobelprize.org/prizes/medicine/2023/kariko/facts/",
       "https://www.nobelprize.org/prizes/medicine/2023/kariko/interview/"
     ]
+  },
+  {
+    "id": "curie_radioactivity_trace_isolation",
+    "scientist": "Marie Curie",
+    "field": "Radiochemistry",
+    "source_type": "Nobel lecture and Nobel facts",
+    "main_discovery": "Isolation and characterization of radium and polonium as new radioactive elements.",
+    "thinking_pattern_name": "Signal-guided trace isolation",
+    "what_was_discovered": "Curie treated radioactivity as an atomic property and used activity measurements to follow tiny amounts of unknown substances through chemical separations, leading to radium and polonium.",
+    "how_it_was_discovered": "She noticed that some minerals were more radioactive than their uranium or thorium content could explain, then used repeated chemical separation plus radiation measurements to concentrate the unknown active material.",
+    "turning_points": [
+      "Measured uranium and thorium compounds and found radioactivity persisted through chemical and physical changes.",
+      "Observed pitchblende and related minerals had excess activity beyond known radioactive elements.",
+      "Hypothesized that the excess signal came from a small amount of a new highly radioactive substance.",
+      "Followed activity through fractional chemical separations until radium and polonium could be distinguished.",
+      "Used spectral evidence and atomic-weight measurements to establish radium as a chemical element."
+    ],
+    "hypothesis": "If radioactivity is an atomic property, excess mineral activity can be used as a quantitative tracer for previously unknown elements.",
+    "validation": [
+      "Measure activity after each separation step.",
+      "Check whether activity concentrates with a specific chemical fraction.",
+      "Confirm new spectral lines as enrichment increases.",
+      "Determine atomic weight and periodic-table placement.",
+      "Show that radioactivity persists independent of chemical combination."
+    ],
+    "agent_template": [
+      "Detect signal excess beyond known components",
+      "Treat the signal as a tracer",
+      "Separate candidate fractions",
+      "Measure after every separation",
+      "Concentrate the causal component",
+      "Confirm identity with independent evidence"
+    ],
+    "suitable_tasks": [
+      "trace discovery",
+      "analytical chemistry",
+      "hidden component identification",
+      "materials characterization"
+    ],
+    "sources": [
+      "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/",
+      "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/facts/"
+    ]
+  },
+  {
+    "id": "einstein_photoelectric_quantum_reframe",
+    "scientist": "Albert Einstein",
+    "field": "Theoretical physics",
+    "source_type": "Nobel facts and Nobel lecture page",
+    "main_discovery": "Law of the photoelectric effect through light quanta.",
+    "thinking_pattern_name": "Anomaly-to-quantum reframing",
+    "what_was_discovered": "Einstein explained the photoelectric effect by treating light as packets of fixed energy related to frequency, making sense of observations that wave intensity alone could not explain.",
+    "how_it_was_discovered": "He reframed the conflict between observed electron emission thresholds and classical wave expectations by changing the representation of light energy.",
+    "turning_points": [
+      "Recognized that light intensity was not the decisive variable for electron liberation.",
+      "Focused on the frequency threshold as the key discriminating observation.",
+      "Adopted energy quanta as the explanatory unit.",
+      "Derived a testable relationship between photon energy and emitted electron behavior.",
+      "Connected the explanation to a broader theoretical shift toward quantum physics."
+    ],
+    "hypothesis": "A puzzling threshold phenomenon can be resolved if the interacting entity is represented as discrete energy packets rather than a continuous wave alone.",
+    "validation": [
+      "Measure electron emission as a function of light frequency.",
+      "Test the existence of a minimum threshold frequency.",
+      "Compare kinetic energy predictions against observed stopping potentials.",
+      "Check whether intensity changes electron count rather than emission threshold."
+    ],
+    "agent_template": [
+      "Identify a variable that violates classical expectation",
+      "Find the threshold or discontinuity",
+      "Change the representation of the causal entity",
+      "Derive a quantitative prediction",
+      "Compare with decisive measurements"
+    ],
+    "suitable_tasks": [
+      "anomaly explanation",
+      "theoretical reframing",
+      "threshold phenomena",
+      "mechanism clarification"
+    ],
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+      "https://www.nobelprize.org/prizes/physics/1921/einstein/lecture/"
+    ]
+  },
+  {
+    "id": "mcclintock_mobile_elements_cytogenetic_pattern",
+    "scientist": "Barbara McClintock",
+    "field": "Genetics",
+    "source_type": "Nobel facts and Nobel lecture page",
+    "main_discovery": "Mobile genetic elements that can alter nearby gene activity.",
+    "thinking_pattern_name": "Pattern-rich organism observation",
+    "what_was_discovered": "McClintock showed that genetic elements can change position on chromosomes and that this movement can activate or inactivate nearby genes.",
+    "how_it_was_discovered": "She combined detailed maize phenotype observation with chromosome-level cytogenetic analysis, treating irregular kernel color patterns as evidence of dynamic genome behavior rather than noise.",
+    "turning_points": [
+      "Tracked maize kernel color variation across generations.",
+      "Linked visible hereditary traits to chromosome changes.",
+      "Interpreted mutable loci as controlled genomic events.",
+      "Proposed that genome structure responds to internal challenge.",
+      "Maintained the explanation despite delayed community acceptance."
+    ],
+    "hypothesis": "Unexpected phenotype mosaics can reveal active genome-level control mechanisms when traced across organismal, cellular, and chromosomal scales.",
+    "validation": [
+      "Follow inheritance patterns across generations.",
+      "Connect phenotype changes to chromosome behavior.",
+      "Test whether element movement changes nearby gene expression.",
+      "Look for reversible or recurring mutation patterns."
+    ],
+    "agent_template": [
+      "Treat rich phenotype variation as data",
+      "Track patterns across generations",
+      "Map observations to physical substrate",
+      "Infer dynamic control mechanism",
+      "Validate reversibility or positional effects"
+    ],
+    "suitable_tasks": [
+      "genetics",
+      "developmental biology",
+      "complex phenotype analysis",
+      "multi-scale biological mechanisms"
+    ],
+    "sources": [
+      "https://www.nobelprize.org/prizes/medicine/1983/mcclintock/facts/",
+      "https://www.nobelprize.org/prizes/medicine/1983/mcclintock/lecture/"
+    ]
+  },
+  {
+    "id": "tu_artemisinin_tradition_to_active_compound",
+    "scientist": "Tu Youyou",
+    "field": "Medicinal chemistry",
+    "source_type": "Nobel facts and Nobel lecture page",
+    "main_discovery": "Artemisinin as a highly effective antimalarial therapy.",
+    "thinking_pattern_name": "Historical knowledge to active mechanism",
+    "what_was_discovered": "Tu Youyou identified sweet wormwood as a source of artemisinin, a compound that inhibits the malaria parasite and became the basis for life-saving therapies.",
+    "how_it_was_discovered": "She screened traditional herbal knowledge under urgent biomedical constraints, then converted historical descriptions into extractable, testable chemical hypotheses.",
+    "turning_points": [
+      "Focused on malaria after existing therapies had become insufficient.",
+      "Searched traditional medical texts and candidate herbs for leads.",
+      "Selected sweet wormwood as a priority candidate.",
+      "Adjusted extraction logic to preserve the active antimalarial substance.",
+      "Validated artemisinin activity against malaria parasites."
+    ],
+    "hypothesis": "Historical therapeutic knowledge can become modern drug discovery evidence when translated into controlled extraction, activity testing, and chemical isolation.",
+    "validation": [
+      "Screen candidate preparations for parasite inhibition.",
+      "Vary extraction conditions to preserve activity.",
+      "Isolate and characterize the active compound.",
+      "Confirm therapeutic effect in biological and clinical settings."
+    ],
+    "agent_template": [
+      "Mine historical or empirical knowledge",
+      "Convert descriptions into candidate mechanisms",
+      "Design extraction or preparation tests",
+      "Screen for functional activity",
+      "Isolate active component",
+      "Validate in disease-relevant assays"
+    ],
+    "suitable_tasks": [
+      "drug discovery",
+      "natural products",
+      "traditional knowledge translation",
+      "screening strategy"
+    ],
+    "sources": [
+      "https://www.nobelprize.org/prizes/medicine/2015/tu/facts/",
+      "https://www.nobelprize.org/prizes/medicine/2015/tu/lecture/"
+    ]
+  },
+  {
+    "id": "fleming_penicillin_contamination_clue",
+    "scientist": "Alexander Fleming",
+    "field": "Microbiology",
+    "source_type": "Nobel facts",
+    "main_discovery": "Penicillin and its antibacterial effect.",
+    "thinking_pattern_name": "Contamination-as-clue discovery",
+    "what_was_discovered": "Fleming observed that mold growing near bacterial cultures inhibited bacterial growth, leading to penicillin as a basis for antibacterial medicine.",
+    "how_it_was_discovered": "He treated an accidental culture contamination as a meaningful biological interaction rather than discarding it as failed technique.",
+    "turning_points": [
+      "Observed mold growth in a bacterial culture dish.",
+      "Noted a clear zone where bacterial growth was impeded near the mold.",
+      "Inferred that the mold produced an antibacterial substance.",
+      "Named the active substance penicillin.",
+      "Connected a local observation to treatment of bacterial infections."
+    ],
+    "hypothesis": "A contamination pattern can expose an antagonistic biological mechanism if the spatial relation between contaminant and target is systematic.",
+    "validation": [
+      "Repeat growth inhibition with mold-containing material.",
+      "Separate the active substance from the mold.",
+      "Test effect against multiple bacterial strains.",
+      "Assess whether the effect is selective and reproducible."
+    ],
+    "agent_template": [
+      "Notice an accidental deviation",
+      "Check whether the deviation has structure",
+      "Infer the interaction mechanism",
+      "Extract the causal factor",
+      "Test reproducibility and scope"
+    ],
+    "suitable_tasks": [
+      "microbiology",
+      "unexpected observation",
+      "natural product screening",
+      "failure reinterpretation"
+    ],
+    "sources": [
+      "https://www.nobelprize.org/prizes/medicine/1945/fleming/facts/"
+    ]
+  },
+  {
+    "id": "sanger_insulin_sequence_decomposition",
+    "scientist": "Frederick Sanger",
+    "field": "Biochemistry",
+    "source_type": "Nobel facts",
+    "main_discovery": "Amino acid sequence and chain linkage of insulin.",
+    "thinking_pattern_name": "Molecular decomposition and ordering",
+    "what_was_discovered": "Sanger determined the amino acid sequences in insulin's two chains and how they are linked, showing that proteins have defined chemical sequences.",
+    "how_it_was_discovered": "He broke insulin into smaller fragments, separated them by electrophoresis and chromatography, and reconstructed the molecular order from overlapping evidence.",
+    "turning_points": [
+      "Selected insulin as a tractable but meaningful protein target.",
+      "Used chemical cleavage to break the molecule into analyzable pieces.",
+      "Separated fragments using electrophoresis and chromatography.",
+      "Determined amino acid sequences in two chains.",
+      "Established how the chains were linked together."
+    ],
+    "hypothesis": "A complex biomolecule can be understood by decomposing it into fragments whose overlaps reconstruct a precise sequence and architecture.",
+    "validation": [
+      "Generate reproducible fragments with controlled cleavage.",
+      "Separate and identify fragment composition.",
+      "Use overlaps to reconstruct sequence order.",
+      "Confirm linkage sites with independent chemical evidence."
+    ],
+    "agent_template": [
+      "Choose a representative complex molecule",
+      "Break it into informative fragments",
+      "Separate fragments cleanly",
+      "Infer local order",
+      "Assemble global structure from overlaps",
+      "Validate linkages independently"
+    ],
+    "suitable_tasks": [
+      "biochemistry",
+      "protein analysis",
+      "molecular structure",
+      "sequence reconstruction"
+    ],
+    "sources": [
+      "https://www.nobelprize.org/prizes/chemistry/1958/sanger/facts/"
+    ]
+  },
+  {
+    "id": "hodgkin_xray_structure_inference",
+    "scientist": "Dorothy Crowfoot Hodgkin",
+    "field": "Structural chemistry",
+    "source_type": "Nobel facts",
+    "main_discovery": "X-ray structure determination of important biochemical substances including penicillin and vitamin B12.",
+    "thinking_pattern_name": "Indirect image-to-structure inference",
+    "what_was_discovered": "Hodgkin used X-ray diffraction patterns, extensive calculations, and careful analysis to determine complex biochemical structures.",
+    "how_it_was_discovered": "She converted indirect diffraction images into molecular structures by combining crystallographic measurement, computation, and chemical reasoning.",
+    "turning_points": [
+      "Used crystal diffraction images as indirect structural evidence.",
+      "Worked on increasingly complex biochemical molecules.",
+      "Determined the structure of penicillin in 1946.",
+      "Solved vitamin B12 structure in 1956.",
+      "Showed that indirect physical measurements could reveal biological molecular architecture."
+    ],
+    "hypothesis": "A hidden molecular structure can be inferred from indirect measurement patterns if geometry, chemistry, and computation constrain the solution space.",
+    "validation": [
+      "Collect high-quality diffraction patterns.",
+      "Use chemical constraints to limit possible structures.",
+      "Run calculations to fit observed diffraction data.",
+      "Check the inferred model against independent chemical knowledge."
+    ],
+    "agent_template": [
+      "Capture indirect measurement pattern",
+      "Translate measurement into constraints",
+      "Combine computation with domain chemistry",
+      "Build candidate structure",
+      "Validate against independent evidence"
+    ],
+    "suitable_tasks": [
+      "structural biology",
+      "molecular imaging",
+      "inverse problems",
+      "instrument-enabled discovery"
+    ],
+    "sources": [
+      "https://www.nobelprize.org/prizes/chemistry/1964/hodgkin/facts/"
+    ]
+  },
+  {
+    "id": "higgs_mechanism_prediction_confirmation",
+    "scientist": "Peter Higgs",
+    "field": "Particle physics",
+    "source_type": "Nobel facts",
+    "main_discovery": "Theoretical mechanism explaining the origin of mass for subatomic particles, later confirmed by the Higgs particle.",
+    "thinking_pattern_name": "Theory-predicted entity confirmation",
+    "what_was_discovered": "Higgs proposed a mechanism implying a fundamental particle; decades later, ATLAS and CMS experiments at CERN confirmed the predicted particle.",
+    "how_it_was_discovered": "He addressed a theoretical gap in how particles acquire mass by proposing a mechanism with a concrete experimental consequence.",
+    "turning_points": [
+      "Identified mass generation as a core gap in particle physics.",
+      "Proposed a mechanism compatible with field-theoretic structure.",
+      "Derived the implication of a new particle associated with the mechanism.",
+      "Waited for experimental capability sufficient to test the prediction.",
+      "Received confirmation through ATLAS and CMS observations at the Large Hadron Collider."
+    ],
+    "hypothesis": "A theory that closes a deep consistency gap gains scientific force when it predicts a new entity that later experiments can search for directly.",
+    "validation": [
+      "Derive a specific predicted particle or signature.",
+      "Define expected energy range and decay channels.",
+      "Build experiments with sufficient sensitivity.",
+      "Require independent confirmation from separate detectors."
+    ],
+    "agent_template": [
+      "Locate a theoretical consistency gap",
+      "Propose a mechanism that closes it",
+      "Derive a concrete observable consequence",
+      "Specify search signatures",
+      "Use independent experiments for confirmation"
+    ],
+    "suitable_tasks": [
+      "theory building",
+      "particle physics",
+      "prediction-driven discovery",
+      "large-scale experimental validation"
+    ],
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/2013/higgs/facts/"
+    ]
   }
 ]
-
