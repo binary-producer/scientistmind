@@ -1,6 +1,7 @@
 param(
     [string]$VenvPath = ".venv",
     [string]$RequirementsPath = "streamlit_app\requirements.txt",
+    [switch]$BuildEmbeddingIndex,
     [switch]$RunApp
 )
 
@@ -35,6 +36,12 @@ Write-Host ""
 Write-Host "Virtual environment is ready."
 Write-Host "Activate it in this terminal with:"
 Write-Host "  . `"$VenvActivate`""
+
+if ($BuildEmbeddingIndex) {
+    Write-Host ""
+    Write-Host "Building local CPU embedding index..."
+    & $VenvPython (Join-Path $ProjectRoot "phase3_rag_prototype\build_embedding_index.py")
+}
 
 if ($RunApp) {
     Write-Host ""

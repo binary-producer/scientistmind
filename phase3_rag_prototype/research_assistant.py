@@ -8,7 +8,8 @@ PHASE2 = ROOT / "phase2_thinking_patterns"
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 sys.path.insert(0, str(PHASE2))
 
-from simple_retriever import search  # noqa: E402
+from hybrid_retriever import search_with_diagnostics as hybrid_search  # noqa: E402
+from simple_retriever import search as bm25_search  # noqa: E402
 from select_pattern import select_patterns  # noqa: E402
 
 
@@ -23,6 +24,9 @@ def compact_context(results, max_chars=900):
                 "title": item["title"],
                 "doc_type": item["doc_type"],
                 "score": item["score"],
+                "bm25_score": item.get("bm25_score"),
+                "vector_score": item.get("vector_score"),
+                "retrieval_sources": item.get("retrieval_sources", []),
                 "matched_terms": item.get("matched_terms", []),
                 "excerpt": text,
                 "sources": item.get("metadata", {}).get("sources", []),
@@ -37,6 +41,20 @@ def build_retrieval_query(problem, selected_patterns):
         pattern_terms.extend([pattern["display_name"], pattern["chinese_name"], pattern["pattern_id"]])
         pattern_terms.extend(pattern["steps"])
     return problem + " " + " ".join(pattern_terms)
+
+
+def retrieve(query, top_k, retrieval_mode):
+    if retrieval_mode == "bm25":
+        results = bm25_search(query, top_k=top_k)
+        return results, {
+            "retrieval_mode": "bm25",
+            "bm25_count": len(results),
+            "vector_count": 0,
+            "vector_status": "disabled",
+        }
+    if retrieval_mode == "hybrid":
+        return hybrid_search(query, top_k=top_k)
+    raise ValueError(f"Unknown retrieval_mode: {retrieval_mode}")
 
 
 def merge_diverse_results(primary_results, expanded_results, top_k):
@@ -82,15 +100,20 @@ def merge_diverse_results(primary_results, expanded_results, top_k):
     return merged
 
 
-def build_analysis_packet(problem, top_k=8):
+def build_analysis_packet(problem, top_k=8, retrieval_mode="hybrid"):
     selected_patterns = select_patterns(problem)
     retrieval_query = build_retrieval_query(problem, selected_patterns)
-    primary_results = search(problem, top_k=top_k * 2)
-    expanded_results = search(retrieval_query, top_k=top_k * 2)
+    primary_results, primary_diagnostics = retrieve(problem, top_k=top_k * 2, retrieval_mode=retrieval_mode)
+    expanded_results, expanded_diagnostics = retrieve(retrieval_query, top_k=top_k * 2, retrieval_mode=retrieval_mode)
     results = merge_diverse_results(primary_results, expanded_results, top_k=top_k)
     context = compact_context(results)
     return {
         "research_problem": problem,
+        "retrieval_mode": retrieval_mode,
+        "retrieval_diagnostics": {
+            "primary": primary_diagnostics,
+            "expanded": expanded_diagnostics,
+        },
         "selected_patterns": selected_patterns,
         "retrieved_context": context,
         "llm_prompt": build_llm_prompt(problem, selected_patterns, context),
@@ -110,6 +133,7 @@ def build_llm_prompt(problem, selected_patterns, context):
     context_block = "\n\n".join(
         [
             f"[{i+1}] {item['title']} ({item['doc_type']}, score={item['score']})\n"
+            f"Retrieval sources: {', '.join(item.get('retrieval_sources', []))}\n"
             f"Matched terms: {', '.join(item.get('matched_terms', []))}\n"
             f"{item['excerpt']}"
             for i, item in enumerate(context)
@@ -174,6 +198,9 @@ def heuristic_answer(problem, selected_patterns, context):
                 "title": item["title"],
                 "doc_type": item["doc_type"],
                 "score": item["score"],
+                "bm25_score": item.get("bm25_score"),
+                "vector_score": item.get("vector_score"),
+                "retrieval_sources": item.get("retrieval_sources", []),
                 "matched_terms": item.get("matched_terms", []),
             }
             for item in context[:5]
@@ -183,11 +210,17 @@ def heuristic_answer(problem, selected_patterns, context):
 
 
 def main():
-    if len(sys.argv) > 1:
-        problem = " ".join(sys.argv[1:])
-    else:
-        problem = "How can we improve the lifetime of perovskite solar cells?"
-    packet = build_analysis_packet(problem)
+    import argparse
+
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+
+    parser = argparse.ArgumentParser(description="Build a ScientistMind RAG analysis packet.")
+    parser.add_argument("problem", nargs="*", help="Research problem")
+    parser.add_argument("--retrieval-mode", choices=["hybrid", "bm25"], default="hybrid")
+    args = parser.parse_args()
+    problem = " ".join(args.problem) if args.problem else "How can we improve the lifetime of perovskite solar cells?"
+    packet = build_analysis_packet(problem, retrieval_mode=args.retrieval_mode)
     print(json.dumps(packet, ensure_ascii=False, indent=2))
 
 
