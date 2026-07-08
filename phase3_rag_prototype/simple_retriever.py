@@ -7,6 +7,7 @@ from collections import Counter, defaultdict
 
 BASE = pathlib.Path(__file__).resolve().parent
 TOKEN_RE = re.compile(r"[A-Za-z0-9_\-]+|[\u4e00-\u9fff]")
+STOP_TOKENS = {"的", "了", "在", "是", "和", "与", "或", "及", "如", "何", "么"}
 
 QUERY_EXPANSIONS = {
     "battery": ["cathode", "anode", "electrode", "lithium", "ion", "energy", "density"],
@@ -22,6 +23,10 @@ QUERY_EXPANSIONS = {
     "mrna": ["rna", "nucleoside", "modification", "inflammation", "protein"],
     "crispr": ["cas9", "guide", "rna", "gene", "editing", "programmable"],
     "protein": ["enzyme", "biological", "mechanism", "design"],
+    "catalyst": ["catalysis", "active", "site", "selectivity", "material", "structure"],
+    "catalysis": ["catalyst", "active", "site", "selectivity", "reaction", "mechanism"],
+    "co2": ["catalyst", "catalysis", "selectivity", "active", "site", "reaction"],
+    "selectivity": ["catalyst", "catalysis", "active", "site", "reaction"],
     "detector": ["measurement", "instrument", "sensitivity", "signal", "calibration"],
     "measurement": ["detector", "instrument", "precision", "resolution", "calibration"],
     "gravitational": ["ligo", "waves", "detector", "signal", "measurement"],
@@ -39,6 +44,10 @@ CHINESE_EXPANSIONS = {
     "降解": ["失效", "稳定性", "寿命", "界面", "缺陷"],
     "蛋白": ["酶", "生物", "机制", "设计"],
     "基因": ["crispr", "cas9", "rna", "编辑"],
+    "催化剂": ["catalyst", "catalysis", "active", "site", "selectivity", "材料", "结构"],
+    "催化": ["catalyst", "catalysis", "active", "site", "selectivity", "机制"],
+    "选择性": ["selectivity", "catalyst", "catalysis", "active", "site"],
+    "还原": ["reduction", "reaction", "mechanism", "catalyst"],
     "探测器": ["测量", "仪器", "灵敏度", "信号", "校准"],
     "测量": ["探测器", "仪器", "精度", "分辨率", "校准"],
     "异常": ["意外", "信号", "现象", "假象"],
@@ -53,7 +62,7 @@ DOC_TYPE_BOOSTS = {
 
 
 def tokenize(text):
-    return [tok.lower() for tok in TOKEN_RE.findall(text)]
+    return [tok.lower() for tok in TOKEN_RE.findall(text) if tok.lower() not in STOP_TOKENS]
 
 
 def expand_query(query):

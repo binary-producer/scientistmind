@@ -493,12 +493,17 @@ def page_rag(problem: str):
 
     selected_patterns = packet.get("selected_patterns", [])
     retrieved_context = packet.get("retrieved_context", [])
+    retrieval_diagnostics = packet.get("retrieval_diagnostics", {})
     draft = packet.get("draft_answer", {})
 
-    col1, col2, col3 = st.columns(3)
+    primary_diagnostics = retrieval_diagnostics.get("primary", {})
+    col1, col2, col3, col4 = st.columns(4)
     col1.metric("命中思维模式", len(selected_patterns))
     col2.metric("检索上下文", len(retrieved_context))
-    col3.metric("提示词长度", len(packet.get("llm_prompt", "")))
+    col3.metric("检索模式", primary_diagnostics.get("retrieval_mode", packet.get("retrieval_mode", "hybrid")))
+    col4.metric("提示词长度", len(packet.get("llm_prompt", "")))
+    if primary_diagnostics.get("vector_status") == "unavailable":
+        st.warning(primary_diagnostics.get("vector_error", "本地向量索引不可用，当前已回退到 BM25 检索。"))
 
     section("命中的思维模式")
     pattern_rows = []
@@ -523,6 +528,9 @@ def page_rag(problem: str):
                 "标题": item.get("title"),
                 "类型": item.get("doc_type"),
                 "得分": item.get("score"),
+                "来源": ", ".join(item.get("retrieval_sources", [])),
+                "BM25": item.get("bm25_score"),
+                "Vector": item.get("vector_score"),
                 "命中词": ", ".join(item.get("matched_terms", [])),
                 "摘要": item.get("excerpt", "")[:520],
             }
@@ -551,7 +559,7 @@ def page_rag(problem: str):
             - 给 Agent 提供可解释的参考来源，而不是直接凭空生成。
             - 把检索结果转化为后续假设生成和实验设计的结构化提示。
 
-            当前版本是轻量 BM25 风格检索，后续可以替换为 embeddings + FAISS。
+            当前版本默认使用 BM25 + 本地 CPU embedding 混合检索；未构建向量索引时会自动回退到 BM25。
             """
         )
 

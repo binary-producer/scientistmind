@@ -18,6 +18,9 @@
 - `rag_corpus.json`：同一语料的可读 JSON 版本。
 - `rag_corpus_stats.json`：语料统计。
 - `simple_retriever.py`：不依赖外部库的 BM25 风格检索器。
+- `build_embedding_index.py`：用本地 CPU embedding 模型构建向量索引。
+- `vector_retriever.py`：基于本地向量索引做语义检索。
+- `hybrid_retriever.py`：合并 BM25 与向量检索结果。
 - `research_assistant.py`：模式选择 + 检索 + 上下文组装 + 初步回答。
 - `evaluate_rag.py`：用典型科研问题检查模式选择和检索结果是否合理。
 - `rag_eval_report.md`：评测报告。
@@ -37,6 +40,18 @@ python build_rag_corpus.py
 python simple_retriever.py "battery cathode energy density material mechanism"
 ```
 
+构建本地 CPU embedding 索引：
+
+```text
+python build_embedding_index.py
+```
+
+混合检索：
+
+```text
+python hybrid_retriever.py "如何开发高选择性的 CO2 还原催化剂？"
+```
+
 研究问题分析：
 
 ```text
@@ -51,7 +66,7 @@ python evaluate_rag.py
 
 ## 当前设计取舍
 
-为了保证本地可运行，这一版没有依赖 LangChain、FAISS 或 OpenAI API。它先用带查询扩展、标题加权、文档类型加权的本地 BM25 风格检索完成 MVP。
+为了保证本地可运行，这一版没有依赖 LangChain、FAISS 或 OpenAI API。它保留带查询扩展、标题加权、文档类型加权的本地 BM25 风格检索，并可选使用 FastEmbed + ONNX CPU 模型进行本地向量检索。未构建向量索引时，系统会回退到 BM25。
 
 当前自动评测结果：7 个测试问题全部通过。详见 `rag_check_notes.md` 和 `rag_eval_report.md`。
 

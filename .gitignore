@@ -22,3 +22,5 @@ Thumbs.db
 # Large or generated local artifacts
 *.tmp
 *.bak
+phase3_rag_prototype/embedding_index.npz
+phase3_rag_prototype/embedding_index_meta.json

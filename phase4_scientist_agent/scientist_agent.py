@@ -259,6 +259,9 @@ def extract_retrieval_sources(packet):
             "title": item["title"],
             "doc_type": item["doc_type"],
             "score": item["score"],
+            "bm25_score": item.get("bm25_score"),
+            "vector_score": item.get("vector_score"),
+            "retrieval_sources": item.get("retrieval_sources", []),
             "matched_terms": item.get("matched_terms", []),
             "sources": item.get("sources", []),
         }

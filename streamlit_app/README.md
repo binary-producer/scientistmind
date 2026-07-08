@@ -28,6 +28,12 @@
 powershell -ExecutionPolicy Bypass -File .\setup_env.ps1 -RunApp
 ```
 
+如需启用本地 CPU embedding 混合检索，先构建索引：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\setup_env.ps1 -BuildEmbeddingIndex
+```
+
 如果已经安装依赖，也可以在项目根目录或本目录中运行：
 
 ```powershell
