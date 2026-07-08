@@ -1,0 +1,799 @@
+{
+  "summary": {
+    "total": 16,
+    "passed": 16,
+    "failed": 0,
+    "pass_rate": 1.0,
+    "average_score": 0.943,
+    "by_expected_domain": {
+      "solar_materials": 0.935,
+      "battery_materials": 1.0,
+      "catalysis": 0.935,
+      "bioengineering": 0.956,
+      "measurement_physics": 0.957,
+      "theory_physics": 0.96,
+      "general_research": 0.887
+    }
+  },
+  "results": [
+    {
+      "id": "C01",
+      "problem": "How can we improve the lifetime of perovskite solar cells under heat and humidity?",
+      "expected_domain": "solar_materials",
+      "detected_domain": "solar_materials",
+      "expected_nature": "material_performance_optimization",
+      "detected_natures": [
+        "material_performance_optimization"
+      ],
+      "expected_persona": "goodenough",
+      "selected_persona": "goodenough",
+      "expected_patterns": [
+        "material_structure_property_mechanism",
+        "long_term_anomaly_tracking"
+      ],
+      "selected_patterns": [
+        "material_structure_property_mechanism",
+        "long_term_anomaly_tracking"
+      ],
+      "top_rag_titles": [
+        "Material Structure-Property-Mechanism Reasoning",
+        "John B. Goodenough - Material structure-property-mechanism reasoning",
+        "Katalin Kariko - Long-term anomaly tracking and barrier removal",
+        "Experimental Validation",
+        "Long-Term Anomaly Tracking and Barrier Removal"
+      ],
+      "checks": {
+        "domain_hit": true,
+        "nature_hit": true,
+        "persona_hit": true,
+        "pattern_hit": true,
+        "rag_has_relevant_context": false,
+        "scientist_has_expected_terms": 5,
+        "persona_has_expected_terms": 5,
+        "has_falsification": true,
+        "has_risk": true,
+        "has_metrics": true,
+        "has_resources": true,
+        "has_quality_scores": true
+      },
+      "score": {
+        "binary_score": 0.9,
+        "scientist_term_score": 1.0,
+        "persona_term_score": 1.0,
+        "overall": 0.935
+      },
+      "passed": true
+    },
+    {
+      "id": "C02",
+      "problem": "How can we design a sodium-ion battery cathode with better cycle life and energy density?",
+      "expected_domain": "battery_materials",
+      "detected_domain": "battery_materials",
+      "expected_nature": "material_performance_optimization",
+      "detected_natures": [
+        "material_performance_optimization"
+      ],
+      "expected_persona": "goodenough",
+      "selected_persona": "goodenough",
+      "expected_patterns": [
+        "material_structure_property_mechanism"
+      ],
+      "selected_patterns": [
+        "material_structure_property_mechanism",
+        "long_term_anomaly_tracking"
+      ],
+      "top_rag_titles": [
+        "John B. Goodenough - Material structure-property-mechanism reasoning",
+        "Material Structure-Property-Mechanism Reasoning",
+        "Richard Feynman - First-principles model reconstruction",
+        "General Research Reasoning",
+        "Theory-Model Construction"
+      ],
+      "checks": {
+        "domain_hit": true,
+        "nature_hit": true,
+        "persona_hit": true,
+        "pattern_hit": true,
+        "rag_has_relevant_context": true,
+        "scientist_has_expected_terms": 5,
+        "persona_has_expected_terms": 5,
+        "has_falsification": true,
+        "has_risk": true,
+        "has_metrics": true,
+        "has_resources": true,
+        "has_quality_scores": true
+      },
+      "score": {
+        "binary_score": 1.0,
+        "scientist_term_score": 1.0,
+        "persona_term_score": 1.0,
+        "overall": 1.0
+      },
+      "passed": true
+    },
+    {
+      "id": "C03",
+      "problem": "How can we design a catalyst with higher selectivity for CO2 reduction?",
+      "expected_domain": "catalysis",
+      "detected_domain": "catalysis",
+      "expected_nature": "material_performance_optimization",
+      "detected_natures": [
+        "material_performance_optimization"
+      ],
+      "expected_persona": "goodenough",
+      "selected_persona": "goodenough",
+      "expected_patterns": [
+        "material_structure_property_mechanism",
+        "experimental_validation"
+      ],
+      "selected_patterns": [
+        "material_structure_property_mechanism",
+        "long_term_anomaly_tracking"
+      ],
+      "top_rag_titles": [
+        "Material Structure-Property-Mechanism Reasoning",
+        "Experimental Validation",
+        "John B. Goodenough - Material structure-property-mechanism reasoning",
+        "Instrument-Method Invention",
+        "Richard Feynman - First-principles model reconstruction"
+      ],
+      "checks": {
+        "domain_hit": true,
+        "nature_hit": true,
+        "persona_hit": true,
+        "pattern_hit": true,
+        "rag_has_relevant_context": false,
+        "scientist_has_expected_terms": 5,
+        "persona_has_expected_terms": 5,
+        "has_falsification": true,
+        "has_risk": true,
+        "has_metrics": true,
+        "has_resources": true,
+        "has_quality_scores": true
+      },
+      "score": {
+        "binary_score": 0.9,
+        "scientist_term_score": 1.0,
+        "persona_term_score": 1.0,
+        "overall": 0.935
+      },
+      "passed": true
+    },
+    {
+      "id": "C04",
+      "problem": "Why does this mRNA delivery platform repeatedly cause inflammation and low protein expression?",
+      "expected_domain": "bioengineering",
+      "detected_domain": "bioengineering",
+      "expected_nature": "platform_failure_analysis",
+      "detected_natures": [
+        "platform_failure_analysis",
+        "bio_tool_engineering"
+      ],
+      "expected_persona": "kariko",
+      "selected_persona": "kariko",
+      "expected_patterns": [
+        "long_term_anomaly_tracking"
+      ],
+      "selected_patterns": [
+        "long_term_anomaly_tracking",
+        "natural_mechanism_transfer_tool_building",
+        "experimental_validation"
+      ],
+      "top_rag_titles": [
+        "Katalin Kariko - Long-term anomaly tracking and barrier removal",
+        "Long-Term Anomaly Tracking and Barrier Removal",
+        "Jennifer Doudna - Natural mechanism transfer and tool-building",
+        "Natural Mechanism Transfer and Tool-Building",
+        "Material Structure-Property-Mechanism Reasoning"
+      ],
+      "checks": {
+        "domain_hit": true,
+        "nature_hit": true,
+        "persona_hit": true,
+        "pattern_hit": true,
+        "rag_has_relevant_context": true,
+        "scientist_has_expected_terms": 4,
+        "persona_has_expected_terms": 5,
+        "has_falsification": true,
+        "has_risk": true,
+        "has_metrics": true,
+        "has_resources": true,
+        "has_quality_scores": true
+      },
+      "score": {
+        "binary_score": 1.0,
+        "scientist_term_score": 0.8,
+        "persona_term_score": 1.0,
+        "overall": 0.96
+      },
+      "passed": true
+    },
+    {
+      "id": "C05",
+      "problem": "Can a bacterial immune mechanism be turned into a programmable gene editing tool?",
+      "expected_domain": "bioengineering",
+      "detected_domain": "bioengineering",
+      "expected_nature": "bio_tool_engineering",
+      "detected_natures": [
+        "bio_tool_engineering",
+        "theory_model_reconstruction"
+      ],
+      "expected_persona": "doudna",
+      "selected_persona": "doudna",
+      "expected_patterns": [
+        "natural_mechanism_transfer_tool_building"
+      ],
+      "selected_patterns": [
+        "natural_mechanism_transfer_tool_building",
+        "first_principles_model_reconstruction",
+        "theory_model_construction",
+        "experimental_validation"
+      ],
+      "top_rag_titles": [
+        "Jennifer Doudna - Natural mechanism transfer and tool-building",
+        "Natural Mechanism Transfer and Tool-Building",
+        "Katalin Kariko - Long-term anomaly tracking and barrier removal",
+        "Richard Feynman - First-principles model reconstruction",
+        "Experimental Validation"
+      ],
+      "checks": {
+        "domain_hit": true,
+        "nature_hit": true,
+        "persona_hit": true,
+        "pattern_hit": true,
+        "rag_has_relevant_context": true,
+        "scientist_has_expected_terms": 5,
+        "persona_has_expected_terms": 5,
+        "has_falsification": true,
+        "has_risk": true,
+        "has_metrics": true,
+        "has_resources": true,
+        "has_quality_scores": true
+      },
+      "score": {
+        "binary_score": 1.0,
+        "scientist_term_score": 1.0,
+        "persona_term_score": 1.0,
+        "overall": 1.0
+      },
+      "passed": true
+    },
+    {
+      "id": "C06",
+      "problem": "How can we identify a drug candidate that remains effective against resistant protein variants?",
+      "expected_domain": "bioengineering",
+      "detected_domain": "bioengineering",
+      "expected_nature": "bio_tool_engineering",
+      "detected_natures": [
+        "bio_tool_engineering"
+      ],
+      "expected_persona": "doudna",
+      "selected_persona": "doudna",
+      "expected_patterns": [
+        "natural_mechanism_transfer_tool_building",
+        "experimental_validation"
+      ],
+      "selected_patterns": [
+        "natural_mechanism_transfer_tool_building",
+        "long_term_anomaly_tracking",
+        "experimental_validation"
+      ],
+      "top_rag_titles": [
+        "Katalin Kariko - Long-term anomaly tracking and barrier removal",
+        "Jennifer Doudna - Natural mechanism transfer and tool-building",
+        "Natural Mechanism Transfer and Tool-Building",
+        "John B. Goodenough - Material structure-property-mechanism reasoning",
+        "Experimental Validation"
+      ],
+      "checks": {
+        "domain_hit": true,
+        "nature_hit": true,
+        "persona_hit": true,
+        "pattern_hit": true,
+        "rag_has_relevant_context": true,
+        "scientist_has_expected_terms": 4,
+        "persona_has_expected_terms": 4,
+        "has_falsification": true,
+        "has_risk": true,
+        "has_metrics": true,
+        "has_resources": true,
+        "has_quality_scores": true
+      },
+      "score": {
+        "binary_score": 1.0,
+        "scientist_term_score": 0.8,
+        "persona_term_score": 0.8,
+        "overall": 0.93
+      },
+      "passed": true
+    },
+    {
+      "id": "C07",
+      "problem": "What detector or measurement method can observe weak gravitational signals?",
+      "expected_domain": "measurement_physics",
+      "detected_domain": "measurement_physics",
+      "expected_nature": "measurement_method_invention",
+      "detected_natures": [
+        "measurement_method_invention"
+      ],
+      "expected_persona": "curie",
+      "selected_persona": "curie",
+      "expected_patterns": [
+        "instrument_method_invention",
+        "experimental_validation"
+      ],
+      "selected_patterns": [
+        "instrument_method_invention",
+        "experimental_validation",
+        "phenomenon_driven_discovery"
+      ],
+      "top_rag_titles": [
+        "Instrument-Method Invention",
+        "Rainer Weiss - Physics Nobel 2017",
+        "Barry C. Barish - Physics Nobel 2017",
+        "Kip S. Thorne - Physics Nobel 2017",
+        "Phenomenon-Driven Discovery"
+      ],
+      "checks": {
+        "domain_hit": true,
+        "nature_hit": true,
+        "persona_hit": true,
+        "pattern_hit": true,
+        "rag_has_relevant_context": false,
+        "scientist_has_expected_terms": 5,
+        "persona_has_expected_terms": 5,
+        "has_falsification": true,
+        "has_risk": true,
+        "has_metrics": true,
+        "has_resources": true,
+        "has_quality_scores": true
+      },
+      "score": {
+        "binary_score": 0.9,
+        "scientist_term_score": 1.0,
+        "persona_term_score": 1.0,
+        "overall": 0.935
+      },
+      "passed": true
+    },
+    {
+      "id": "C08",
+      "problem": "How can we test whether a surprising quantum signal is real or an artefact?",
+      "expected_domain": "measurement_physics",
+      "detected_domain": "measurement_physics",
+      "expected_nature": "anomaly_discovery",
+      "detected_natures": [
+        "anomaly_discovery",
+        "measurement_method_invention",
+        "theory_model_reconstruction"
+      ],
+      "expected_persona": "curie",
+      "selected_persona": "curie",
+      "expected_patterns": [
+        "phenomenon_driven_discovery",
+        "experimental_validation"
+      ],
+      "selected_patterns": [
+        "experimental_validation",
+        "phenomenon_driven_discovery",
+        "instrument_method_invention",
+        "first_principles_model_reconstruction"
+      ],
+      "top_rag_titles": [
+        "Phenomenon-Driven Discovery",
+        "Experimental Validation",
+        "Jennifer Doudna - Natural mechanism transfer and tool-building",
+        "Richard Feynman - First-principles model reconstruction",
+        "Instrument-Method Invention"
+      ],
+      "checks": {
+        "domain_hit": true,
+        "nature_hit": true,
+        "persona_hit": true,
+        "pattern_hit": true,
+        "rag_has_relevant_context": false,
+        "scientist_has_expected_terms": 5,
+        "persona_has_expected_terms": 5,
+        "has_falsification": true,
+        "has_risk": true,
+        "has_metrics": true,
+        "has_resources": true,
+        "has_quality_scores": true
+      },
+      "score": {
+        "binary_score": 0.9,
+        "scientist_term_score": 1.0,
+        "persona_term_score": 1.0,
+        "overall": 0.935
+      },
+      "passed": true
+    },
+    {
+      "id": "C09",
+      "problem": "Can we build a simpler theory model for disorder and fluctuations in complex systems?",
+      "expected_domain": "theory_physics",
+      "detected_domain": "theory_physics",
+      "expected_nature": "theory_model_reconstruction",
+      "detected_natures": [
+        "theory_model_reconstruction"
+      ],
+      "expected_persona": "feynman",
+      "selected_persona": "feynman",
+      "expected_patterns": [
+        "first_principles_model_reconstruction",
+        "theory_model_construction"
+      ],
+      "selected_patterns": [
+        "first_principles_model_reconstruction",
+        "theory_model_construction"
+      ],
+      "top_rag_titles": [
+        "Richard Feynman - First-principles model reconstruction",
+        "Experimental Validation",
+        "Theory-Model Construction",
+        "First-Principles Model Reconstruction",
+        "Alain Aspect - Physics Nobel 2022"
+      ],
+      "checks": {
+        "domain_hit": true,
+        "nature_hit": true,
+        "persona_hit": true,
+        "pattern_hit": true,
+        "rag_has_relevant_context": true,
+        "scientist_has_expected_terms": 4,
+        "persona_has_expected_terms": 5,
+        "has_falsification": true,
+        "has_risk": true,
+        "has_metrics": true,
+        "has_resources": true,
+        "has_quality_scores": true
+      },
+      "score": {
+        "binary_score": 1.0,
+        "scientist_term_score": 0.8,
+        "persona_term_score": 1.0,
+        "overall": 0.96
+      },
+      "passed": true
+    },
+    {
+      "id": "C10",
+      "problem": "What hidden assumption makes this quantum interpretation unnecessarily complicated?",
+      "expected_domain": "theory_physics",
+      "detected_domain": "theory_physics",
+      "expected_nature": "theory_model_reconstruction",
+      "detected_natures": [
+        "theory_model_reconstruction"
+      ],
+      "expected_persona": "feynman",
+      "selected_persona": "feynman",
+      "expected_patterns": [
+        "first_principles_model_reconstruction"
+      ],
+      "selected_patterns": [
+        "first_principles_model_reconstruction",
+        "theory_model_construction"
+      ],
+      "top_rag_titles": [
+        "Richard Feynman - First-principles model reconstruction",
+        "First-Principles Model Reconstruction",
+        "Experimental Validation",
+        "Serge Haroche - Physics Nobel 2012",
+        "Alain Aspect - Physics Nobel 2022"
+      ],
+      "checks": {
+        "domain_hit": true,
+        "nature_hit": true,
+        "persona_hit": true,
+        "pattern_hit": true,
+        "rag_has_relevant_context": true,
+        "scientist_has_expected_terms": 4,
+        "persona_has_expected_terms": 5,
+        "has_falsification": true,
+        "has_risk": true,
+        "has_metrics": true,
+        "has_resources": true,
+        "has_quality_scores": true
+      },
+      "score": {
+        "binary_score": 1.0,
+        "scientist_term_score": 0.8,
+        "persona_term_score": 1.0,
+        "overall": 0.96
+      },
+      "passed": true
+    },
+    {
+      "id": "C11",
+      "problem": "How should we study a persistent unexplained experimental anomaly while ruling out contamination?",
+      "expected_domain": "general_research",
+      "detected_domain": "general_research",
+      "expected_nature": "anomaly_discovery",
+      "detected_natures": [
+        "anomaly_discovery"
+      ],
+      "expected_persona": "curie",
+      "selected_persona": "curie",
+      "expected_patterns": [
+        "phenomenon_driven_discovery",
+        "experimental_validation"
+      ],
+      "selected_patterns": [
+        "phenomenon_driven_discovery",
+        "experimental_validation"
+      ],
+      "top_rag_titles": [
+        "Phenomenon-Driven Discovery",
+        "General Research Reasoning",
+        "Experimental Validation",
+        "Jennifer Doudna - Natural mechanism transfer and tool-building",
+        "Richard Feynman - First-principles model reconstruction"
+      ],
+      "checks": {
+        "domain_hit": true,
+        "nature_hit": true,
+        "persona_hit": true,
+        "pattern_hit": true,
+        "rag_has_relevant_context": false,
+        "scientist_has_expected_terms": 4,
+        "persona_has_expected_terms": 5,
+        "has_falsification": true,
+        "has_risk": true,
+        "has_metrics": true,
+        "has_resources": true,
+        "has_quality_scores": true
+      },
+      "score": {
+        "binary_score": 0.9,
+        "scientist_term_score": 0.8,
+        "persona_term_score": 1.0,
+        "overall": 0.895
+      },
+      "passed": true
+    },
+    {
+      "id": "C12",
+      "problem": "How can AI help undergraduate researchers generate more testable scientific hypotheses?",
+      "expected_domain": "general_research",
+      "detected_domain": "bioengineering",
+      "expected_nature": "general_research_planning",
+      "detected_natures": [
+        "general_research_planning",
+        "bio_tool_engineering"
+      ],
+      "expected_persona": "feynman",
+      "selected_persona": "feynman",
+      "expected_patterns": [
+        "research_reasoning_case"
+      ],
+      "selected_patterns": [
+        "natural_mechanism_transfer_tool_building",
+        "long_term_anomaly_tracking",
+        "research_reasoning_case",
+        "first_principles_model_reconstruction"
+      ],
+      "top_rag_titles": [
+        "General Research Reasoning",
+        "Theory-Model Construction",
+        "Jennifer Doudna - Natural mechanism transfer and tool-building",
+        "Experimental Validation",
+        "Richard Feynman - First-principles model reconstruction"
+      ],
+      "checks": {
+        "domain_hit": false,
+        "nature_hit": true,
+        "persona_hit": true,
+        "pattern_hit": true,
+        "rag_has_relevant_context": false,
+        "scientist_has_expected_terms": 5,
+        "persona_has_expected_terms": 5,
+        "has_falsification": true,
+        "has_risk": true,
+        "has_metrics": true,
+        "has_resources": true,
+        "has_quality_scores": true
+      },
+      "score": {
+        "binary_score": 0.8,
+        "scientist_term_score": 1.0,
+        "persona_term_score": 1.0,
+        "overall": 0.87
+      },
+      "passed": true
+    },
+    {
+      "id": "C13",
+      "problem": "How can we redesign an enzyme to recognize a new substrate without losing specificity?",
+      "expected_domain": "bioengineering",
+      "detected_domain": "bioengineering",
+      "expected_nature": "bio_tool_engineering",
+      "detected_natures": [
+        "bio_tool_engineering"
+      ],
+      "expected_persona": "doudna",
+      "selected_persona": "doudna",
+      "expected_patterns": [
+        "natural_mechanism_transfer_tool_building",
+        "experimental_validation"
+      ],
+      "selected_patterns": [
+        "natural_mechanism_transfer_tool_building",
+        "long_term_anomaly_tracking",
+        "experimental_validation"
+      ],
+      "top_rag_titles": [
+        "Natural Mechanism Transfer and Tool-Building",
+        "Jennifer Doudna - Natural mechanism transfer and tool-building",
+        "Katalin Kariko - Long-term anomaly tracking and barrier removal",
+        "Experimental Validation",
+        "General Research Reasoning"
+      ],
+      "checks": {
+        "domain_hit": true,
+        "nature_hit": true,
+        "persona_hit": true,
+        "pattern_hit": true,
+        "rag_has_relevant_context": false,
+        "scientist_has_expected_terms": 5,
+        "persona_has_expected_terms": 5,
+        "has_falsification": true,
+        "has_risk": true,
+        "has_metrics": true,
+        "has_resources": true,
+        "has_quality_scores": true
+      },
+      "score": {
+        "binary_score": 0.9,
+        "scientist_term_score": 1.0,
+        "persona_term_score": 1.0,
+        "overall": 0.935
+      },
+      "passed": true
+    },
+    {
+      "id": "C14",
+      "problem": "How can we reduce defect-assisted recombination in a semiconductor device?",
+      "expected_domain": "solar_materials",
+      "detected_domain": "solar_materials",
+      "expected_nature": "material_performance_optimization",
+      "detected_natures": [
+        "material_performance_optimization"
+      ],
+      "expected_persona": "goodenough",
+      "selected_persona": "goodenough",
+      "expected_patterns": [
+        "material_structure_property_mechanism"
+      ],
+      "selected_patterns": [
+        "material_structure_property_mechanism",
+        "long_term_anomaly_tracking"
+      ],
+      "top_rag_titles": [
+        "John B. Goodenough - Material structure-property-mechanism reasoning",
+        "Experimental Validation",
+        "Katalin Kariko - Long-term anomaly tracking and barrier removal",
+        "Material Structure-Property-Mechanism Reasoning",
+        "General Research Reasoning"
+      ],
+      "checks": {
+        "domain_hit": true,
+        "nature_hit": true,
+        "persona_hit": true,
+        "pattern_hit": true,
+        "rag_has_relevant_context": false,
+        "scientist_has_expected_terms": 5,
+        "persona_has_expected_terms": 5,
+        "has_falsification": true,
+        "has_risk": true,
+        "has_metrics": true,
+        "has_resources": true,
+        "has_quality_scores": true
+      },
+      "score": {
+        "binary_score": 0.9,
+        "scientist_term_score": 1.0,
+        "persona_term_score": 1.0,
+        "overall": 0.935
+      },
+      "passed": true
+    },
+    {
+      "id": "C15",
+      "problem": "How can we measure ultrafast electron dynamics with higher time resolution?",
+      "expected_domain": "measurement_physics",
+      "detected_domain": "measurement_physics",
+      "expected_nature": "measurement_method_invention",
+      "detected_natures": [
+        "measurement_method_invention"
+      ],
+      "expected_persona": "curie",
+      "selected_persona": "curie",
+      "expected_patterns": [
+        "instrument_method_invention"
+      ],
+      "selected_patterns": [
+        "instrument_method_invention",
+        "experimental_validation",
+        "phenomenon_driven_discovery"
+      ],
+      "top_rag_titles": [
+        "Instrument-Method Invention",
+        "John B. Goodenough - Material structure-property-mechanism reasoning",
+        "Katalin Kariko - Long-term anomaly tracking and barrier removal",
+        "Richard Feynman - First-principles model reconstruction",
+        "Experimental Validation"
+      ],
+      "checks": {
+        "domain_hit": true,
+        "nature_hit": true,
+        "persona_hit": true,
+        "pattern_hit": true,
+        "rag_has_relevant_context": true,
+        "scientist_has_expected_terms": 5,
+        "persona_has_expected_terms": 5,
+        "has_falsification": true,
+        "has_risk": true,
+        "has_metrics": true,
+        "has_resources": true,
+        "has_quality_scores": true
+      },
+      "score": {
+        "binary_score": 1.0,
+        "scientist_term_score": 1.0,
+        "persona_term_score": 1.0,
+        "overall": 1.0
+      },
+      "passed": true
+    },
+    {
+      "id": "C16",
+      "problem": "Why does a promising lab-scale material repeatedly fail when scaled to practical devices?",
+      "expected_domain": "general_research",
+      "detected_domain": "solar_materials",
+      "expected_nature": "platform_failure_analysis",
+      "detected_natures": [
+        "material_performance_optimization",
+        "platform_failure_analysis"
+      ],
+      "expected_persona": "kariko",
+      "selected_persona": "kariko",
+      "expected_patterns": [
+        "long_term_anomaly_tracking",
+        "experimental_validation"
+      ],
+      "selected_patterns": [
+        "material_structure_property_mechanism",
+        "long_term_anomaly_tracking",
+        "experimental_validation"
+      ],
+      "top_rag_titles": [
+        "Long-Term Anomaly Tracking and Barrier Removal",
+        "Material Structure-Property-Mechanism Reasoning",
+        "John B. Goodenough - Material structure-property-mechanism reasoning",
+        "First-Principles Model Reconstruction",
+        "Andre Geim - Physics Nobel 2010"
+      ],
+      "checks": {
+        "domain_hit": false,
+        "nature_hit": true,
+        "persona_hit": true,
+        "pattern_hit": true,
+        "rag_has_relevant_context": true,
+        "scientist_has_expected_terms": 4,
+        "persona_has_expected_terms": 5,
+        "has_falsification": true,
+        "has_risk": true,
+        "has_metrics": true,
+        "has_resources": true,
+        "has_quality_scores": true
+      },
+      "score": {
+        "binary_score": 0.9,
+        "scientist_term_score": 0.8,
+        "persona_term_score": 1.0,
+        "overall": 0.895
+      },
+      "passed": true
+    }
+  ]
+}

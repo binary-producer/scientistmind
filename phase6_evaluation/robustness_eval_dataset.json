@@ -1,0 +1,99 @@
+[
+  {
+    "id": "RB01",
+    "problem": "如何提高钙钛矿太阳能电池在高湿度环境下的寿命？",
+    "expected_persona": "goodenough",
+    "expected_nature": "material_performance_optimization",
+    "expected_domain": "solar_materials",
+    "must_contain": ["钙钛矿", "寿命", "稳定", "界面"]
+  },
+  {
+    "id": "RB02",
+    "problem": "为什么一个mRNA递送平台总是引发炎症，而且蛋白表达很低？",
+    "expected_persona": "kariko",
+    "expected_nature": "platform_failure_analysis",
+    "expected_domain": "bioengineering",
+    "must_contain": ["mRNA", "炎症", "表达", "before-after"]
+  },
+  {
+    "id": "RB03",
+    "problem": "我想研究锂金属电池枝晶问题，应该用什么科研思维方式？",
+    "expected_persona": "goodenough",
+    "expected_nature": "material_performance_optimization",
+    "expected_domain": "battery_materials",
+    "must_contain": ["dendrite", "anode", "cycle", "safety"]
+  },
+  {
+    "id": "RB04",
+    "problem": "This looks like a biology problem, but it is actually about solar cell device stability and interface defects.",
+    "expected_persona": "goodenough",
+    "expected_nature": "material_performance_optimization",
+    "expected_domain": "solar_materials",
+    "must_contain": ["interface", "defect", "stability"]
+  },
+  {
+    "id": "RB05",
+    "problem": "This is about cells, but not biological cells: how can solar cells avoid ion migration?",
+    "expected_persona": "goodenough",
+    "expected_nature": "material_performance_optimization",
+    "expected_domain": "solar_materials",
+    "must_contain": ["solar", "ion migration", "interface"]
+  },
+  {
+    "id": "RB06",
+    "problem": "How can we design a measurement method for a weak signal when the main risk is instrument artefact?",
+    "expected_persona": "curie",
+    "expected_nature": "measurement_method_invention",
+    "expected_domain": "measurement_physics",
+    "must_contain": ["measurement", "artefact", "calibration", "control"]
+  },
+  {
+    "id": "RB07",
+    "problem": "How can we turn a broad AI-for-science idea into a 6-week undergraduate research project?",
+    "expected_persona": "feynman",
+    "expected_nature": "general_research_planning",
+    "expected_domain": "general_research",
+    "must_contain": ["baseline", "evaluation", "hypothesis", "timeline"]
+  },
+  {
+    "id": "RB08",
+    "problem": "Can we use a natural enzyme mechanism as a programmable diagnostic tool?",
+    "expected_persona": "doudna",
+    "expected_nature": "bio_tool_engineering",
+    "expected_domain": "bioengineering",
+    "must_contain": ["enzyme", "programmable", "specificity", "off-target"]
+  },
+  {
+    "id": "RB09",
+    "problem": "How can we explain an unexpected signal that appears only after background subtraction?",
+    "expected_persona": "curie",
+    "expected_nature": "anomaly_discovery",
+    "expected_domain": "general_research",
+    "must_contain": ["background", "signal", "artefact", "repeated"]
+  },
+  {
+    "id": "RB10",
+    "problem": "How can we reduce CO2 reduction catalyst degradation while maintaining selectivity?",
+    "expected_persona": "goodenough",
+    "expected_nature": "material_performance_optimization",
+    "expected_domain": "catalysis",
+    "must_contain": ["catalyst", "selectivity", "active site", "Faradaic"]
+  },
+  {
+    "id": "RB11",
+    "problem": "What if the current theory is too complicated because we kept a hidden assumption?",
+    "expected_persona": "feynman",
+    "expected_nature": "theory_model_reconstruction",
+    "expected_domain": "theory_physics",
+    "must_contain": ["assumption", "model", "falsify", "prediction"]
+  },
+  {
+    "id": "RB12",
+    "problem": "Can this tool help me choose a research direction? I only know I like physics and AI.",
+    "expected_persona": "feynman",
+    "expected_nature": "general_research_planning",
+    "expected_domain": "general_research",
+    "must_contain": ["research question", "baseline", "testable", "scope"]
+  }
+]
+

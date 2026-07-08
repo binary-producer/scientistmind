@@ -1,0 +1,85 @@
+{
+  "research_problem": "How can we improve the lifetime of perovskite solar cells?",
+  "modes": [
+    "feynman",
+    "goodenough",
+    "doudna",
+    "kariko",
+    "curie",
+    "einstein"
+  ],
+  "comparison": [
+    {
+      "mode": "feynman",
+      "scientist": "Richard Feynman",
+      "thinking_style": "第一性原理与模型重构",
+      "guiding_questions": [
+        "What assumption is everyone taking for granted?",
+        "Can this be explained with fewer variables?",
+        "What would falsify the simple model?"
+      ],
+      "first_hypothesis": "Interface passivation can reduce defect-assisted ion migration and slow operational degradation.",
+      "extra_control": "Add a simple-model baseline and one observation that would falsify it."
+    },
+    {
+      "mode": "goodenough",
+      "scientist": "John B. Goodenough",
+      "thinking_style": "材料结构-性能-机制推理",
+      "guiding_questions": [
+        "Which structure controls the target property?",
+        "What material constraint is currently limiting performance?",
+        "How can the mechanism be verified experimentally?"
+      ],
+      "first_hypothesis": "Interface passivation can reduce defect-assisted ion migration and slow operational degradation.",
+      "extra_control": "Add structure-property characterization before and after performance testing."
+    },
+    {
+      "mode": "doudna",
+      "scientist": "Jennifer Doudna",
+      "thinking_style": "自然机制迁移与工具化",
+      "guiding_questions": [
+        "What natural mechanism has already solved a similar problem?",
+        "Which variable can be programmed or redesigned?",
+        "What safety or off-target boundary matters?"
+      ],
+      "first_hypothesis": "Interface passivation can reduce defect-assisted ion migration and slow operational degradation.",
+      "extra_control": "Add specificity and off-target controls."
+    },
+    {
+      "mode": "kariko",
+      "scientist": "Katalin Karikó",
+      "thinking_style": "长期异常追踪与障碍清除",
+      "guiding_questions": [
+        "What repeated failure pattern keeps appearing?",
+        "What barrier explains most failures?",
+        "What minimal change could unlock the platform?"
+      ],
+      "first_hypothesis": "Interface passivation can reduce defect-assisted ion migration and slow operational degradation.",
+      "extra_control": "Add before-after comparison focused on the repeated failure barrier."
+    },
+    {
+      "mode": "curie",
+      "scientist": "Marie Curie",
+      "thinking_style": "长期异常观察与定量积累",
+      "guiding_questions": [
+        "Which anomaly persists across repeated measurements?",
+        "How can background and contamination be ruled out?",
+        "What quantitative trend would reveal the hidden cause?"
+      ],
+      "first_hypothesis": "Interface passivation can reduce defect-assisted ion migration and slow operational degradation.",
+      "extra_control": "Add repeated measurement, background subtraction, and contamination controls."
+    },
+    {
+      "mode": "einstein",
+      "scientist": "Albert Einstein",
+      "thinking_style": "思想实验与原则重构",
+      "guiding_questions": [
+        "What principle is in conflict?",
+        "What thought experiment makes the conflict unavoidable?",
+        "What invariant should the new model preserve?"
+      ],
+      "first_hypothesis": "Interface passivation can reduce defect-assisted ion migration and slow operational degradation.",
+      "extra_control": "Add a test of the principle-level prediction against a competing principle."
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "total": 7,
+  "passed": 7,
+  "failed": 0,
+  "results": [
+    {
+      "query": "How can we improve battery energy density with a new cathode material?",
+      "passed": true,
+      "expected_patterns": [
+        "material_structure_property_mechanism"
+      ],
+      "selected_patterns": [
+        "material_structure_property_mechanism"
+      ],
+      "pattern_hits": [
+        "material_structure_property_mechanism"
+      ],
+      "expected_title_keywords": [
+        "Goodenough",
+        "Material Structure"
+      ],
+      "top_titles": [
+        "John B. Goodenough - Material structure-property-mechanism reasoning",
+        "Material Structure-Property-Mechanism Reasoning",
+        "Richard Feynman - First-principles model reconstruction",
+        "Katalin Kariko - Long-term anomaly tracking and barrier removal",
+        "Theory-Model Construction"
+      ]
+    },
+    {
+      "query": "How can we improve the lifetime of perovskite solar cells?",
+      "passed": true,
+      "expected_patterns": [
+        "material_structure_property_mechanism",
+        "long_term_anomaly_tracking"
+      ],
+      "selected_patterns": [
+        "material_structure_property_mechanism",
+        "long_term_anomaly_tracking"
+      ],
+      "pattern_hits": [
+        "material_structure_property_mechanism",
+        "long_term_anomaly_tracking"
+      ],
+      "expected_title_keywords": [
+        "Material Structure",
+        "Long-Term Anomaly"
+      ],
+      "top_titles": [
+        "Material Structure-Property-Mechanism Reasoning",
+        "John B. Goodenough - Material structure-property-mechanism reasoning",
+        "Experimental Validation",
+        "Katalin Kariko - Long-term anomaly tracking and barrier removal",
+        "Long-Term Anomaly Tracking and Barrier Removal"
+      ]
+    },
+    {
+      "query": "Why does this mRNA delivery platform repeatedly cause inflammation and low protein expression?",
+      "passed": true,
+      "expected_patterns": [
+        "long_term_anomaly_tracking"
+      ],
+      "selected_patterns": [
+        "long_term_anomaly_tracking",
+        "natural_mechanism_transfer_tool_building"
+      ],
+      "pattern_hits": [
+        "long_term_anomaly_tracking"
+      ],
+      "expected_title_keywords": [
+        "Kariko",
+        "Long-Term Anomaly"
+      ],
+      "top_titles": [
+        "Katalin Kariko - Long-term anomaly tracking and barrier removal",
+        "Long-Term Anomaly Tracking and Barrier Removal",
+        "Jennifer Doudna - Natural mechanism transfer and tool-building",
+        "Natural Mechanism Transfer and Tool-Building",
+        "Material Structure-Property-Mechanism Reasoning"
+      ]
+    },
+    {
+      "query": "Can a bacterial immune mechanism be turned into a programmable gene editing tool?",
+      "passed": true,
+      "expected_patterns": [
+        "natural_mechanism_transfer_tool_building"
+      ],
+      "selected_patterns": [
+        "natural_mechanism_transfer_tool_building",
+        "first_principles_model_reconstruction",
+        "theory_model_construction"
+      ],
+      "pattern_hits": [
+        "natural_mechanism_transfer_tool_building"
+      ],
+      "expected_title_keywords": [
+        "Doudna",
+        "Natural Mechanism"
+      ],
+      "top_titles": [
+        "Jennifer Doudna - Natural mechanism transfer and tool-building",
+        "Natural Mechanism Transfer and Tool-Building",
+        "Katalin Kariko - Long-term anomaly tracking and barrier removal",
+        "Richard Feynman - First-principles model reconstruction",
+        "Experimental Validation"
+      ]
+    },
+    {
+      "query": "What detector or measurement method can observe weak gravitational signals?",
+      "passed": true,
+      "expected_patterns": [
+        "instrument_method_invention",
+        "experimental_validation"
+      ],
+      "selected_patterns": [
+        "instrument_method_invention",
+        "experimental_validation",
+        "phenomenon_driven_discovery"
+      ],
+      "pattern_hits": [
+        "instrument_method_invention",
+        "experimental_validation"
+      ],
+      "expected_title_keywords": [
+        "Instrument-Method",
+        "Experimental Validation"
+      ],
+      "top_titles": [
+        "Instrument-Method Invention",
+        "Rainer Weiss - Physics Nobel 2017",
+        "Barry C. Barish - Physics Nobel 2017",
+        "Kip S. Thorne - Physics Nobel 2017",
+        "Phenomenon-Driven Discovery"
+      ]
+    },
+    {
+      "query": "How can we test whether a surprising quantum signal is real or an artefact?",
+      "passed": true,
+      "expected_patterns": [
+        "phenomenon_driven_discovery",
+        "experimental_validation"
+      ],
+      "selected_patterns": [
+        "experimental_validation",
+        "phenomenon_driven_discovery"
+      ],
+      "pattern_hits": [
+        "phenomenon_driven_discovery",
+        "experimental_validation"
+      ],
+      "expected_title_keywords": [
+        "Phenomenon-Driven",
+        "Experimental Validation"
+      ],
+      "top_titles": [
+        "Phenomenon-Driven Discovery",
+        "Experimental Validation",
+        "Jennifer Doudna - Natural mechanism transfer and tool-building",
+        "Richard Feynman - First-principles model reconstruction",
+        "Instrument-Method Invention"
+      ]
+    },
+    {
+      "query": "Can we build a simpler theory model for disorder and fluctuations in complex systems?",
+      "passed": true,
+      "expected_patterns": [
+        "first_principles_model_reconstruction",
+        "theory_model_construction"
+      ],
+      "selected_patterns": [
+        "first_principles_model_reconstruction",
+        "theory_model_construction"
+      ],
+      "pattern_hits": [
+        "first_principles_model_reconstruction",
+        "theory_model_construction"
+      ],
+      "expected_title_keywords": [
+        "Theory-Model",
+        "First-Principles"
+      ],
+      "top_titles": [
+        "Richard Feynman - First-principles model reconstruction",
+        "Experimental Validation",
+        "Theory-Model Construction",
+        "First-Principles Model Reconstruction",
+        "Alain Aspect - Physics Nobel 2022"
+      ]
+    }
+  ]
+}

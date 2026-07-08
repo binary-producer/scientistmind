@@ -1,0 +1,125 @@
+{
+  "total": 6,
+  "passed": 6,
+  "failed": 0,
+  "results": [
+    {
+      "problem": "How can we improve the lifetime of perovskite solar cells?",
+      "passed": true,
+      "expected_domain": "solar_materials",
+      "detected_domain": "solar_materials",
+      "expected_patterns": [
+        "material_structure_property_mechanism",
+        "long_term_anomaly_tracking"
+      ],
+      "selected_patterns": [
+        "material_structure_property_mechanism",
+        "long_term_anomaly_tracking"
+      ],
+      "has_three_hypotheses": true,
+      "has_experiments": true,
+      "has_quality_scores": true,
+      "has_risk_analysis": true,
+      "has_timeline": true,
+      "has_resources": true
+    },
+    {
+      "problem": "How can we improve battery energy density with a new cathode material?",
+      "passed": true,
+      "expected_domain": "battery_materials",
+      "detected_domain": "battery_materials",
+      "expected_patterns": [
+        "material_structure_property_mechanism"
+      ],
+      "selected_patterns": [
+        "material_structure_property_mechanism"
+      ],
+      "has_three_hypotheses": true,
+      "has_experiments": true,
+      "has_quality_scores": true,
+      "has_risk_analysis": true,
+      "has_timeline": true,
+      "has_resources": true
+    },
+    {
+      "problem": "Why does this mRNA delivery platform repeatedly cause inflammation and low protein expression?",
+      "passed": true,
+      "expected_domain": "bioengineering",
+      "detected_domain": "bioengineering",
+      "expected_patterns": [
+        "long_term_anomaly_tracking"
+      ],
+      "selected_patterns": [
+        "long_term_anomaly_tracking",
+        "natural_mechanism_transfer_tool_building"
+      ],
+      "has_three_hypotheses": true,
+      "has_experiments": true,
+      "has_quality_scores": true,
+      "has_risk_analysis": true,
+      "has_timeline": true,
+      "has_resources": true
+    },
+    {
+      "problem": "What detector or measurement method can observe weak gravitational signals?",
+      "passed": true,
+      "expected_domain": "measurement_physics",
+      "detected_domain": "measurement_physics",
+      "expected_patterns": [
+        "instrument_method_invention",
+        "experimental_validation"
+      ],
+      "selected_patterns": [
+        "instrument_method_invention",
+        "experimental_validation",
+        "phenomenon_driven_discovery"
+      ],
+      "has_three_hypotheses": true,
+      "has_experiments": true,
+      "has_quality_scores": true,
+      "has_risk_analysis": true,
+      "has_timeline": true,
+      "has_resources": true
+    },
+    {
+      "problem": "Can a bacterial immune mechanism be turned into a programmable gene editing tool?",
+      "passed": true,
+      "expected_domain": "bioengineering",
+      "detected_domain": "bioengineering",
+      "expected_patterns": [
+        "natural_mechanism_transfer_tool_building"
+      ],
+      "selected_patterns": [
+        "natural_mechanism_transfer_tool_building",
+        "first_principles_model_reconstruction",
+        "theory_model_construction"
+      ],
+      "has_three_hypotheses": true,
+      "has_experiments": true,
+      "has_quality_scores": true,
+      "has_risk_analysis": true,
+      "has_timeline": true,
+      "has_resources": true
+    },
+    {
+      "problem": "Can we build a simpler theory model for disorder and fluctuations in complex systems?",
+      "passed": true,
+      "expected_domain": "theory_physics",
+      "detected_domain": "theory_physics",
+      "expected_patterns": [
+        "first_principles_model_reconstruction",
+        "theory_model_construction"
+      ],
+      "selected_patterns": [
+        "first_principles_model_reconstruction",
+        "theory_model_construction"
+      ],
+      "has_three_hypotheses": true,
+      "has_experiments": true,
+      "has_quality_scores": true,
+      "has_risk_analysis": true,
+      "has_timeline": true,
+      "has_resources": true
+    }
+  ]
+}

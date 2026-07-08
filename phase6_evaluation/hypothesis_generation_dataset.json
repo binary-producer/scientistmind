@@ -1,0 +1,31 @@
+[
+  {
+    "id": "HG01",
+    "field": "lithium metal batteries",
+    "prompt": "Generate 10 research hypotheses for improving lithium metal battery safety and cycle life.",
+    "expected_terms": ["dendrite", "solid electrolyte interphase", "separator", "electrolyte", "anode", "cycling"],
+    "domain": "battery_materials"
+  },
+  {
+    "id": "HG02",
+    "field": "CO2 reduction catalysis",
+    "prompt": "Generate 10 research hypotheses for improving CO2 reduction catalyst selectivity.",
+    "expected_terms": ["active site", "intermediate", "Faradaic efficiency", "electrolyte", "selectivity", "operando"],
+    "domain": "catalysis"
+  },
+  {
+    "id": "HG03",
+    "field": "protein design",
+    "prompt": "Generate 10 research hypotheses for designing proteins that bind resistant variants.",
+    "expected_terms": ["variant", "binding", "specificity", "mutation", "library", "off-target"],
+    "domain": "bioengineering"
+  },
+  {
+    "id": "HG04",
+    "field": "perovskite stability",
+    "prompt": "Generate 10 research hypotheses for improving perovskite solar cell operational stability.",
+    "expected_terms": ["ion migration", "interface", "defect", "passivation", "humidity", "T80"],
+    "domain": "solar_materials"
+  }
+]
+

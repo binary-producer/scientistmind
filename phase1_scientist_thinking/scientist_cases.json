@@ -1,0 +1,167 @@
+[
+  {
+    "id": "feynman_qed_spacetime_view",
+    "scientist": "Richard Feynman",
+    "field": "Theoretical physics",
+    "source_type": "Nobel lecture",
+    "main_discovery": "Space-time view and reformulation ideas in quantum electrodynamics.",
+    "thinking_pattern_name": "First-principles model reconstruction",
+    "what_was_discovered": "Feynman developed a way of thinking about quantum electrodynamics through space-time paths and interaction pictures that addressed conceptual difficulties in the theory.",
+    "how_it_was_discovered": "He began from conceptual contradictions in electrodynamics, especially self-interaction and infinities, then tried to remove unnecessary assumptions and rebuild the model.",
+    "turning_points": [
+      "Identified electron self-action and field degrees of freedom as conceptual sources of difficulty.",
+      "Tried eliminating self-action, then found radiation resistance forced a correction.",
+      "Worked with Wheeler on absorber theory and time-symmetric interaction ideas.",
+      "Moved toward a global space-time and action-based view."
+    ],
+    "hypothesis": "Some infinities may come from the wrong representation of interaction; a simpler representation can preserve known physics while removing conceptual clutter.",
+    "validation": [
+      "Check consistency with conservation of energy.",
+      "Recover radiation resistance.",
+      "Compare with Maxwellian electrodynamics.",
+      "Reformulate in a compact action principle."
+    ],
+    "agent_template": [
+      "Identify conceptual contradiction",
+      "Question hidden assumption",
+      "Remove or simplify unnecessary entity",
+      "Build alternative model",
+      "Test against known constraints",
+      "Reformulate in simpler representation"
+    ],
+    "suitable_tasks": [
+      "theory building",
+      "model simplification",
+      "mechanism clarification"
+    ],
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1965/feynman/lecture/"
+    ]
+  },
+  {
+    "id": "goodenough_licoo2_cathode",
+    "scientist": "John B. Goodenough",
+    "field": "Materials chemistry",
+    "source_type": "Nobel lecture",
+    "main_discovery": "Practical LiCoO2 cathode materials for rechargeable lithium-ion batteries.",
+    "thinking_pattern_name": "Material structure-property-mechanism reasoning",
+    "what_was_discovered": "Goodenough identified layered oxide cathodes, especially LiCoO2, that enabled high-voltage rechargeable lithium-ion batteries.",
+    "how_it_was_discovered": "He translated the energy-density problem into material constraints: voltage, reversible lithium insertion, redox energy, and structural stability.",
+    "turning_points": [
+      "Recognized aqueous electrolytes limited battery voltage.",
+      "Learned from Whittingham's TiS2 intercalation chemistry but saw its voltage and safety limits.",
+      "Shifted from sulfide cathodes to oxide cathodes.",
+      "Matched transition-metal redox energies and layered structures to battery requirements."
+    ],
+    "hypothesis": "A layered transition-metal oxide with suitable redox energy and reversible Li+ extraction/insertion can deliver a higher-voltage cathode.",
+    "validation": [
+      "Synthesize layered LiMO2 oxides.",
+      "Measure reversible lithium extraction.",
+      "Measure output voltage.",
+      "Compare structural ordering and cation mixing.",
+      "Integrate with a compatible anode for practical cells."
+    ],
+    "agent_template": [
+      "Define performance bottleneck",
+      "Translate bottleneck into material constraints",
+      "Analyze structure and redox mechanism",
+      "Select candidate composition",
+      "Validate reversible ion/electron behavior",
+      "Iterate toward practical system"
+    ],
+    "suitable_tasks": [
+      "battery materials",
+      "catalyst design",
+      "solid-state chemistry",
+      "materials optimization"
+    ],
+    "sources": [
+      "https://www.nobelprize.org/prizes/chemistry/2019/goodenough/lecture/",
+      "https://www.nobelprize.org/uploads/2019/10/goodenough-lecture.pdf"
+    ]
+  },
+  {
+    "id": "doudna_crispr_cas9_tool",
+    "scientist": "Jennifer Doudna",
+    "field": "Biochemistry",
+    "source_type": "Nobel lecture",
+    "main_discovery": "CRISPR-Cas9 as a programmable genome editing method.",
+    "thinking_pattern_name": "Natural mechanism transfer and tool-building",
+    "what_was_discovered": "Doudna helped transform the bacterial CRISPR-Cas immune mechanism into a programmable genome editing technology.",
+    "how_it_was_discovered": "She studied how guide RNA directs Cas9 to DNA, then reframed this natural immune mechanism as an engineerable molecular tool.",
+    "turning_points": [
+      "Recognized CRISPR-Cas as an RNA-guided DNA targeting system.",
+      "Identified guide RNA as the programmable control variable.",
+      "Simplified the natural system into a usable editing platform.",
+      "Studied Cas9 dynamics to explain target recognition and cutting accuracy."
+    ],
+    "hypothesis": "If Cas9 targeting is controlled by guide RNA complementarity, then designed guide RNAs can direct Cas9 to chosen DNA sequences.",
+    "validation": [
+      "Study Cas9-guide RNA-DNA molecular interactions.",
+      "Test whether guide RNA changes target specificity.",
+      "Observe conformational changes required for DNA cleavage.",
+      "Validate genome editing through DNA repair after double-strand breaks."
+    ],
+    "agent_template": [
+      "Study natural mechanism",
+      "Identify programmable control variable",
+      "Simplify biological system",
+      "Re-engineer as tool",
+      "Validate molecular mechanism",
+      "Map applications and ethical boundaries"
+    ],
+    "suitable_tasks": [
+      "protein design",
+      "synthetic biology",
+      "biotechnology tools",
+      "molecular diagnostics"
+    ],
+    "sources": [
+      "https://www.nobelprize.org/prizes/chemistry/2020/doudna/lecture/",
+      "https://www.nobelprize.org/uploads/2024/03/doudna-lecture.pdf"
+    ]
+  },
+  {
+    "id": "kariko_mrna_nucleoside_modification",
+    "scientist": "Katalin Kariko",
+    "field": "Biomedicine",
+    "source_type": "Nobel lecture and interview",
+    "main_discovery": "Nucleoside base modifications enabling effective mRNA vaccines.",
+    "thinking_pattern_name": "Long-term anomaly tracking and barrier removal",
+    "what_was_discovered": "Kariko and Drew Weissman found that nucleoside modifications can reduce unwanted inflammatory reactions and increase protein production from mRNA.",
+    "how_it_was_discovered": "Kariko persisted with mRNA as a therapeutic platform and treated repeated failures as clues to a biological barrier rather than as proof the platform was useless.",
+    "turning_points": [
+      "Maintained focus on mRNA therapy despite skepticism and career setbacks.",
+      "Reframed inflammatory reactions as a specific recognition problem.",
+      "Collaborated with Weissman to connect mRNA chemistry and immunology.",
+      "Discovered that modified RNA building blocks changed immune response and protein expression."
+    ],
+    "hypothesis": "If exogenous mRNA fails because cells recognize it as a danger signal, then nucleoside modification may reduce inflammation and improve protein expression.",
+    "validation": [
+      "Compare immune responses from modified and unmodified mRNA.",
+      "Measure inflammatory reaction after RNA modification.",
+      "Measure desired protein production.",
+      "Extend findings to vaccine and therapeutic platforms."
+    ],
+    "agent_template": [
+      "Persist on high-potential platform",
+      "Track repeated failure pattern",
+      "Reframe failure as mechanism clue",
+      "Identify biological barrier",
+      "Modify molecular component",
+      "Validate improved function"
+    ],
+    "suitable_tasks": [
+      "drug delivery",
+      "RNA therapeutics",
+      "platform technology",
+      "failure analysis"
+    ],
+    "sources": [
+      "https://www.nobelprize.org/prizes/medicine/2023/kariko/lecture/",
+      "https://www.nobelprize.org/prizes/medicine/2023/kariko/facts/",
+      "https://www.nobelprize.org/prizes/medicine/2023/kariko/interview/"
+    ]
+  }
+]
+

@@ -1,0 +1,107 @@
+{
+  "selector_version": "0.1",
+  "purpose": "Choose one or more scientist thinking patterns for a research problem.",
+  "selection_rules": [
+    {
+      "if_problem_contains": [
+        "assumption",
+        "theory",
+        "contradiction",
+        "model",
+        "mechanism"
+      ],
+      "prefer_patterns": [
+        "first_principles_model_reconstruction",
+        "theory_model_construction"
+      ]
+    },
+    {
+      "if_problem_contains": [
+        "battery",
+        "catalyst",
+        "material",
+        "semiconductor",
+        "electrode",
+        "solar",
+        "photovoltaic",
+        "perovskite"
+      ],
+      "prefer_patterns": [
+        "material_structure_property_mechanism"
+      ]
+    },
+    {
+      "if_problem_contains": [
+        "protein",
+        "gene",
+        "RNA",
+        "enzyme",
+        "biological mechanism"
+      ],
+      "prefer_patterns": [
+        "natural_mechanism_transfer_tool_building",
+        "long_term_anomaly_tracking"
+      ]
+    },
+    {
+      "if_problem_contains": [
+        "failure",
+        "unstable",
+        "low efficiency",
+        "degradation",
+        "inflammation",
+        "lifetime",
+        "stability",
+        "degrade"
+      ],
+      "prefer_patterns": [
+        "long_term_anomaly_tracking"
+      ]
+    },
+    {
+      "if_problem_contains": [
+        "measurement",
+        "detector",
+        "resolution",
+        "precision",
+        "observe"
+      ],
+      "prefer_patterns": [
+        "instrument_method_invention",
+        "experimental_validation"
+      ]
+    },
+    {
+      "if_problem_contains": [
+        "anomaly",
+        "unexpected",
+        "signal",
+        "discovery",
+        "new phenomenon"
+      ],
+      "prefer_patterns": [
+        "phenomenon_driven_discovery"
+      ]
+    }
+  ],
+  "fallback_patterns": [
+    "general_research_reasoning",
+    "theory_model_construction"
+  ],
+  "multi_pattern_strategy": {
+    "early_stage": "Use 2-3 patterns to generate diverse hypotheses.",
+    "focused_stage": "Use 1 dominant pattern and 1 critique pattern.",
+    "evaluation_stage": "Use experimental_validation to convert ideas into tests."
+  },
+  "available_pattern_ids": [
+    "first_principles_model_reconstruction",
+    "long_term_anomaly_tracking",
+    "material_structure_property_mechanism",
+    "natural_mechanism_transfer_tool_building",
+    "experimental_validation",
+    "instrument_method_invention",
+    "phenomenon_driven_discovery",
+    "research_reasoning_case",
+    "theory_model_construction"
+  ]
+}

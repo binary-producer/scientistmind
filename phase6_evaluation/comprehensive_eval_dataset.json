@@ -1,0 +1,163 @@
+[
+  {
+    "id": "C01",
+    "domain": "solar_materials",
+    "problem": "How can we improve the lifetime of perovskite solar cells under heat and humidity?",
+    "expected_nature": "material_performance_optimization",
+    "expected_domain": "solar_materials",
+    "expected_persona": "goodenough",
+    "expected_patterns": ["material_structure_property_mechanism", "long_term_anomaly_tracking"],
+    "expected_terms": ["perovskite", "stability", "degradation", "interface", "T80"]
+  },
+  {
+    "id": "C02",
+    "domain": "battery_materials",
+    "problem": "How can we design a sodium-ion battery cathode with better cycle life and energy density?",
+    "expected_nature": "material_performance_optimization",
+    "expected_domain": "battery_materials",
+    "expected_persona": "goodenough",
+    "expected_patterns": ["material_structure_property_mechanism"],
+    "expected_terms": ["cathode", "redox", "structure", "capacity", "cycle"]
+  },
+  {
+    "id": "C03",
+    "domain": "catalysis",
+    "problem": "How can we design a catalyst with higher selectivity for CO2 reduction?",
+    "expected_nature": "material_performance_optimization",
+    "expected_domain": "catalysis",
+    "expected_persona": "goodenough",
+    "expected_patterns": ["material_structure_property_mechanism", "experimental_validation"],
+    "expected_terms": ["active site", "selectivity", "Faradaic", "control", "operando"]
+  },
+  {
+    "id": "C04",
+    "domain": "bioengineering",
+    "problem": "Why does this mRNA delivery platform repeatedly cause inflammation and low protein expression?",
+    "expected_nature": "platform_failure_analysis",
+    "expected_domain": "bioengineering",
+    "expected_persona": "kariko",
+    "expected_patterns": ["long_term_anomaly_tracking"],
+    "expected_terms": ["mRNA", "inflammation", "barrier", "before-after", "expression"]
+  },
+  {
+    "id": "C05",
+    "domain": "bioengineering",
+    "problem": "Can a bacterial immune mechanism be turned into a programmable gene editing tool?",
+    "expected_nature": "bio_tool_engineering",
+    "expected_domain": "bioengineering",
+    "expected_persona": "doudna",
+    "expected_patterns": ["natural_mechanism_transfer_tool_building"],
+    "expected_terms": ["programmable", "guide", "specificity", "off-target", "mechanism"]
+  },
+  {
+    "id": "C06",
+    "domain": "drug_discovery",
+    "problem": "How can we identify a drug candidate that remains effective against resistant protein variants?",
+    "expected_nature": "bio_tool_engineering",
+    "expected_domain": "bioengineering",
+    "expected_persona": "doudna",
+    "expected_patterns": ["natural_mechanism_transfer_tool_building", "experimental_validation"],
+    "expected_terms": ["protein", "variant", "specificity", "resistance", "validation"]
+  },
+  {
+    "id": "C07",
+    "domain": "measurement_physics",
+    "problem": "What detector or measurement method can observe weak gravitational signals?",
+    "expected_nature": "measurement_method_invention",
+    "expected_domain": "measurement_physics",
+    "expected_persona": "curie",
+    "expected_patterns": ["instrument_method_invention", "experimental_validation"],
+    "expected_terms": ["detector", "noise", "calibration", "signal", "sensitivity"]
+  },
+  {
+    "id": "C08",
+    "domain": "phenomenon_discovery",
+    "problem": "How can we test whether a surprising quantum signal is real or an artefact?",
+    "expected_nature": "anomaly_discovery",
+    "expected_domain": "measurement_physics",
+    "expected_persona": "curie",
+    "expected_patterns": ["phenomenon_driven_discovery", "experimental_validation"],
+    "expected_terms": ["artefact", "control", "signal", "competing", "measurement"]
+  },
+  {
+    "id": "C09",
+    "domain": "theory_physics",
+    "problem": "Can we build a simpler theory model for disorder and fluctuations in complex systems?",
+    "expected_nature": "theory_model_reconstruction",
+    "expected_domain": "theory_physics",
+    "expected_persona": "feynman",
+    "expected_patterns": ["first_principles_model_reconstruction", "theory_model_construction"],
+    "expected_terms": ["assumption", "model", "prediction", "falsify", "constraint"]
+  },
+  {
+    "id": "C10",
+    "domain": "theory_physics",
+    "problem": "What hidden assumption makes this quantum interpretation unnecessarily complicated?",
+    "expected_nature": "theory_model_reconstruction",
+    "expected_domain": "theory_physics",
+    "expected_persona": "feynman",
+    "expected_patterns": ["first_principles_model_reconstruction"],
+    "expected_terms": ["assumption", "simpler", "model", "falsify", "prediction"]
+  },
+  {
+    "id": "C11",
+    "domain": "anomaly_discovery",
+    "problem": "How should we study a persistent unexplained experimental anomaly while ruling out contamination?",
+    "expected_nature": "anomaly_discovery",
+    "expected_domain": "general_research",
+    "expected_persona": "curie",
+    "expected_patterns": ["phenomenon_driven_discovery", "experimental_validation"],
+    "expected_terms": ["anomaly", "background", "contamination", "repeated", "control"]
+  },
+  {
+    "id": "C12",
+    "domain": "ai_science",
+    "problem": "How can AI help undergraduate researchers generate more testable scientific hypotheses?",
+    "expected_nature": "general_research_planning",
+    "expected_domain": "general_research",
+    "expected_persona": "feynman",
+    "expected_patterns": ["research_reasoning_case"],
+    "expected_terms": ["baseline", "hypothesis", "testable", "evaluation", "human"]
+  },
+  {
+    "id": "C13",
+    "domain": "protein_design",
+    "problem": "How can we redesign an enzyme to recognize a new substrate without losing specificity?",
+    "expected_nature": "bio_tool_engineering",
+    "expected_domain": "bioengineering",
+    "expected_persona": "doudna",
+    "expected_patterns": ["natural_mechanism_transfer_tool_building", "experimental_validation"],
+    "expected_terms": ["enzyme", "substrate", "specificity", "library", "off-target"]
+  },
+  {
+    "id": "C14",
+    "domain": "semiconductor",
+    "problem": "How can we reduce defect-assisted recombination in a semiconductor device?",
+    "expected_nature": "material_performance_optimization",
+    "expected_domain": "solar_materials",
+    "expected_persona": "goodenough",
+    "expected_patterns": ["material_structure_property_mechanism"],
+    "expected_terms": ["defect", "recombination", "interface", "characterization", "performance"]
+  },
+  {
+    "id": "C15",
+    "domain": "measurement_physics",
+    "problem": "How can we measure ultrafast electron dynamics with higher time resolution?",
+    "expected_nature": "measurement_method_invention",
+    "expected_domain": "measurement_physics",
+    "expected_persona": "curie",
+    "expected_patterns": ["instrument_method_invention"],
+    "expected_terms": ["resolution", "measurement", "calibration", "signal", "instrument"]
+  },
+  {
+    "id": "C16",
+    "domain": "platform_failure",
+    "problem": "Why does a promising lab-scale material repeatedly fail when scaled to practical devices?",
+    "expected_nature": "platform_failure_analysis",
+    "expected_domain": "general_research",
+    "expected_persona": "kariko",
+    "expected_patterns": ["long_term_anomaly_tracking", "experimental_validation"],
+    "expected_terms": ["failure", "barrier", "baseline", "before-after", "validation"]
+  }
+]
+

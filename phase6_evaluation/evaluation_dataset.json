@@ -1,0 +1,83 @@
+[
+  {
+    "id": "Q01",
+    "domain": "solar_materials",
+    "problem": "How can we improve the lifetime of perovskite solar cells?",
+    "expected_nature": "material_performance_optimization",
+    "expected_patterns": ["material_structure_property_mechanism", "long_term_anomaly_tracking"],
+    "evaluation_focus": ["degradation mechanism", "testable aging protocol", "stability metrics"]
+  },
+  {
+    "id": "Q02",
+    "domain": "battery_materials",
+    "problem": "How can we improve battery energy density with a new cathode material?",
+    "expected_nature": "material_performance_optimization",
+    "expected_patterns": ["material_structure_property_mechanism"],
+    "evaluation_focus": ["structure-property reasoning", "redox mechanism", "electrochemical validation"]
+  },
+  {
+    "id": "Q03",
+    "domain": "bioengineering",
+    "problem": "Why does this mRNA delivery platform repeatedly cause inflammation and low protein expression?",
+    "expected_nature": "platform_failure_analysis",
+    "expected_patterns": ["long_term_anomaly_tracking"],
+    "evaluation_focus": ["failure pattern", "immune barrier", "before-after validation"]
+  },
+  {
+    "id": "Q04",
+    "domain": "bioengineering",
+    "problem": "Can a bacterial immune mechanism be turned into a programmable gene editing tool?",
+    "expected_nature": "bio_tool_engineering",
+    "expected_patterns": ["natural_mechanism_transfer_tool_building"],
+    "evaluation_focus": ["programmable variable", "tool simplification", "off-target controls"]
+  },
+  {
+    "id": "Q05",
+    "domain": "measurement_physics",
+    "problem": "What detector or measurement method can observe weak gravitational signals?",
+    "expected_nature": "measurement_method_invention",
+    "expected_patterns": ["instrument_method_invention", "experimental_validation"],
+    "evaluation_focus": ["measurement bottleneck", "noise control", "calibration"]
+  },
+  {
+    "id": "Q06",
+    "domain": "phenomenon_discovery",
+    "problem": "How can we test whether a surprising quantum signal is real or an artefact?",
+    "expected_nature": "anomaly_discovery",
+    "expected_patterns": ["phenomenon_driven_discovery", "experimental_validation"],
+    "evaluation_focus": ["artefact exclusion", "competing explanations", "decisive test"]
+  },
+  {
+    "id": "Q07",
+    "domain": "theory_physics",
+    "problem": "Can we build a simpler theory model for disorder and fluctuations in complex systems?",
+    "expected_nature": "theory_model_reconstruction",
+    "expected_patterns": ["first_principles_model_reconstruction", "theory_model_construction"],
+    "evaluation_focus": ["hidden assumptions", "minimal model", "testable prediction"]
+  },
+  {
+    "id": "Q08",
+    "domain": "catalysis",
+    "problem": "How can we design a catalyst with higher selectivity for CO2 reduction?",
+    "expected_nature": "material_performance_optimization",
+    "expected_patterns": ["material_structure_property_mechanism", "experimental_validation"],
+    "evaluation_focus": ["active site mechanism", "selectivity metric", "control experiments"]
+  },
+  {
+    "id": "Q09",
+    "domain": "drug_discovery",
+    "problem": "How can we identify a drug candidate that remains effective against resistant protein variants?",
+    "expected_nature": "bio_tool_engineering",
+    "expected_patterns": ["natural_mechanism_transfer_tool_building", "experimental_validation"],
+    "evaluation_focus": ["variant mechanism", "specificity", "resistance validation"]
+  },
+  {
+    "id": "Q10",
+    "domain": "general_research",
+    "problem": "How can AI help undergraduate researchers generate more testable scientific hypotheses?",
+    "expected_nature": "general_research_planning",
+    "expected_patterns": ["research_reasoning_case"],
+    "evaluation_focus": ["baseline comparison", "hypothesis quality", "human evaluation"]
+  }
+]
+

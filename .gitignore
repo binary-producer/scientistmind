@@ -1,0 +1,24 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Streamlit/local runtime files
+streamlit_app/.vendor/
+streamlit_app/*.log
+streamlit_app/.streamlit/secrets.toml
+
+# Local environments
+.venv/
+venv/
+env/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Large or generated local artifacts
+*.tmp
+*.bak

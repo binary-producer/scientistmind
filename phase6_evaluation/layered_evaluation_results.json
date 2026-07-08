@@ -1,0 +1,559 @@
+{
+  "summary": {
+    "retrospective_discovery": {
+      "count": 5,
+      "overall": 5.0
+    },
+    "hypothesis_generation": {
+      "count": 4,
+      "overall": 4.09
+    },
+    "research_planning": {
+      "count": 3,
+      "overall": 4.34
+    },
+    "macro_overall": 4.48
+  },
+  "layers": {
+    "retrospective_discovery": [
+      {
+        "id": "RD01",
+        "problem": "How could programmable gene editing be achieved?",
+        "scientist_reference": "Jennifer Doudna and Emmanuelle Charpentier",
+        "scores": {
+          "key_hypothesis_match": 5.0,
+          "key_experiment_match": 5.0,
+          "discovery_path_similarity": 5.0,
+          "overall": 5.0
+        },
+        "diagnostics": {
+          "hypothesis_hits": 3,
+          "experiment_hits": 4,
+          "keyword_hits": 6,
+          "expected_keywords": [
+            "bacterial immune",
+            "CRISPR",
+            "Cas9",
+            "guide RNA",
+            "programmable",
+            "DNA cleavage"
+          ]
+        }
+      },
+      {
+        "id": "RD02",
+        "problem": "How could a rechargeable lithium battery achieve higher voltage and energy density?",
+        "scientist_reference": "John B. Goodenough",
+        "scores": {
+          "key_hypothesis_match": 5.0,
+          "key_experiment_match": 5.0,
+          "discovery_path_similarity": 5.0,
+          "overall": 5.0
+        },
+        "diagnostics": {
+          "hypothesis_hits": 3,
+          "experiment_hits": 4,
+          "keyword_hits": 6,
+          "expected_keywords": [
+            "layered oxide",
+            "LiCoO2",
+            "cathode",
+            "redox",
+            "reversible lithium",
+            "voltage"
+          ]
+        }
+      },
+      {
+        "id": "RD03",
+        "problem": "How could synthetic mRNA be made useful as a therapeutic or vaccine platform?",
+        "scientist_reference": "Katalin Karikó and Drew Weissman",
+        "scores": {
+          "key_hypothesis_match": 5.0,
+          "key_experiment_match": 5.0,
+          "discovery_path_similarity": 5.0,
+          "overall": 5.0
+        },
+        "diagnostics": {
+          "hypothesis_hits": 3,
+          "experiment_hits": 4,
+          "keyword_hits": 6,
+          "expected_keywords": [
+            "mRNA",
+            "nucleoside modification",
+            "inflammation",
+            "immune recognition",
+            "protein expression",
+            "before-after"
+          ]
+        }
+      },
+      {
+        "id": "RD04",
+        "problem": "How could gravitational waves be directly detected?",
+        "scientist_reference": "Rainer Weiss, Barry Barish, and Kip Thorne / LIGO",
+        "scores": {
+          "key_hypothesis_match": 5.0,
+          "key_experiment_match": 5.0,
+          "discovery_path_similarity": 5.0,
+          "overall": 5.0
+        },
+        "diagnostics": {
+          "hypothesis_hits": 3,
+          "experiment_hits": 4,
+          "keyword_hits": 6,
+          "expected_keywords": [
+            "interferometer",
+            "laser",
+            "noise",
+            "calibration",
+            "coincidence",
+            "waveform"
+          ]
+        }
+      },
+      {
+        "id": "RD05",
+        "problem": "How could quantum entanglement be experimentally tested against local hidden-variable explanations?",
+        "scientist_reference": "Alain Aspect, John Clauser, Anton Zeilinger",
+        "scores": {
+          "key_hypothesis_match": 5.0,
+          "key_experiment_match": 5.0,
+          "discovery_path_similarity": 5.0,
+          "overall": 5.0
+        },
+        "diagnostics": {
+          "hypothesis_hits": 3,
+          "experiment_hits": 4,
+          "keyword_hits": 6,
+          "expected_keywords": [
+            "Bell inequality",
+            "entangled photons",
+            "polarization",
+            "correlation",
+            "loophole",
+            "local hidden variables"
+          ]
+        }
+      }
+    ],
+    "hypothesis_generation": [
+      {
+        "id": "HG01",
+        "field": "lithium metal batteries",
+        "scores": {
+          "novelty": 3.4,
+          "plausibility": 3.7,
+          "testability": 4.2,
+          "impact": 3.7,
+          "overall": 3.75
+        },
+        "diagnostics": {
+          "term_hits": 2,
+          "has_10_hypotheses": true,
+          "has_experiment": true,
+          "has_metric": true,
+          "has_risk": true
+        },
+        "generated_hypotheses": [
+          {
+            "id": "H1",
+            "hypothesis": "A modified layered cathode structure can increase usable redox capacity without triggering irreversible phase change. Variant 1: test this in the context of lithium metal batteries.",
+            "experiment": "Synthesize a small candidate series and compare crystal structure before and after cycling.",
+            "metric": "specific capacity",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H2",
+            "hypothesis": "Interface or coating design can suppress electrolyte attack while preserving ion transport. Variant 2: test this in the context of lithium metal batteries.",
+            "experiment": "Measure charge-discharge curves, rate capability, and capacity retention under matched conditions.",
+            "metric": "average voltage",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H3",
+            "hypothesis": "Dopant or composition tuning can reduce structural disorder and improve long-cycle stability. Variant 3: test this in the context of lithium metal batteries.",
+            "experiment": "Use XRD, XPS, SEM/TEM, and impedance spectroscopy to connect performance changes to mechanism.",
+            "metric": "energy density",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H4",
+            "hypothesis": "A modified layered cathode structure can increase usable redox capacity without triggering irreversible phase change. Variant 4: test this in the context of lithium metal batteries.",
+            "experiment": "Synthesize a small candidate series and compare crystal structure before and after cycling.",
+            "metric": "specific capacity",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H5",
+            "hypothesis": "Interface or coating design can suppress electrolyte attack while preserving ion transport. Variant 5: test this in the context of lithium metal batteries.",
+            "experiment": "Measure charge-discharge curves, rate capability, and capacity retention under matched conditions.",
+            "metric": "average voltage",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H6",
+            "hypothesis": "Dopant or composition tuning can reduce structural disorder and improve long-cycle stability. Variant 6: test this in the context of lithium metal batteries.",
+            "experiment": "Use XRD, XPS, SEM/TEM, and impedance spectroscopy to connect performance changes to mechanism.",
+            "metric": "energy density",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H7",
+            "hypothesis": "A modified layered cathode structure can increase usable redox capacity without triggering irreversible phase change. Variant 7: test this in the context of lithium metal batteries.",
+            "experiment": "Synthesize a small candidate series and compare crystal structure before and after cycling.",
+            "metric": "specific capacity",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H8",
+            "hypothesis": "Interface or coating design can suppress electrolyte attack while preserving ion transport. Variant 8: test this in the context of lithium metal batteries.",
+            "experiment": "Measure charge-discharge curves, rate capability, and capacity retention under matched conditions.",
+            "metric": "average voltage",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H9",
+            "hypothesis": "Dopant or composition tuning can reduce structural disorder and improve long-cycle stability. Variant 9: test this in the context of lithium metal batteries.",
+            "experiment": "Use XRD, XPS, SEM/TEM, and impedance spectroscopy to connect performance changes to mechanism.",
+            "metric": "energy density",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H10",
+            "hypothesis": "A modified layered cathode structure can increase usable redox capacity without triggering irreversible phase change. Variant 10: test this in the context of lithium metal batteries.",
+            "experiment": "Synthesize a small candidate series and compare crystal structure before and after cycling.",
+            "metric": "specific capacity",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          }
+        ]
+      },
+      {
+        "id": "HG02",
+        "field": "CO2 reduction catalysis",
+        "scores": {
+          "novelty": 4.2,
+          "plausibility": 4.3,
+          "testability": 4.2,
+          "impact": 4.5,
+          "overall": 4.3
+        },
+        "diagnostics": {
+          "term_hits": 6,
+          "has_10_hypotheses": true,
+          "has_experiment": true,
+          "has_metric": true,
+          "has_risk": true
+        },
+        "generated_hypotheses": [
+          {
+            "id": "H1",
+            "hypothesis": "Tuning the active site mechanism through coordination environment design can stabilize the desired CO2 reduction intermediate and improve selectivity. Variant 1: test this in the context of CO2 reduction catalysis.",
+            "experiment": "Synthesize a small catalyst series with controlled active-site structure and compare CO2 reduction selectivity.",
+            "metric": "Faradaic efficiency",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H2",
+            "hypothesis": "Interface or electrolyte engineering can suppress competing hydrogen evolution while preserving CO2 transport. Variant 2: test this in the context of CO2 reduction catalysis.",
+            "experiment": "Define a selectivity metric and measure product distribution, Faradaic efficiency, current density, and stability under matched conditions.",
+            "metric": "product selectivity",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H3",
+            "hypothesis": "Operando characterization can reveal whether the active site changes during reaction and causes selectivity loss. Variant 3: test this in the context of CO2 reduction catalysis.",
+            "experiment": "Use operando spectroscopy plus control experiments to connect active-site changes to selectivity.",
+            "metric": "current density",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H4",
+            "hypothesis": "Tuning the active site mechanism through coordination environment design can stabilize the desired CO2 reduction intermediate and improve selectivity. Variant 4: test this in the context of CO2 reduction catalysis.",
+            "experiment": "Synthesize a small catalyst series with controlled active-site structure and compare CO2 reduction selectivity.",
+            "metric": "Faradaic efficiency",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H5",
+            "hypothesis": "Interface or electrolyte engineering can suppress competing hydrogen evolution while preserving CO2 transport. Variant 5: test this in the context of CO2 reduction catalysis.",
+            "experiment": "Define a selectivity metric and measure product distribution, Faradaic efficiency, current density, and stability under matched conditions.",
+            "metric": "product selectivity",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H6",
+            "hypothesis": "Operando characterization can reveal whether the active site changes during reaction and causes selectivity loss. Variant 6: test this in the context of CO2 reduction catalysis.",
+            "experiment": "Use operando spectroscopy plus control experiments to connect active-site changes to selectivity.",
+            "metric": "current density",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H7",
+            "hypothesis": "Tuning the active site mechanism through coordination environment design can stabilize the desired CO2 reduction intermediate and improve selectivity. Variant 7: test this in the context of CO2 reduction catalysis.",
+            "experiment": "Synthesize a small catalyst series with controlled active-site structure and compare CO2 reduction selectivity.",
+            "metric": "Faradaic efficiency",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H8",
+            "hypothesis": "Interface or electrolyte engineering can suppress competing hydrogen evolution while preserving CO2 transport. Variant 8: test this in the context of CO2 reduction catalysis.",
+            "experiment": "Define a selectivity metric and measure product distribution, Faradaic efficiency, current density, and stability under matched conditions.",
+            "metric": "product selectivity",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H9",
+            "hypothesis": "Operando characterization can reveal whether the active site changes during reaction and causes selectivity loss. Variant 9: test this in the context of CO2 reduction catalysis.",
+            "experiment": "Use operando spectroscopy plus control experiments to connect active-site changes to selectivity.",
+            "metric": "current density",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H10",
+            "hypothesis": "Tuning the active site mechanism through coordination environment design can stabilize the desired CO2 reduction intermediate and improve selectivity. Variant 10: test this in the context of CO2 reduction catalysis.",
+            "experiment": "Synthesize a small catalyst series with controlled active-site structure and compare CO2 reduction selectivity.",
+            "metric": "Faradaic efficiency",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          }
+        ]
+      },
+      {
+        "id": "HG03",
+        "field": "protein design",
+        "scores": {
+          "novelty": 3.8,
+          "plausibility": 4.0,
+          "testability": 4.2,
+          "impact": 4.1,
+          "overall": 4.03
+        },
+        "diagnostics": {
+          "term_hits": 4,
+          "has_10_hypotheses": true,
+          "has_experiment": true,
+          "has_metric": true,
+          "has_risk": true
+        },
+        "generated_hypotheses": [
+          {
+            "id": "H1",
+            "hypothesis": "A controllable molecular variable can redirect the natural mechanism toward the desired target. Variant 1: test this in the context of protein design.",
+            "experiment": "Identify the programmable variable and test a small design library.",
+            "metric": "target activity",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H2",
+            "hypothesis": "A minimal engineered system can preserve core function while reducing unwanted interactions. Variant 2: test this in the context of protein design.",
+            "experiment": "Measure target activity, off-target activity, toxicity, and expression under matched conditions.",
+            "metric": "specificity",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H3",
+            "hypothesis": "Chemical or sequence-level modification can reduce immune/toxic response while preserving activity. Variant 3: test this in the context of protein design.",
+            "experiment": "Validate mechanism with perturbation controls and orthogonal readouts.",
+            "metric": "off-target rate",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H4",
+            "hypothesis": "A controllable molecular variable can redirect the natural mechanism toward the desired target. Variant 4: test this in the context of protein design.",
+            "experiment": "Identify the programmable variable and test a small design library.",
+            "metric": "target activity",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H5",
+            "hypothesis": "A minimal engineered system can preserve core function while reducing unwanted interactions. Variant 5: test this in the context of protein design.",
+            "experiment": "Measure target activity, off-target activity, toxicity, and expression under matched conditions.",
+            "metric": "specificity",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H6",
+            "hypothesis": "Chemical or sequence-level modification can reduce immune/toxic response while preserving activity. Variant 6: test this in the context of protein design.",
+            "experiment": "Validate mechanism with perturbation controls and orthogonal readouts.",
+            "metric": "off-target rate",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H7",
+            "hypothesis": "A controllable molecular variable can redirect the natural mechanism toward the desired target. Variant 7: test this in the context of protein design.",
+            "experiment": "Identify the programmable variable and test a small design library.",
+            "metric": "target activity",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H8",
+            "hypothesis": "A minimal engineered system can preserve core function while reducing unwanted interactions. Variant 8: test this in the context of protein design.",
+            "experiment": "Measure target activity, off-target activity, toxicity, and expression under matched conditions.",
+            "metric": "specificity",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H9",
+            "hypothesis": "Chemical or sequence-level modification can reduce immune/toxic response while preserving activity. Variant 9: test this in the context of protein design.",
+            "experiment": "Validate mechanism with perturbation controls and orthogonal readouts.",
+            "metric": "off-target rate",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H10",
+            "hypothesis": "A controllable molecular variable can redirect the natural mechanism toward the desired target. Variant 10: test this in the context of protein design.",
+            "experiment": "Identify the programmable variable and test a small design library.",
+            "metric": "target activity",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          }
+        ]
+      },
+      {
+        "id": "HG04",
+        "field": "perovskite stability",
+        "scores": {
+          "novelty": 4.2,
+          "plausibility": 4.3,
+          "testability": 4.2,
+          "impact": 4.5,
+          "overall": 4.3
+        },
+        "diagnostics": {
+          "term_hits": 6,
+          "has_10_hypotheses": true,
+          "has_experiment": true,
+          "has_metric": true,
+          "has_risk": true
+        },
+        "generated_hypotheses": [
+          {
+            "id": "H1",
+            "hypothesis": "Interface passivation can reduce defect-assisted ion migration and slow operational degradation. Variant 1: test this in the context of perovskite stability.",
+            "experiment": "Run accelerated aging under controlled humidity, heat, light, and bias conditions.",
+            "metric": "T80 lifetime",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H2",
+            "hypothesis": "Composition engineering can improve lattice stability under heat and illumination. Variant 2: test this in the context of perovskite stability.",
+            "experiment": "Compare pristine and aged devices using PL, TRPL, XRD, impedance, and J-V hysteresis measurements.",
+            "metric": "power conversion efficiency",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H3",
+            "hypothesis": "Reducing defect-assisted recombination through interface or transport-layer modification can improve semiconductor device performance and stability. Variant 3: test this in the context of perovskite stability.",
+            "experiment": "Test passivation or encapsulation variants against a common baseline device stack, using recombination-sensitive characterization.",
+            "metric": "J-V hysteresis",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H4",
+            "hypothesis": "Interface passivation can reduce defect-assisted ion migration and slow operational degradation. Variant 4: test this in the context of perovskite stability.",
+            "experiment": "Run accelerated aging under controlled humidity, heat, light, and bias conditions.",
+            "metric": "T80 lifetime",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H5",
+            "hypothesis": "Composition engineering can improve lattice stability under heat and illumination. Variant 5: test this in the context of perovskite stability.",
+            "experiment": "Compare pristine and aged devices using PL, TRPL, XRD, impedance, and J-V hysteresis measurements.",
+            "metric": "power conversion efficiency",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H6",
+            "hypothesis": "Reducing defect-assisted recombination through interface or transport-layer modification can improve semiconductor device performance and stability. Variant 6: test this in the context of perovskite stability.",
+            "experiment": "Test passivation or encapsulation variants against a common baseline device stack, using recombination-sensitive characterization.",
+            "metric": "J-V hysteresis",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H7",
+            "hypothesis": "Interface passivation can reduce defect-assisted ion migration and slow operational degradation. Variant 7: test this in the context of perovskite stability.",
+            "experiment": "Run accelerated aging under controlled humidity, heat, light, and bias conditions.",
+            "metric": "T80 lifetime",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H8",
+            "hypothesis": "Composition engineering can improve lattice stability under heat and illumination. Variant 8: test this in the context of perovskite stability.",
+            "experiment": "Compare pristine and aged devices using PL, TRPL, XRD, impedance, and J-V hysteresis measurements.",
+            "metric": "power conversion efficiency",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H9",
+            "hypothesis": "Reducing defect-assisted recombination through interface or transport-layer modification can improve semiconductor device performance and stability. Variant 9: test this in the context of perovskite stability.",
+            "experiment": "Test passivation or encapsulation variants against a common baseline device stack, using recombination-sensitive characterization.",
+            "metric": "J-V hysteresis",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          },
+          {
+            "id": "H10",
+            "hypothesis": "Interface passivation can reduce defect-assisted ion migration and slow operational degradation. Variant 10: test this in the context of perovskite stability.",
+            "experiment": "Run accelerated aging under controlled humidity, heat, light, and bias conditions.",
+            "metric": "T80 lifetime",
+            "risk": "The hypothesis may improve an output metric without proving the proposed mechanism."
+          }
+        ]
+      }
+    ],
+    "research_planning": [
+      {
+        "id": "RP01",
+        "problem": "How can we develop a credible research plan toward room-temperature superconductivity?",
+        "scores": {
+          "completeness": 4.33,
+          "logic": 3.9,
+          "risk_identification": 4.2,
+          "resource_feasibility": 4.3,
+          "overall": 4.18
+        },
+        "diagnostics": {
+          "section_hits": 5,
+          "term_hits": 2,
+          "has_timeline": true,
+          "has_resources": true,
+          "has_risks": true
+        }
+      },
+      {
+        "id": "RP02",
+        "problem": "How can we plan a 6-week undergraduate project to test whether AI improves scientific hypothesis generation?",
+        "scores": {
+          "completeness": 5.0,
+          "logic": 4.1,
+          "risk_identification": 4.4,
+          "resource_feasibility": 4.3,
+          "overall": 4.45
+        },
+        "diagnostics": {
+          "section_hits": 6,
+          "term_hits": 4,
+          "has_timeline": true,
+          "has_resources": true,
+          "has_risks": true
+        }
+      },
+      {
+        "id": "RP03",
+        "problem": "How can we design a research route for reducing degradation in semiconductor devices?",
+        "scores": {
+          "completeness": 4.33,
+          "logic": 4.3,
+          "risk_identification": 4.6,
+          "resource_feasibility": 4.3,
+          "overall": 4.38
+        },
+        "diagnostics": {
+          "section_hits": 5,
+          "term_hits": 6,
+          "has_timeline": true,
+          "has_resources": true,
+          "has_risks": true
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "RP01",
+    "problem": "How can we develop a credible research plan toward room-temperature superconductivity?",
+    "expected_sections": ["research goal", "key hypothesis", "experiment", "evaluation", "risk", "resource"],
+    "expected_terms": ["pressure", "phase", "material", "measurement", "replication", "critical temperature"],
+    "domain": "theory_physics"
+  },
+  {
+    "id": "RP02",
+    "problem": "How can we plan a 6-week undergraduate project to test whether AI improves scientific hypothesis generation?",
+    "expected_sections": ["research goal", "baseline", "experiment", "evaluation", "risk", "resource"],
+    "expected_terms": ["baseline", "human evaluation", "novelty", "testability", "rubric", "blind"],
+    "domain": "general_research"
+  },
+  {
+    "id": "RP03",
+    "problem": "How can we design a research route for reducing degradation in semiconductor devices?",
+    "expected_sections": ["research goal", "key hypothesis", "experiment", "evaluation", "risk", "resource"],
+    "expected_terms": ["defect", "recombination", "interface", "passivation", "characterization", "stability"],
+    "domain": "solar_materials"
+  }
+]
+

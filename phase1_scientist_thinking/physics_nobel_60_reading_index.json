@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "1050",
+    "year": "2025",
+    "name": "John Clarke",
+    "field": "Physics",
+    "official_motivation": "for the discovery of macroscopic quantum mechanical tunnelling and energy quantisation in an electric circuit",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2025/clarke/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2025/clarke/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2025/clarke/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2025/clarke/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2025/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "1051",
+    "year": "2025",
+    "name": "Michel H. Devoret",
+    "field": "Physics",
+    "official_motivation": "for the discovery of macroscopic quantum mechanical tunnelling and energy quantisation in an electric circuit",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2025/devoret/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2025/devoret/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2025/devoret/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2025/devoret/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2025/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "1052",
+    "year": "2025",
+    "name": "John M. Martinis",
+    "field": "Physics",
+    "official_motivation": "for the discovery of macroscopic quantum mechanical tunnelling and energy quantisation in an electric circuit",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2025/martinis/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2025/martinis/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2025/martinis/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2025/martinis/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2025/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "1037",
+    "year": "2024",
+    "name": "John J. Hopfield",
+    "field": "Physics",
+    "official_motivation": "for foundational discoveries and inventions that enable machine learning with artificial neural networks",
+    "broad_thinking_pattern": "instrument-method invention",
+    "agent_template_seed": [
+      "identify measurement or capability bottleneck",
+      "design new apparatus or method",
+      "calibrate against known standards",
+      "use the method to access previously hidden regimes",
+      "turn method into reusable platform"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2024/hopfield/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2024/hopfield/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2024/hopfield/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2024/hopfield/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2024/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "1038",
+    "year": "2024",
+    "name": "Geoffrey Hinton",
+    "field": "Physics",
+    "official_motivation": "for foundational discoveries and inventions that enable machine learning with artificial neural networks",
+    "broad_thinking_pattern": "instrument-method invention",
+    "agent_template_seed": [
+      "identify measurement or capability bottleneck",
+      "design new apparatus or method",
+      "calibrate against known standards",
+      "use the method to access previously hidden regimes",
+      "turn method into reusable platform"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2024/hinton/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2024/hinton/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2024/hinton/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2024/hinton/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2024/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "1026",
+    "year": "2023",
+    "name": "Pierre Agostini",
+    "field": "Physics",
+    "official_motivation": "for experimental methods that generate attosecond pulses of light for the study of electron dynamics in matter",
+    "broad_thinking_pattern": "instrument-method invention",
+    "agent_template_seed": [
+      "identify measurement or capability bottleneck",
+      "design new apparatus or method",
+      "calibrate against known standards",
+      "use the method to access previously hidden regimes",
+      "turn method into reusable platform"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2023/agostini/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2023/agostini/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2023/agostini/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2023/agostini/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2023/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "1027",
+    "year": "2023",
+    "name": "Ferenc Krausz",
+    "field": "Physics",
+    "official_motivation": "for experimental methods that generate attosecond pulses of light for the study of electron dynamics in matter",
+    "broad_thinking_pattern": "instrument-method invention",
+    "agent_template_seed": [
+      "identify measurement or capability bottleneck",
+      "design new apparatus or method",
+      "calibrate against known standards",
+      "use the method to access previously hidden regimes",
+      "turn method into reusable platform"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2023/krausz/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2023/krausz/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2023/krausz/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2023/krausz/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2023/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "1028",
+    "year": "2023",
+    "name": "Anne L’Huillier",
+    "field": "Physics",
+    "official_motivation": "for experimental methods that generate attosecond pulses of light for the study of electron dynamics in matter",
+    "broad_thinking_pattern": "instrument-method invention",
+    "agent_template_seed": [
+      "identify measurement or capability bottleneck",
+      "design new apparatus or method",
+      "calibrate against known standards",
+      "use the method to access previously hidden regimes",
+      "turn method into reusable platform"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2023/lhuillier/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2023/lhuillier/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2023/lhuillier/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2023/lhuillier/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2023/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "1012",
+    "year": "2022",
+    "name": "Alain Aspect",
+    "field": "Physics",
+    "official_motivation": "for experiments with entangled photons, establishing the violation of Bell inequalities and  pioneering quantum information science",
+    "broad_thinking_pattern": "experimental validation",
+    "agent_template_seed": [
+      "translate theory into measurable prediction",
+      "design decisive experiment",
+      "control systematic errors",
+      "compare observations with alternatives",
+      "extract broader implication"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2022/aspect/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2022/aspect/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2022/aspect/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2022/aspect/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2022/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "1013",
+    "year": "2022",
+    "name": "John Clauser",
+    "field": "Physics",
+    "official_motivation": "for experiments with entangled photons, establishing the violation of Bell inequalities and  pioneering quantum information science",
+    "broad_thinking_pattern": "experimental validation",
+    "agent_template_seed": [
+      "translate theory into measurable prediction",
+      "design decisive experiment",
+      "control systematic errors",
+      "compare observations with alternatives",
+      "extract broader implication"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2022/clauser/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2022/clauser/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2022/clauser/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2022/clauser/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2022/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "1014",
+    "year": "2022",
+    "name": "Anton Zeilinger",
+    "field": "Physics",
+    "official_motivation": "for experiments with entangled photons, establishing the violation of Bell inequalities and  pioneering quantum information science",
+    "broad_thinking_pattern": "experimental validation",
+    "agent_template_seed": [
+      "translate theory into measurable prediction",
+      "design decisive experiment",
+      "control systematic errors",
+      "compare observations with alternatives",
+      "extract broader implication"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2022/zeilinger/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2022/zeilinger/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2022/zeilinger/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2022/zeilinger/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2022/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "999",
+    "year": "2021",
+    "name": "Syukuro Manabe",
+    "field": "Physics",
+    "official_motivation": "for the physical modelling of Earth’s climate, quantifying variability and reliably predicting global warming",
+    "broad_thinking_pattern": "theory-model construction",
+    "agent_template_seed": [
+      "formalize unresolved conceptual problem",
+      "introduce simplifying principle or symmetry",
+      "derive testable consequence",
+      "compare with existing experiments",
+      "revise model under constraints"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2021/manabe/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2021/manabe/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2021/manabe/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2021/manabe/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2021/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "1000",
+    "year": "2021",
+    "name": "Klaus Hasselmann",
+    "field": "Physics",
+    "official_motivation": "for the physical modelling of Earth’s climate, quantifying variability and reliably predicting global warming",
+    "broad_thinking_pattern": "theory-model construction",
+    "agent_template_seed": [
+      "formalize unresolved conceptual problem",
+      "introduce simplifying principle or symmetry",
+      "derive testable consequence",
+      "compare with existing experiments",
+      "revise model under constraints"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2021/hasselmann/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2021/hasselmann/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2021/hasselmann/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2021/hasselmann/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2021/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "1001",
+    "year": "2021",
+    "name": "Giorgio Parisi",
+    "field": "Physics",
+    "official_motivation": "for the discovery of the interplay of disorder and fluctuations in physical systems from atomic to planetary scales",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2021/parisi/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2021/parisi/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2021/parisi/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2021/parisi/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2021/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "988",
+    "year": "2020",
+    "name": "Roger Penrose",
+    "field": "Physics",
+    "official_motivation": "for the discovery that black hole formation is a robust prediction of the general theory of relativity",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2020/penrose/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2020/penrose/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2020/penrose/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2020/penrose/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2020/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "989",
+    "year": "2020",
+    "name": "Reinhard Genzel",
+    "field": "Physics",
+    "official_motivation": "for the discovery of a supermassive compact object at the centre of our galaxy",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2020/genzel/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2020/genzel/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2020/genzel/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2020/genzel/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2020/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "990",
+    "year": "2020",
+    "name": "Andrea Ghez",
+    "field": "Physics",
+    "official_motivation": "for the discovery of a supermassive compact object at the centre of our galaxy",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2020/ghez/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2020/ghez/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2020/ghez/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2020/ghez/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2020/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "973",
+    "year": "2019",
+    "name": "James Peebles",
+    "field": "Physics",
+    "official_motivation": "for theoretical discoveries in physical cosmology",
+    "broad_thinking_pattern": "theory-model construction",
+    "agent_template_seed": [
+      "formalize unresolved conceptual problem",
+      "introduce simplifying principle or symmetry",
+      "derive testable consequence",
+      "compare with existing experiments",
+      "revise model under constraints"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2019/peebles/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2019/peebles/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2019/peebles/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2019/peebles/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2019/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "974",
+    "year": "2019",
+    "name": "Michel Mayor",
+    "field": "Physics",
+    "official_motivation": "for the discovery of an exoplanet orbiting a solar-type star",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2019/mayor/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2019/mayor/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2019/mayor/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2019/mayor/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2019/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "975",
+    "year": "2019",
+    "name": "Didier Queloz",
+    "field": "Physics",
+    "official_motivation": "for the discovery of an exoplanet orbiting a solar-type star",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2019/queloz/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2019/queloz/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2019/queloz/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2019/queloz/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2019/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "960",
+    "year": "2018",
+    "name": "Arthur Ashkin",
+    "field": "Physics",
+    "official_motivation": "for the optical tweezers and their application to biological systems",
+    "broad_thinking_pattern": "research reasoning case",
+    "agent_template_seed": [
+      "define research puzzle",
+      "identify key variable",
+      "construct hypothesis",
+      "seek validating evidence",
+      "abstract reusable reasoning pattern"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2018/ashkin/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2018/ashkin/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2018/ashkin/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2018/ashkin/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2018/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "961",
+    "year": "2018",
+    "name": "Gérard Mourou",
+    "field": "Physics",
+    "official_motivation": "for their method of generating high-intensity, ultra-short optical pulses",
+    "broad_thinking_pattern": "instrument-method invention",
+    "agent_template_seed": [
+      "identify measurement or capability bottleneck",
+      "design new apparatus or method",
+      "calibrate against known standards",
+      "use the method to access previously hidden regimes",
+      "turn method into reusable platform"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2018/mourou/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2018/mourou/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2018/mourou/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2018/mourou/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2018/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "962",
+    "year": "2018",
+    "name": "Donna Strickland",
+    "field": "Physics",
+    "official_motivation": "for their method of generating high-intensity, ultra-short optical pulses",
+    "broad_thinking_pattern": "instrument-method invention",
+    "agent_template_seed": [
+      "identify measurement or capability bottleneck",
+      "design new apparatus or method",
+      "calibrate against known standards",
+      "use the method to access previously hidden regimes",
+      "turn method into reusable platform"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2018/strickland/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2018/strickland/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2018/strickland/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2018/strickland/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2018/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "941",
+    "year": "2017",
+    "name": "Rainer Weiss",
+    "field": "Physics",
+    "official_motivation": "for decisive contributions to the LIGO detector and the observation of gravitational waves",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2017/weiss/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2017/weiss/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2017/weiss/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2017/weiss/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2017/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "942",
+    "year": "2017",
+    "name": "Barry C. Barish",
+    "field": "Physics",
+    "official_motivation": "for decisive contributions to the LIGO detector and the observation of gravitational waves",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2017/barish/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2017/barish/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2017/barish/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2017/barish/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2017/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "943",
+    "year": "2017",
+    "name": "Kip S. Thorne",
+    "field": "Physics",
+    "official_motivation": "for decisive contributions to the LIGO detector and the observation of gravitational waves",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2017/thorne/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2017/thorne/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2017/thorne/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2017/thorne/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2017/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "928",
+    "year": "2016",
+    "name": "David J. Thouless",
+    "field": "Physics",
+    "official_motivation": "for theoretical discoveries of topological phase transitions and topological phases of matter",
+    "broad_thinking_pattern": "theory-model construction",
+    "agent_template_seed": [
+      "formalize unresolved conceptual problem",
+      "introduce simplifying principle or symmetry",
+      "derive testable consequence",
+      "compare with existing experiments",
+      "revise model under constraints"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2016/thouless/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2016/thouless/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2016/thouless/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2016/thouless/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2016/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "929",
+    "year": "2016",
+    "name": "F. Duncan M. Haldane",
+    "field": "Physics",
+    "official_motivation": "for theoretical discoveries of topological phase transitions and topological phases of matter",
+    "broad_thinking_pattern": "theory-model construction",
+    "agent_template_seed": [
+      "formalize unresolved conceptual problem",
+      "introduce simplifying principle or symmetry",
+      "derive testable consequence",
+      "compare with existing experiments",
+      "revise model under constraints"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2016/haldane/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2016/haldane/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2016/haldane/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2016/haldane/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2016/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "930",
+    "year": "2016",
+    "name": "J. Michael Kosterlitz",
+    "field": "Physics",
+    "official_motivation": "for theoretical discoveries of topological phase transitions and topological phases of matter",
+    "broad_thinking_pattern": "theory-model construction",
+    "agent_template_seed": [
+      "formalize unresolved conceptual problem",
+      "introduce simplifying principle or symmetry",
+      "derive testable consequence",
+      "compare with existing experiments",
+      "revise model under constraints"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2016/kosterlitz/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2016/kosterlitz/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2016/kosterlitz/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2016/kosterlitz/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2016/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "919",
+    "year": "2015",
+    "name": "Takaaki Kajita",
+    "field": "Physics",
+    "official_motivation": "for the discovery of neutrino oscillations, which shows that neutrinos have mass",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2015/kajita/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2015/kajita/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2015/kajita/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2015/kajita/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2015/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "920",
+    "year": "2015",
+    "name": "Arthur B. McDonald",
+    "field": "Physics",
+    "official_motivation": "for the discovery of neutrino oscillations, which shows that neutrinos have mass",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2015/mcdonald/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2015/mcdonald/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2015/mcdonald/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2015/mcdonald/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2015/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "906",
+    "year": "2014",
+    "name": "Isamu Akasaki",
+    "field": "Physics",
+    "official_motivation": "for the invention of efficient blue light-emitting diodes which has enabled bright and energy-saving white light sources",
+    "broad_thinking_pattern": "instrument-method invention",
+    "agent_template_seed": [
+      "identify measurement or capability bottleneck",
+      "design new apparatus or method",
+      "calibrate against known standards",
+      "use the method to access previously hidden regimes",
+      "turn method into reusable platform"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2014/akasaki/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2014/akasaki/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2014/akasaki/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2014/akasaki/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2014/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "907",
+    "year": "2014",
+    "name": "Hiroshi Amano",
+    "field": "Physics",
+    "official_motivation": "for the invention of efficient blue light-emitting diodes which has enabled bright and energy-saving white light sources",
+    "broad_thinking_pattern": "instrument-method invention",
+    "agent_template_seed": [
+      "identify measurement or capability bottleneck",
+      "design new apparatus or method",
+      "calibrate against known standards",
+      "use the method to access previously hidden regimes",
+      "turn method into reusable platform"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2014/amano/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2014/amano/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2014/amano/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2014/amano/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2014/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "908",
+    "year": "2014",
+    "name": "Shuji Nakamura",
+    "field": "Physics",
+    "official_motivation": "for the invention of efficient blue light-emitting diodes which has enabled bright and energy-saving white light sources",
+    "broad_thinking_pattern": "instrument-method invention",
+    "agent_template_seed": [
+      "identify measurement or capability bottleneck",
+      "design new apparatus or method",
+      "calibrate against known standards",
+      "use the method to access previously hidden regimes",
+      "turn method into reusable platform"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2014/nakamura/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2014/nakamura/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2014/nakamura/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2014/nakamura/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2014/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "887",
+    "year": "2013",
+    "name": "François Englert",
+    "field": "Physics",
+    "official_motivation": "for the theoretical discovery of a mechanism that contributes to our understanding of the origin of mass of subatomic particles, and which recently was confirmed through the discovery of the predicted fundamental particle, by the ATLAS and CMS experiments at CERN's Large Hadron Collider",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2013/englert/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2013/englert/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2013/englert/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2013/englert/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2013/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "888",
+    "year": "2013",
+    "name": "Peter Higgs",
+    "field": "Physics",
+    "official_motivation": "for the theoretical discovery of a mechanism that contributes to our understanding of the origin of mass of subatomic particles, and which recently was confirmed through the discovery of the predicted fundamental particle, by the ATLAS and CMS experiments at CERN's Large Hadron Collider",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2013/higgs/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2013/higgs/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2013/higgs/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2013/higgs/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2013/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "876",
+    "year": "2012",
+    "name": "Serge Haroche",
+    "field": "Physics",
+    "official_motivation": "for ground-breaking experimental methods that enable measuring and manipulation of individual quantum systems",
+    "broad_thinking_pattern": "instrument-method invention",
+    "agent_template_seed": [
+      "identify measurement or capability bottleneck",
+      "design new apparatus or method",
+      "calibrate against known standards",
+      "use the method to access previously hidden regimes",
+      "turn method into reusable platform"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2012/haroche/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2012/haroche/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2012/haroche/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2012/haroche/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2012/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "877",
+    "year": "2012",
+    "name": "David J. Wineland",
+    "field": "Physics",
+    "official_motivation": "for ground-breaking experimental methods that enable measuring and manipulation of individual quantum systems",
+    "broad_thinking_pattern": "instrument-method invention",
+    "agent_template_seed": [
+      "identify measurement or capability bottleneck",
+      "design new apparatus or method",
+      "calibrate against known standards",
+      "use the method to access previously hidden regimes",
+      "turn method into reusable platform"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2012/wineland/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2012/wineland/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2012/wineland/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2012/wineland/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2012/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "864",
+    "year": "2011",
+    "name": "Saul Perlmutter",
+    "field": "Physics",
+    "official_motivation": "for the discovery of the accelerating expansion of the Universe through observations of distant supernovae",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2011/perlmutter/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2011/perlmutter/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2011/perlmutter/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2011/perlmutter/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2011/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "865",
+    "year": "2011",
+    "name": "Brian P. Schmidt",
+    "field": "Physics",
+    "official_motivation": "for the discovery of the accelerating expansion of the Universe through observations of distant supernovae",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2011/schmidt/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2011/schmidt/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2011/schmidt/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2011/schmidt/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2011/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "866",
+    "year": "2011",
+    "name": "Adam G. Riess",
+    "field": "Physics",
+    "official_motivation": "for the discovery of the accelerating expansion of the Universe through observations of distant supernovae",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2011/riess/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2011/riess/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2011/riess/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2011/riess/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2011/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "849",
+    "year": "2010",
+    "name": "Andre Geim",
+    "field": "Physics",
+    "official_motivation": "for groundbreaking experiments regarding the two-dimensional material graphene",
+    "broad_thinking_pattern": "experimental validation",
+    "agent_template_seed": [
+      "translate theory into measurable prediction",
+      "design decisive experiment",
+      "control systematic errors",
+      "compare observations with alternatives",
+      "extract broader implication"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2010/geim/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2010/geim/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2010/geim/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2010/geim/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2010/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "850",
+    "year": "2010",
+    "name": "Konstantin Novoselov",
+    "field": "Physics",
+    "official_motivation": "for groundbreaking experiments regarding the two-dimensional material graphene",
+    "broad_thinking_pattern": "experimental validation",
+    "agent_template_seed": [
+      "translate theory into measurable prediction",
+      "design decisive experiment",
+      "control systematic errors",
+      "compare observations with alternatives",
+      "extract broader implication"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2010/novoselov/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2010/novoselov/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2010/novoselov/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2010/novoselov/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2010/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "838",
+    "year": "2009",
+    "name": "Charles K. Kao",
+    "field": "Physics",
+    "official_motivation": "for groundbreaking achievements concerning the transmission of light in fibers for optical communication",
+    "broad_thinking_pattern": "research reasoning case",
+    "agent_template_seed": [
+      "define research puzzle",
+      "identify key variable",
+      "construct hypothesis",
+      "seek validating evidence",
+      "abstract reusable reasoning pattern"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2009/kao/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2009/kao/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2009/kao/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2009/kao/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2009/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "839",
+    "year": "2009",
+    "name": "Willard S. Boyle",
+    "field": "Physics",
+    "official_motivation": "for the invention of an imaging semiconductor circuit - the CCD sensor",
+    "broad_thinking_pattern": "instrument-method invention",
+    "agent_template_seed": [
+      "identify measurement or capability bottleneck",
+      "design new apparatus or method",
+      "calibrate against known standards",
+      "use the method to access previously hidden regimes",
+      "turn method into reusable platform"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2009/boyle/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2009/boyle/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2009/boyle/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2009/boyle/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2009/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "840",
+    "year": "2009",
+    "name": "George E. Smith",
+    "field": "Physics",
+    "official_motivation": "for the invention of an imaging semiconductor circuit - the CCD sensor",
+    "broad_thinking_pattern": "instrument-method invention",
+    "agent_template_seed": [
+      "identify measurement or capability bottleneck",
+      "design new apparatus or method",
+      "calibrate against known standards",
+      "use the method to access previously hidden regimes",
+      "turn method into reusable platform"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2009/smith/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2009/smith/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2009/smith/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2009/smith/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2009/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "826",
+    "year": "2008",
+    "name": "Yoichiro Nambu",
+    "field": "Physics",
+    "official_motivation": "for the discovery of the mechanism of spontaneous broken symmetry in subatomic physics",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2008/nambu/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2008/nambu/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2008/nambu/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2008/nambu/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2008/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "827",
+    "year": "2008",
+    "name": "Makoto Kobayashi",
+    "field": "Physics",
+    "official_motivation": "for the discovery of the origin of the broken symmetry which predicts the existence of at least three families of quarks in nature",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2008/kobayashi/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2008/kobayashi/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2008/kobayashi/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2008/kobayashi/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2008/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "828",
+    "year": "2008",
+    "name": "Toshihide Maskawa",
+    "field": "Physics",
+    "official_motivation": "for the discovery of the origin of the broken symmetry which predicts the existence of at least three families of quarks in nature",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2008/maskawa/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2008/maskawa/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2008/maskawa/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2008/maskawa/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2008/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "814",
+    "year": "2007",
+    "name": "Albert Fert",
+    "field": "Physics",
+    "official_motivation": "for the discovery of Giant Magnetoresistance",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2007/fert/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2007/fert/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2007/fert/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2007/fert/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2007/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "815",
+    "year": "2007",
+    "name": "Peter Grünberg",
+    "field": "Physics",
+    "official_motivation": "for the discovery of Giant Magnetoresistance",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2007/grunberg/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2007/grunberg/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2007/grunberg/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2007/grunberg/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2007/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "804",
+    "year": "2006",
+    "name": "John C. Mather",
+    "field": "Physics",
+    "official_motivation": "for their discovery of the blackbody form and anisotropy of the cosmic microwave background radiation",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2006/mather/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2006/mather/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2006/mather/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2006/mather/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2006/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "805",
+    "year": "2006",
+    "name": "George F. Smoot",
+    "field": "Physics",
+    "official_motivation": "for their discovery of the blackbody form and anisotropy of the cosmic microwave background radiation",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2006/smoot/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2006/smoot/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2006/smoot/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2006/smoot/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2006/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "791",
+    "year": "2005",
+    "name": "Roy J. Glauber",
+    "field": "Physics",
+    "official_motivation": "for his contribution to the quantum theory of optical coherence",
+    "broad_thinking_pattern": "theory-model construction",
+    "agent_template_seed": [
+      "formalize unresolved conceptual problem",
+      "introduce simplifying principle or symmetry",
+      "derive testable consequence",
+      "compare with existing experiments",
+      "revise model under constraints"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2005/glauber/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2005/glauber/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2005/glauber/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2005/glauber/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2005/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "792",
+    "year": "2005",
+    "name": "John L. Hall",
+    "field": "Physics",
+    "official_motivation": "for their contributions to the development of laser-based precision spectroscopy, including the optical frequency comb technique",
+    "broad_thinking_pattern": "instrument-method invention",
+    "agent_template_seed": [
+      "identify measurement or capability bottleneck",
+      "design new apparatus or method",
+      "calibrate against known standards",
+      "use the method to access previously hidden regimes",
+      "turn method into reusable platform"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2005/hall/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2005/hall/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2005/hall/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2005/hall/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2005/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "793",
+    "year": "2005",
+    "name": "Theodor W. Hänsch",
+    "field": "Physics",
+    "official_motivation": "for their contributions to the development of laser-based precision spectroscopy, including the optical frequency comb technique",
+    "broad_thinking_pattern": "instrument-method invention",
+    "agent_template_seed": [
+      "identify measurement or capability bottleneck",
+      "design new apparatus or method",
+      "calibrate against known standards",
+      "use the method to access previously hidden regimes",
+      "turn method into reusable platform"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2005/hansch/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2005/hansch/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2005/hansch/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2005/hansch/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2005/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "776",
+    "year": "2004",
+    "name": "David J. Gross",
+    "field": "Physics",
+    "official_motivation": "for the discovery of asymptotic freedom in the theory of the strong interaction",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2004/gross/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2004/gross/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2004/gross/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2004/gross/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2004/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "777",
+    "year": "2004",
+    "name": "H. David Politzer",
+    "field": "Physics",
+    "official_motivation": "for the discovery of asymptotic freedom in the theory of the strong interaction",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2004/politzer/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2004/politzer/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2004/politzer/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2004/politzer/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2004/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "778",
+    "year": "2004",
+    "name": "Frank Wilczek",
+    "field": "Physics",
+    "official_motivation": "for the discovery of asymptotic freedom in the theory of the strong interaction",
+    "broad_thinking_pattern": "phenomenon-driven discovery",
+    "agent_template_seed": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2004/wilczek/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2004/wilczek/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2004/wilczek/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2004/wilczek/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2004/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  },
+  {
+    "id": "766",
+    "year": "2003",
+    "name": "Alexei Abrikosov",
+    "field": "Physics",
+    "official_motivation": "for pioneering contributions to the theory of superconductors and superfluids",
+    "broad_thinking_pattern": "theory-model construction",
+    "agent_template_seed": [
+      "formalize unresolved conceptual problem",
+      "introduce simplifying principle or symmetry",
+      "derive testable consequence",
+      "compare with existing experiments",
+      "revise model under constraints"
+    ],
+    "official_resources": {
+      "facts": "https://www.nobelprize.org/prizes/physics/2003/abrikosov/facts/",
+      "lecture_or_article": "https://www.nobelprize.org/prizes/physics/2003/abrikosov/lecture/",
+      "biographical_or_memoir": "https://www.nobelprize.org/prizes/physics/2003/abrikosov/biographical/",
+      "interview": "https://www.nobelprize.org/prizes/physics/2003/abrikosov/interview/",
+      "prize_summary": "https://www.nobelprize.org/prizes/physics/2003/summary/"
+    },
+    "phase1_extraction_questions": [
+      "What problem did this laureate make tractable?",
+      "What prior assumption or technical barrier had to be overcome?",
+      "What was the key turning point in the discovery path?",
+      "What hypothesis or physical model guided the work?",
+      "What experiment, observation, or proof made the result convincing?"
+    ],
+    "reading_status": "official metadata indexed; use linked lecture, biographical page, and interview for detailed manual extraction"
+  }
+]

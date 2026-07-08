@@ -1,0 +1,52 @@
+{
+  "total": 5,
+  "passed": 5,
+  "failed": 0,
+  "results": [
+    {
+      "problem": "How can we improve the lifetime of perovskite solar cells?",
+      "mode": "goodenough",
+      "passed": true,
+      "has_mode": true,
+      "has_expected_control": true,
+      "has_prompt": true,
+      "has_hypotheses": true
+    },
+    {
+      "problem": "Why does this mRNA delivery platform repeatedly cause inflammation?",
+      "mode": "kariko",
+      "passed": true,
+      "has_mode": true,
+      "has_expected_control": true,
+      "has_prompt": true,
+      "has_hypotheses": true
+    },
+    {
+      "problem": "Can a bacterial immune mechanism become a programmable gene editing tool?",
+      "mode": "doudna",
+      "passed": true,
+      "has_mode": true,
+      "has_expected_control": true,
+      "has_prompt": true,
+      "has_hypotheses": true
+    },
+    {
+      "problem": "Can we build a simpler theory model for disorder and fluctuations?",
+      "mode": "feynman",
+      "passed": true,
+      "has_mode": true,
+      "has_expected_control": true,
+      "has_prompt": true,
+      "has_hypotheses": true
+    },
+    {
+      "problem": "How should we study a persistent unexplained experimental anomaly?",
+      "mode": "curie",
+      "passed": true,
+      "has_mode": true,
+      "has_expected_control": true,
+      "has_prompt": true,
+      "has_hypotheses": true
+    }
+  ]
+}

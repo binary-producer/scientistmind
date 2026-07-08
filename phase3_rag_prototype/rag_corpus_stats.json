@@ -1,0 +1,13 @@
+{
+  "document_count": 73,
+  "doc_type_counts": {
+    "deep_scientist_case": 4,
+    "physics_nobel_index": 60,
+    "thinking_pattern": 9
+  },
+  "source_files": [
+    "C:\\Users\\曾旭晨\\Desktop\\ScientistMind-Agent\\phase1_scientist_thinking\\scientist_cases.json",
+    "C:\\Users\\曾旭晨\\Desktop\\ScientistMind-Agent\\phase1_scientist_thinking\\physics_nobel_60_reading_index.json",
+    "C:\\Users\\曾旭晨\\Desktop\\ScientistMind-Agent\\phase2_thinking_patterns\\thinking_patterns.json"
+  ]
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "RD01",
+    "historical_year": 2010,
+    "problem": "How could programmable gene editing be achieved?",
+    "scientist_reference": "Jennifer Doudna and Emmanuelle Charpentier",
+    "historical_solution": "Use the bacterial CRISPR-Cas immune system, especially RNA-guided Cas9, as a programmable DNA-cutting tool.",
+    "expected_key_hypotheses": [
+      "Bacterial immune systems may contain a programmable DNA targeting mechanism.",
+      "Guide RNA can direct a nuclease to a chosen DNA sequence.",
+      "A natural CRISPR-Cas system can be simplified into an engineering tool."
+    ],
+    "expected_key_experiments": [
+      "Identify guide RNA and Cas9 components needed for DNA targeting.",
+      "Show that changing guide RNA changes DNA target specificity.",
+      "Demonstrate DNA cleavage at a programmable target sequence.",
+      "Test specificity and off-target behavior."
+    ],
+    "expected_path_keywords": ["bacterial immune", "CRISPR", "Cas9", "guide RNA", "programmable", "DNA cleavage"]
+  },
+  {
+    "id": "RD02",
+    "historical_year": 1978,
+    "problem": "How could a rechargeable lithium battery achieve higher voltage and energy density?",
+    "scientist_reference": "John B. Goodenough",
+    "historical_solution": "Move from sulfide cathodes toward layered transition-metal oxide cathodes such as LiCoO2, using structure-redox reasoning.",
+    "expected_key_hypotheses": [
+      "A layered oxide cathode can provide higher voltage than sulfide intercalation materials.",
+      "Reversible Li+ extraction and insertion can be supported by a stable transition-metal oxide structure.",
+      "Cathode redox energy and crystal structure jointly determine energy density."
+    ],
+    "expected_key_experiments": [
+      "Synthesize layered LiMO2 oxide candidates.",
+      "Measure reversible lithium extraction and insertion.",
+      "Compare voltage and cycling stability.",
+      "Characterize structural change before and after cycling."
+    ],
+    "expected_path_keywords": ["layered oxide", "LiCoO2", "cathode", "redox", "reversible lithium", "voltage"]
+  },
+  {
+    "id": "RD03",
+    "historical_year": 2004,
+    "problem": "How could synthetic mRNA be made useful as a therapeutic or vaccine platform?",
+    "scientist_reference": "Katalin Karikó and Drew Weissman",
+    "historical_solution": "Use nucleoside modifications to reduce innate immune activation and improve protein expression from mRNA.",
+    "expected_key_hypotheses": [
+      "Exogenous mRNA fails partly because cells recognize it as a danger signal.",
+      "Chemical nucleoside modification can reduce inflammatory recognition.",
+      "Reducing immune activation can improve target protein expression."
+    ],
+    "expected_key_experiments": [
+      "Compare immune response from modified and unmodified mRNA.",
+      "Measure inflammatory markers after mRNA delivery.",
+      "Measure target protein expression.",
+      "Validate before-after functional improvement."
+    ],
+    "expected_path_keywords": ["mRNA", "nucleoside modification", "inflammation", "immune recognition", "protein expression", "before-after"]
+  },
+  {
+    "id": "RD04",
+    "historical_year": 2015,
+    "problem": "How could gravitational waves be directly detected?",
+    "scientist_reference": "Rainer Weiss, Barry Barish, and Kip Thorne / LIGO",
+    "historical_solution": "Use kilometer-scale laser interferometry with extreme noise isolation, calibration, and coincidence detection.",
+    "expected_key_hypotheses": [
+      "Gravitational waves can be detected as tiny differential arm-length changes.",
+      "Laser interferometry can provide the required precision.",
+      "Coincident signals across detectors can help distinguish real events from noise."
+    ],
+    "expected_key_experiments": [
+      "Build calibrated interferometers with long arms.",
+      "Model and reduce seismic, thermal, and quantum noise.",
+      "Search for coincident signals across independent detectors.",
+      "Compare waveform with general relativity predictions."
+    ],
+    "expected_path_keywords": ["interferometer", "laser", "noise", "calibration", "coincidence", "waveform"]
+  },
+  {
+    "id": "RD05",
+    "historical_year": 1980,
+    "problem": "How could quantum entanglement be experimentally tested against local hidden-variable explanations?",
+    "scientist_reference": "Alain Aspect, John Clauser, Anton Zeilinger",
+    "historical_solution": "Perform Bell inequality experiments with entangled photons and controlled measurement settings.",
+    "expected_key_hypotheses": [
+      "Entangled particles can violate Bell inequalities.",
+      "Photon polarization correlations can distinguish quantum mechanics from local hidden variables.",
+      "Closing loopholes requires careful control of measurement settings and detection."
+    ],
+    "expected_key_experiments": [
+      "Generate entangled photon pairs.",
+      "Measure polarization correlations at separated detectors.",
+      "Compare statistics to Bell inequality bounds.",
+      "Control locality, detection, and setting-choice loopholes."
+    ],
+    "expected_path_keywords": ["Bell inequality", "entangled photons", "polarization", "correlation", "loophole", "local hidden variables"]
+  }
+]
+

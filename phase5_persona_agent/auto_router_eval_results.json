@@ -1,0 +1,86 @@
+{
+  "total": 7,
+  "passed": 7,
+  "failed": 0,
+  "results": [
+    {
+      "problem": "How can we improve battery energy density with a new cathode material?",
+      "passed": true,
+      "expected_nature": "material_performance_optimization",
+      "detected_natures": [
+        "material_performance_optimization"
+      ],
+      "expected_persona": "goodenough",
+      "selected_persona": "goodenough",
+      "has_explanation": true
+    },
+    {
+      "problem": "How can we improve the lifetime of perovskite solar cells?",
+      "passed": true,
+      "expected_nature": "material_performance_optimization",
+      "detected_natures": [
+        "material_performance_optimization"
+      ],
+      "expected_persona": "goodenough",
+      "selected_persona": "goodenough",
+      "has_explanation": true
+    },
+    {
+      "problem": "Why does this mRNA delivery platform repeatedly cause inflammation?",
+      "passed": true,
+      "expected_nature": "platform_failure_analysis",
+      "detected_natures": [
+        "platform_failure_analysis",
+        "bio_tool_engineering"
+      ],
+      "expected_persona": "kariko",
+      "selected_persona": "kariko",
+      "has_explanation": true
+    },
+    {
+      "problem": "Can a bacterial immune mechanism become a programmable gene editing tool?",
+      "passed": true,
+      "expected_nature": "bio_tool_engineering",
+      "detected_natures": [
+        "bio_tool_engineering",
+        "theory_model_reconstruction"
+      ],
+      "expected_persona": "doudna",
+      "selected_persona": "doudna",
+      "has_explanation": true
+    },
+    {
+      "problem": "What detector or measurement method can observe weak gravitational signals?",
+      "passed": true,
+      "expected_nature": "measurement_method_invention",
+      "detected_natures": [
+        "measurement_method_invention"
+      ],
+      "expected_persona": "curie",
+      "selected_persona": "curie",
+      "has_explanation": true
+    },
+    {
+      "problem": "Can we build a simpler theory model for disorder and fluctuations?",
+      "passed": true,
+      "expected_nature": "theory_model_reconstruction",
+      "detected_natures": [
+        "theory_model_reconstruction"
+      ],
+      "expected_persona": "feynman",
+      "selected_persona": "feynman",
+      "has_explanation": true
+    },
+    {
+      "problem": "How should we study a persistent unexplained experimental anomaly?",
+      "passed": true,
+      "expected_nature": "anomaly_discovery",
+      "detected_natures": [
+        "anomaly_discovery"
+      ],
+      "expected_persona": "curie",
+      "selected_persona": "curie",
+      "has_explanation": true
+    }
+  ]
+}

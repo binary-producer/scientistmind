@@ -1,0 +1,740 @@
+[
+  {
+    "id": "first_principles_model_reconstruction",
+    "display_name": "First-Principles Model Reconstruction",
+    "chinese_name": "第一性原理与模型重构",
+    "one_sentence_definition": "把复杂问题拆回最基本的物理量、约束和假设，再重建一个更简洁的解释模型。",
+    "core_question": "Which assumption is making the problem unnecessarily complex or inconsistent?",
+    "research_logic": [
+      "先找出理论或解释中的矛盾点，而不是急着增加参数。",
+      "区分真正必要的实体和只是历史遗留下来的表述方式。",
+      "用更少的变量重建模型，并要求它仍能解释已知事实。",
+      "最后把新模型变成可检验预测，而不是停留在漂亮直觉。"
+    ],
+    "input_signals": [
+      "现有模型很复杂但解释力有限",
+      "不同理论之间存在概念冲突",
+      "研究者怀疑某个常用假设并非必要",
+      "问题中出现无穷大、不自洽或边界条件混乱"
+    ],
+    "best_for": [
+      "theoretical puzzles",
+      "model simplification",
+      "conceptual contradictions",
+      "mechanism clarification"
+    ],
+    "avoid_when": [
+      "the user mainly needs literature coverage",
+      "the question is purely engineering implementation"
+    ],
+    "output_focus": [
+      "hidden assumptions",
+      "simplified model",
+      "testable implications",
+      "known constraints"
+    ],
+    "output_schema": [
+      "Problem restatement from first principles",
+      "Hidden assumptions to challenge",
+      "Minimal model",
+      "Predictions or constraints",
+      "What would falsify this model"
+    ],
+    "example_questions": [
+      "Can dark matter alternatives be reframed by modifying gravity assumptions?",
+      "What is the simplest model explaining anomalous transport in this material?",
+      "Which assumption makes this biological mechanism look more complex than it is?"
+    ],
+    "failure_modes": [
+      "过度简化，忽略真实系统中的关键变量",
+      "把数学优雅误认为实验正确",
+      "质疑假设后没有给出可检验替代模型"
+    ],
+    "critique_questions": [
+      "这个模型删掉的变量真的不重要吗？",
+      "它是否能解释已有反例？",
+      "有没有一个实验能把它和旧模型区分开？"
+    ],
+    "source_level": "deep_case",
+    "source_scientists": [
+      "Richard Feynman"
+    ],
+    "source_case_ids": [
+      "feynman_qed_spacetime_view"
+    ],
+    "pattern_steps": [
+      "Identify conceptual contradiction",
+      "Question hidden assumption",
+      "Remove or simplify unnecessary entity",
+      "Build alternative model",
+      "Test against known constraints",
+      "Reformulate in simpler representation"
+    ],
+    "example_discovery": "Space-time view and reformulation ideas in quantum electrodynamics.",
+    "source_urls": [
+      "https://www.nobelprize.org/prizes/physics/1965/feynman/lecture/"
+    ]
+  },
+  {
+    "id": "long_term_anomaly_tracking",
+    "display_name": "Long-Term Anomaly Tracking and Barrier Removal",
+    "chinese_name": "长期异常追踪与障碍清除",
+    "one_sentence_definition": "把反复失败视为机制线索，定位阻碍平台成功的关键屏障，并通过最小修改解除它。",
+    "core_question": "What repeated failure pattern is actually pointing to the key mechanism?",
+    "research_logic": [
+      "不把失败简单归因于方向错误，而是记录失败的重复模式。",
+      "判断失败是否来自平台本身、递送方式、免疫识别、界面失稳或环境干扰。",
+      "把失败模式转化为可测试的屏障假设。",
+      "通过小而关键的修改验证能否打开整个平台。"
+    ],
+    "input_signals": [
+      "一个方向长期被质疑但理论潜力很高",
+      "实验反复失败且失败模式相似",
+      "问题表现为低效率、毒性、炎症、降解、失稳或不可重复",
+      "需要找到平台级技术的卡点"
+    ],
+    "best_for": [
+      "platform technologies",
+      "drug delivery",
+      "RNA therapeutics",
+      "failure analysis"
+    ],
+    "avoid_when": [
+      "failures are random and not reproducible",
+      "there is no plausible high-value platform"
+    ],
+    "output_focus": [
+      "failure pattern",
+      "hidden barrier",
+      "minimal modification",
+      "functional validation"
+    ],
+    "output_schema": [
+      "Repeated failure pattern",
+      "Barrier hypothesis",
+      "Minimal intervention",
+      "Before-after validation",
+      "Platform-level implication"
+    ],
+    "example_questions": [
+      "Why does this mRNA platform trigger inflammation?",
+      "Why do perovskite devices repeatedly degrade under operation?",
+      "Why does this drug delivery nanoparticle work in vitro but fail in vivo?"
+    ],
+    "failure_modes": [
+      "把偶然失败误认为稳定机制",
+      "长期坚持但不更新假设",
+      "只优化表面指标，没有定位真正屏障"
+    ],
+    "critique_questions": [
+      "失败是否可重复？",
+      "这个屏障假设能否解释多数失败样本？",
+      "最小修改是否同时改善功能和机制指标？"
+    ],
+    "source_level": "deep_case",
+    "source_scientists": [
+      "Katalin Kariko"
+    ],
+    "source_case_ids": [
+      "kariko_mrna_nucleoside_modification"
+    ],
+    "pattern_steps": [
+      "Persist on high-potential platform",
+      "Track repeated failure pattern",
+      "Reframe failure as mechanism clue",
+      "Identify biological barrier",
+      "Modify molecular component",
+      "Validate improved function"
+    ],
+    "example_discovery": "Nucleoside base modifications enabling effective mRNA vaccines.",
+    "source_urls": [
+      "https://www.nobelprize.org/prizes/medicine/2023/kariko/lecture/",
+      "https://www.nobelprize.org/prizes/medicine/2023/kariko/facts/",
+      "https://www.nobelprize.org/prizes/medicine/2023/kariko/interview/"
+    ]
+  },
+  {
+    "id": "material_structure_property_mechanism",
+    "display_name": "Material Structure-Property-Mechanism Reasoning",
+    "chinese_name": "材料结构-性能-机制推理",
+    "one_sentence_definition": "从目标性能倒推材料结构、组成、能级和传输机制，再提出候选材料与验证实验。",
+    "core_question": "What structure or composition would produce the desired physical property?",
+    "research_logic": [
+      "把宏观性能目标翻译成材料约束。",
+      "识别结构、能级、缺陷、界面或离子/电子传输中的关键瓶颈。",
+      "提出能改变该瓶颈的组成或结构设计。",
+      "用可测指标验证机制是否真的被改变。"
+    ],
+    "input_signals": [
+      "目标是提升电池、催化剂、半导体或光伏性能",
+      "已有材料性能受限但原因不完全清楚",
+      "问题可转化为结构、组分、能级、界面或缺陷控制",
+      "存在明确的评价指标，如容量、寿命、效率、选择性、稳定性"
+    ],
+    "best_for": [
+      "battery materials",
+      "catalysts",
+      "semiconductors",
+      "solid-state chemistry"
+    ],
+    "avoid_when": [
+      "the target property cannot be measured",
+      "there is no clear performance bottleneck"
+    ],
+    "output_focus": [
+      "performance bottleneck",
+      "material constraints",
+      "candidate structure",
+      "validation experiment"
+    ],
+    "output_schema": [
+      "Target property and bottleneck",
+      "Structure-property hypothesis",
+      "Candidate material or modification",
+      "Key characterization",
+      "Performance and mechanism validation"
+    ],
+    "example_questions": [
+      "How can we improve sodium-ion battery cathode stability?",
+      "What catalyst structure could improve CO2 reduction selectivity?",
+      "Why does this perovskite solar cell degrade under humidity?"
+    ],
+    "failure_modes": [
+      "只列材料候选，不解释结构为什么会改善性能",
+      "忽略合成可行性和稳定性",
+      "只看单一性能指标，牺牲了安全性或寿命"
+    ],
+    "critique_questions": [
+      "候选材料的结构优势能否被表征证明？",
+      "性能提升是机制改变还是测试条件差异？",
+      "是否存在成本、毒性、稳定性或规模化问题？"
+    ],
+    "source_level": "deep_case",
+    "source_scientists": [
+      "John B. Goodenough"
+    ],
+    "source_case_ids": [
+      "goodenough_licoo2_cathode"
+    ],
+    "pattern_steps": [
+      "Define performance bottleneck",
+      "Translate bottleneck into material constraints",
+      "Analyze structure and redox mechanism",
+      "Select candidate composition",
+      "Validate reversible ion/electron behavior",
+      "Iterate toward practical system"
+    ],
+    "example_discovery": "Practical LiCoO2 cathode materials for rechargeable lithium-ion batteries.",
+    "source_urls": [
+      "https://www.nobelprize.org/prizes/chemistry/2019/goodenough/lecture/",
+      "https://www.nobelprize.org/uploads/2019/10/goodenough-lecture.pdf"
+    ]
+  },
+  {
+    "id": "natural_mechanism_transfer_tool_building",
+    "display_name": "Natural Mechanism Transfer and Tool-Building",
+    "chinese_name": "自然机制迁移与工具化",
+    "one_sentence_definition": "从自然系统已经演化出的机制中识别可控变量，并将其简化、改造成科研或工程工具。",
+    "core_question": "Can a natural mechanism be simplified and re-engineered into a reusable research tool?",
+    "research_logic": [
+      "先理解自然机制解决了什么问题。",
+      "找到其中可编程、可替换或可工程化的控制变量。",
+      "删除非必要复杂性，保留最小功能模块。",
+      "将机制迁移到新的任务中，并评估边界与风险。"
+    ],
+    "input_signals": [
+      "自然界已有类似功能，如识别、切割、运输、组装、修复",
+      "用户想开发工具、平台或可编程系统",
+      "机制中存在可替换变量，如 guide RNA、结合位点、结构域",
+      "问题处于生物工程、合成生物学或分子工具开发场景"
+    ],
+    "best_for": [
+      "synthetic biology",
+      "protein design",
+      "molecular diagnostics",
+      "bioengineering tools"
+    ],
+    "avoid_when": [
+      "the natural mechanism is poorly characterized",
+      "safety or ethical constraints dominate the question"
+    ],
+    "output_focus": [
+      "natural mechanism",
+      "programmable variable",
+      "engineering simplification",
+      "application boundary"
+    ],
+    "output_schema": [
+      "Natural mechanism summary",
+      "Programmable control variable",
+      "Minimal engineered system",
+      "Validation experiments",
+      "Safety, ethics, and boundary conditions"
+    ],
+    "example_questions": [
+      "Can a bacterial defense mechanism be turned into a diagnostic tool?",
+      "How can enzyme specificity be reprogrammed for a new substrate?",
+      "Can protein self-assembly be used to build nanoscale materials?"
+    ],
+    "failure_modes": [
+      "把自然机制过度工具化，忽略细胞环境依赖",
+      "只看到类比，缺少可控变量",
+      "忽略脱靶、安全性或伦理边界"
+    ],
+    "critique_questions": [
+      "这个机制中真正可编程的变量是什么？",
+      "最小系统离开原始环境后还能工作吗？",
+      "有哪些脱靶效应或不可逆后果？"
+    ],
+    "source_level": "deep_case",
+    "source_scientists": [
+      "Jennifer Doudna"
+    ],
+    "source_case_ids": [
+      "doudna_crispr_cas9_tool"
+    ],
+    "pattern_steps": [
+      "Study natural mechanism",
+      "Identify programmable control variable",
+      "Simplify biological system",
+      "Re-engineer as tool",
+      "Validate molecular mechanism",
+      "Map applications and ethical boundaries"
+    ],
+    "example_discovery": "CRISPR-Cas9 as a programmable genome editing method.",
+    "source_urls": [
+      "https://www.nobelprize.org/prizes/chemistry/2020/doudna/lecture/",
+      "https://www.nobelprize.org/uploads/2024/03/doudna-lecture.pdf"
+    ]
+  },
+  {
+    "id": "experimental_validation",
+    "display_name": "Experimental Validation",
+    "chinese_name": "关键实验验证",
+    "one_sentence_definition": "把理论争议或机制猜想变成一个能够区分竞争解释的关键实验。",
+    "core_question": "What experiment would distinguish competing explanations?",
+    "research_logic": [
+      "明确至少两个竞争解释。",
+      "找出它们预测不同的变量或条件。",
+      "设计控制系统误差的实验。",
+      "预先定义什么结果支持或反驳哪种解释。"
+    ],
+    "input_signals": [
+      "存在理论争议或多个机制解释",
+      "用户需要判断一个假设是否站得住",
+      "问题可以转化为可测变量差异",
+      "实验设计、对照组、系统误差控制很关键"
+    ],
+    "best_for": [
+      "theory dispute",
+      "causal mechanism testing",
+      "quantum foundations",
+      "high-stakes validation"
+    ],
+    "avoid_when": [
+      "no discriminating prediction exists",
+      "systematic errors cannot be controlled"
+    ],
+    "output_focus": [
+      "competing hypotheses",
+      "decisive measurement",
+      "controls",
+      "interpretation criteria"
+    ],
+    "output_schema": [
+      "Competing explanations",
+      "Discriminating prediction",
+      "Experimental setup",
+      "Controls and systematic errors",
+      "Decision rule"
+    ],
+    "example_questions": [
+      "How can we test whether Bell inequality violation survives loophole controls?",
+      "What experiment distinguishes interface degradation from bulk degradation?",
+      "How can we verify that a catalyst mechanism is truly site-specific?"
+    ],
+    "failure_modes": [
+      "实验结果无法区分假设",
+      "系统误差比目标信号更大",
+      "事后解释过多，缺少预先判据"
+    ],
+    "critique_questions": [
+      "这个实验能排除哪个竞争解释？",
+      "最危险的系统误差是什么？",
+      "什么结果会让我们改变想法？"
+    ],
+    "source_level": "physics_60_index",
+    "source_scientists": [
+      "Alain Aspect",
+      "John Clauser",
+      "Anton Zeilinger",
+      "Andre Geim",
+      "Konstantin Novoselov"
+    ],
+    "source_case_ids": [
+      "1012",
+      "1013",
+      "1014",
+      "849",
+      "850"
+    ],
+    "pattern_steps": [
+      "translate theory into measurable prediction",
+      "design decisive experiment",
+      "control systematic errors",
+      "compare observations with alternatives",
+      "extract broader implication"
+    ],
+    "example_discovery": "for experiments with entangled photons, establishing the violation of Bell inequalities and  pioneering quantum information science",
+    "source_urls": [
+      "https://www.nobelprize.org/prizes/physics/2022/summary/"
+    ],
+    "support_count": 5
+  },
+  {
+    "id": "instrument_method_invention",
+    "display_name": "Instrument-Method Invention",
+    "chinese_name": "仪器与方法发明",
+    "one_sentence_definition": "先识别现有技术看不见、测不准或控不了的瓶颈，再发明新方法打开研究空间。",
+    "core_question": "What new capability would make the hidden regime measurable?",
+    "research_logic": [
+      "把科学问题翻译成测量能力缺口。",
+      "明确需要提升的是时间分辨率、空间分辨率、灵敏度、通量还是控制能力。",
+      "设计仪器或方法，并建立校准标准。",
+      "用新方法观察此前不可见的现象。"
+    ],
+    "input_signals": [
+      "研究受限于测量精度、分辨率、灵敏度或样品控制",
+      "现有工具无法直接观测关键过程",
+      "用户问题中出现 detector、measurement、resolution、precision 等线索",
+      "需要把方法变成可重复的平台"
+    ],
+    "best_for": [
+      "measurement bottlenecks",
+      "precision spectroscopy",
+      "detector design",
+      "new experimental platforms"
+    ],
+    "avoid_when": [
+      "there is no bottleneck in observation or control",
+      "the method cannot be calibrated"
+    ],
+    "output_focus": [
+      "capability gap",
+      "apparatus or method",
+      "calibration strategy",
+      "new accessible regime"
+    ],
+    "output_schema": [
+      "Measurement bottleneck",
+      "Required capability",
+      "Proposed method or instrument",
+      "Calibration and controls",
+      "New science enabled"
+    ],
+    "example_questions": [
+      "How can we measure electron dynamics on attosecond timescales?",
+      "What detector design could improve weak signal detection?",
+      "How can we observe single-molecule force changes in real time?"
+    ],
+    "failure_modes": [
+      "发明方法但没有对应关键科学问题",
+      "缺少校准，导致结果不可比较",
+      "仪器复杂度过高，无法稳定复现"
+    ],
+    "critique_questions": [
+      "新方法解决的具体测量瓶颈是什么？",
+      "校准基准是什么？",
+      "它能打开哪些旧方法看不到的新问题？"
+    ],
+    "source_level": "physics_60_index",
+    "source_scientists": [
+      "John J. Hopfield",
+      "Geoffrey Hinton",
+      "Pierre Agostini",
+      "Ferenc Krausz",
+      "Anne L’Huillier",
+      "Gérard Mourou",
+      "Donna Strickland",
+      "Isamu Akasaki"
+    ],
+    "source_case_ids": [
+      "1037",
+      "1038",
+      "1026",
+      "1027",
+      "1028",
+      "961",
+      "962",
+      "906"
+    ],
+    "pattern_steps": [
+      "identify measurement or capability bottleneck",
+      "design new apparatus or method",
+      "calibrate against known standards",
+      "use the method to access previously hidden regimes",
+      "turn method into reusable platform"
+    ],
+    "example_discovery": "for foundational discoveries and inventions that enable machine learning with artificial neural networks",
+    "source_urls": [
+      "https://www.nobelprize.org/prizes/physics/2024/summary/"
+    ],
+    "support_count": 16
+  },
+  {
+    "id": "phenomenon_driven_discovery",
+    "display_name": "Phenomenon-Driven Discovery",
+    "chinese_name": "现象驱动发现",
+    "one_sentence_definition": "从新信号、异常现象或意外观测出发，排除假象后建立新的物理解释。",
+    "core_question": "What new signal, anomaly, or phenomenon deserves to be treated as real?",
+    "research_logic": [
+      "先确认现象是否真实、稳定、可重复。",
+      "排除仪器误差、样品污染和统计偶然。",
+      "把现象连接到可能的物理机制。",
+      "设计后续测试来扩大或收紧解释空间。"
+    ],
+    "input_signals": [
+      "实验或观测中出现异常信号",
+      "已有理论无法解释某个稳定现象",
+      "用户希望判断一个新现象是否值得深入研究",
+      "问题来自天文、粒子、凝聚态或复杂系统观测"
+    ],
+    "best_for": [
+      "unexpected observations",
+      "new measurement signals",
+      "astronomy and particle physics discoveries",
+      "condensed matter effects"
+    ],
+    "avoid_when": [
+      "the observation cannot be reproduced",
+      "the question has no empirical signal"
+    ],
+    "output_focus": [
+      "observed phenomenon",
+      "artefact exclusion",
+      "physical interpretation",
+      "follow-up tests"
+    ],
+    "output_schema": [
+      "Phenomenon description",
+      "Artefact exclusion plan",
+      "Candidate mechanisms",
+      "Discriminating observations",
+      "Potential discovery value"
+    ],
+    "example_questions": [
+      "Is this unusual spectral line a real astrophysical signal?",
+      "What could explain an unexpected resistance drop in a thin film?",
+      "How should we investigate a new particle-like event excess?"
+    ],
+    "failure_modes": [
+      "过早相信异常，忽略仪器或统计误差",
+      "只给故事性解释，没有排除假象",
+      "把单次观测当成稳定规律"
+    ],
+    "critique_questions": [
+      "信号能否复现？",
+      "最可能的实验假象是什么？",
+      "哪个后续观测最能区分不同机制？"
+    ],
+    "source_level": "physics_60_index",
+    "source_scientists": [
+      "John Clarke",
+      "Michel H. Devoret",
+      "John M. Martinis",
+      "Giorgio Parisi",
+      "Roger Penrose",
+      "Reinhard Genzel",
+      "Andrea Ghez",
+      "Michel Mayor"
+    ],
+    "source_case_ids": [
+      "1050",
+      "1051",
+      "1052",
+      "1001",
+      "988",
+      "989",
+      "990",
+      "974"
+    ],
+    "pattern_steps": [
+      "observe anomaly or new phenomenon",
+      "rule out measurement artefacts",
+      "connect signal to physical mechanism",
+      "test against competing explanations",
+      "generalize into a research question"
+    ],
+    "example_discovery": "for the discovery of macroscopic quantum mechanical tunnelling and energy quantisation in an electric circuit",
+    "source_urls": [
+      "https://www.nobelprize.org/prizes/physics/2025/summary/"
+    ],
+    "support_count": 29
+  },
+  {
+    "id": "research_reasoning_case",
+    "display_name": "General Research Reasoning",
+    "chinese_name": "通用科研推理",
+    "one_sentence_definition": "当问题还很模糊时，先把它整理成研究目标、关键变量、假设和下一步证据。",
+    "core_question": "How should the problem be decomposed into hypothesis, evidence, and next action?",
+    "research_logic": [
+      "先把宽泛兴趣压缩成一个可研究问题。",
+      "识别最关键变量和约束。",
+      "提出少量可检验假设。",
+      "规划最小下一步证据，而不是直接追求完整答案。"
+    ],
+    "input_signals": [
+      "用户只有大方向，没有明确假设",
+      "问题跨学科且边界不清",
+      "需要从想法进入可执行研究计划",
+      "不确定该选择哪种更具体的科学家模式"
+    ],
+    "best_for": [
+      "early-stage research ideation",
+      "unclear research questions",
+      "interdisciplinary exploration"
+    ],
+    "avoid_when": [
+      "a domain-specific pattern is clearly better"
+    ],
+    "output_focus": [
+      "problem framing",
+      "key variable",
+      "hypothesis",
+      "next evidence"
+    ],
+    "output_schema": [
+      "Research goal",
+      "Problem decomposition",
+      "Key variables",
+      "Initial hypotheses",
+      "Next evidence to collect"
+    ],
+    "example_questions": [
+      "What is a good undergraduate research question about AI for science?",
+      "How can we turn this broad idea into a testable project?",
+      "Which part of this interdisciplinary topic should we study first?"
+    ],
+    "failure_modes": [
+      "输出过泛，缺少可执行实验或数据",
+      "同时追太多方向",
+      "没有判断哪些变量最关键"
+    ],
+    "critique_questions": [
+      "这个问题能在 6-10 周内验证吗？",
+      "最小可行证据是什么？",
+      "哪个假设最值得先测？"
+    ],
+    "source_level": "physics_60_index",
+    "source_scientists": [
+      "Arthur Ashkin",
+      "Charles K. Kao"
+    ],
+    "source_case_ids": [
+      "960",
+      "838"
+    ],
+    "pattern_steps": [
+      "define research puzzle",
+      "identify key variable",
+      "construct hypothesis",
+      "seek validating evidence",
+      "abstract reusable reasoning pattern"
+    ],
+    "example_discovery": "for the optical tweezers and their application to biological systems",
+    "source_urls": [
+      "https://www.nobelprize.org/prizes/physics/2018/summary/"
+    ],
+    "support_count": 2
+  },
+  {
+    "id": "theory_model_construction",
+    "display_name": "Theory-Model Construction",
+    "chinese_name": "理论模型构造",
+    "one_sentence_definition": "用清晰的概念、数学结构或物理图像，把复杂现象压缩成可推导、可比较、可预测的模型。",
+    "core_question": "What compact model explains the phenomenon while producing testable consequences?",
+    "research_logic": [
+      "明确模型要解释的现象范围和边界条件。",
+      "选择关键变量和可接受的近似。",
+      "利用对称性、守恒律、尺度分析或统计结构构建模型。",
+      "导出能被实验或观测检验的后果。"
+    ],
+    "input_signals": [
+      "已有数据很多但缺少统一解释",
+      "需要建立理论框架、物理图像或数学模型",
+      "问题涉及复杂系统、宇宙学、量子体系或统计物理",
+      "用户希望从机制而非经验相关性解释现象"
+    ],
+    "best_for": [
+      "theoretical physics",
+      "complex systems",
+      "cosmology",
+      "statistical physics"
+    ],
+    "avoid_when": [
+      "the user only needs empirical screening",
+      "the phenomenon lacks boundary conditions"
+    ],
+    "output_focus": [
+      "conceptual gap",
+      "simplifying principle",
+      "mathematical model",
+      "testable prediction"
+    ],
+    "output_schema": [
+      "Phenomenon and scope",
+      "Key variables and assumptions",
+      "Model structure",
+      "Predictions",
+      "Comparison with known evidence"
+    ],
+    "example_questions": [
+      "How can we model disorder and fluctuations in a complex system?",
+      "What physical model explains climate variability across scales?",
+      "Can a simple theory predict this superconducting phase behavior?"
+    ],
+    "failure_modes": [
+      "模型太抽象，无法连接观测",
+      "假设没有写清楚，导致不可检验",
+      "为了拟合数据加入过多自由参数"
+    ],
+    "critique_questions": [
+      "模型解释范围到哪里为止？",
+      "哪些预测最容易被检验？",
+      "有没有更简单的竞争模型？"
+    ],
+    "source_level": "physics_60_index",
+    "source_scientists": [
+      "Syukuro Manabe",
+      "Klaus Hasselmann",
+      "James Peebles",
+      "David J. Thouless",
+      "F. Duncan M. Haldane",
+      "J. Michael Kosterlitz",
+      "Roy J. Glauber",
+      "Alexei Abrikosov"
+    ],
+    "source_case_ids": [
+      "999",
+      "1000",
+      "973",
+      "928",
+      "929",
+      "930",
+      "791",
+      "766"
+    ],
+    "pattern_steps": [
+      "formalize unresolved conceptual problem",
+      "introduce simplifying principle or symmetry",
+      "derive testable consequence",
+      "compare with existing experiments",
+      "revise model under constraints"
+    ],
+    "example_discovery": "for the physical modelling of Earth’s climate, quantifying variability and reliably predicting global warming",
+    "source_urls": [
+      "https://www.nobelprize.org/prizes/physics/2021/summary/"
+    ],
+    "support_count": 8
+  }
+]

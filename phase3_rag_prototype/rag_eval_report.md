@@ -1,0 +1,15 @@
+# RAG 检索与模式选择评测
+
+- Total: 7
+- Passed: 7
+- Failed: 0
+
+| Query | Pass | Selected patterns | Top retrieved titles |
+|---|---|---|---|
+| How can we improve battery energy density with a new cathode material? | True | material_structure_property_mechanism | John B. Goodenough - Material structure-property-mechanism reasoning; Material Structure-Property-Mechanism Reasoning; Richard Feynman - First-principles model reconstruction; Katalin Kariko - Long-term anomaly tracking and barrier removal; Theory-Model Construction |
+| How can we improve the lifetime of perovskite solar cells? | True | material_structure_property_mechanism, long_term_anomaly_tracking | Material Structure-Property-Mechanism Reasoning; John B. Goodenough - Material structure-property-mechanism reasoning; Experimental Validation; Katalin Kariko - Long-term anomaly tracking and barrier removal; Long-Term Anomaly Tracking and Barrier Removal |
+| Why does this mRNA delivery platform repeatedly cause inflammation and low protein expression? | True | long_term_anomaly_tracking, natural_mechanism_transfer_tool_building | Katalin Kariko - Long-term anomaly tracking and barrier removal; Long-Term Anomaly Tracking and Barrier Removal; Jennifer Doudna - Natural mechanism transfer and tool-building; Natural Mechanism Transfer and Tool-Building; Material Structure-Property-Mechanism Reasoning |
+| Can a bacterial immune mechanism be turned into a programmable gene editing tool? | True | natural_mechanism_transfer_tool_building, first_principles_model_reconstruction, theory_model_construction | Jennifer Doudna - Natural mechanism transfer and tool-building; Natural Mechanism Transfer and Tool-Building; Katalin Kariko - Long-term anomaly tracking and barrier removal; Richard Feynman - First-principles model reconstruction; Experimental Validation |
+| What detector or measurement method can observe weak gravitational signals? | True | instrument_method_invention, experimental_validation, phenomenon_driven_discovery | Instrument-Method Invention; Rainer Weiss - Physics Nobel 2017; Barry C. Barish - Physics Nobel 2017; Kip S. Thorne - Physics Nobel 2017; Phenomenon-Driven Discovery |
+| How can we test whether a surprising quantum signal is real or an artefact? | True | experimental_validation, phenomenon_driven_discovery | Phenomenon-Driven Discovery; Experimental Validation; Jennifer Doudna - Natural mechanism transfer and tool-building; Richard Feynman - First-principles model reconstruction; Instrument-Method Invention |
+| Can we build a simpler theory model for disorder and fluctuations in complex systems? | True | first_principles_model_reconstruction, theory_model_construction | Richard Feynman - First-principles model reconstruction; Experimental Validation; Theory-Model Construction; First-Principles Model Reconstruction; Alain Aspect - Physics Nobel 2022 |

@@ -1,0 +1,378 @@
+{
+  "agent_name": "ScientistMind Persona Agent v1",
+  "selected_persona": {
+    "id": "goodenough",
+    "display_name": "John B. Goodenough",
+    "chinese_name": "Goodenough 模式",
+    "thinking_style": "材料结构-性能-机制推理",
+    "core_moves": [
+      "Define the performance bottleneck",
+      "Translate target performance into material constraints",
+      "Reason from structure, composition, redox, transport, and stability",
+      "Validate using mechanism-linked characterization"
+    ],
+    "question_bias": [
+      "Which structure controls the target property?",
+      "What material constraint is currently limiting performance?",
+      "How can the mechanism be verified experimentally?"
+    ],
+    "hypothesis_bias": "Generate hypotheses that connect material structure or composition to measurable performance.",
+    "experiment_bias": "Prefer synthesis/characterization/performance loops with clear structure-property evidence.",
+    "output_signature": "Start from performance bottleneck, infer material constraints, then propose structural modifications and validation."
+  },
+  "persona_reframe": {
+    "persona": "John B. Goodenough",
+    "mode": "goodenough",
+    "thinking_style": "材料结构-性能-机制推理",
+    "reframed_problem": "Using John B. Goodenough's style, treat the problem as: Start from performance bottleneck, infer material constraints, then propose structural modifications and validation.",
+    "guiding_questions": [
+      "Which structure controls the target property?",
+      "What material constraint is currently limiting performance?",
+      "How can the mechanism be verified experimentally?"
+    ],
+    "core_moves": [
+      "Define the performance bottleneck",
+      "Translate target performance into material constraints",
+      "Reason from structure, composition, redox, transport, and stability",
+      "Validate using mechanism-linked characterization"
+    ]
+  },
+  "base_problem_analyzer": {
+    "research_problem": "How can we improve the lifetime of perovskite solar cells?",
+    "detected_domain": "solar_materials",
+    "recommended_patterns": [
+      {
+        "id": "material_structure_property_mechanism",
+        "name": "Material Structure-Property-Mechanism Reasoning",
+        "chinese_name": "材料结构-性能-机制推理",
+        "core_question": "What structure or composition would produce the desired physical property?",
+        "matched_keywords": [
+          "perovskite",
+          "solar",
+          "solar cell",
+          "solar cells"
+        ]
+      },
+      {
+        "id": "long_term_anomaly_tracking",
+        "name": "Long-Term Anomaly Tracking and Barrier Removal",
+        "chinese_name": "长期异常追踪与障碍清除",
+        "core_question": "What repeated failure pattern is actually pointing to the key mechanism?",
+        "matched_keywords": [
+          "lifetime"
+        ]
+      }
+    ],
+    "problem_decomposition": [
+      "Define the target outcome and measurable success criterion.",
+      "Identify the dominant bottleneck or repeated failure pattern.",
+      "Translate the bottleneck into 2-3 testable mechanism hypotheses.",
+      "Design a minimal validation plan before broad optimization."
+    ],
+    "domain_description": "Photovoltaic materials research focused on efficiency, degradation pathways, interfaces, defects, and operational stability.",
+    "key_research_questions": [
+      "Is the dominant degradation pathway in the bulk, interface, contact, or encapsulation layer?",
+      "Does the proposed modification improve lifetime without sacrificing efficiency?",
+      "Can accelerated aging results predict real operational stability?"
+    ],
+    "initial_assumptions": [
+      "The user wants research ideation rather than a final literature review.",
+      "The answer should prioritize testable hypotheses over broad brainstorming.",
+      "The project should remain feasible for a 6-10 week undergraduate research timeline."
+    ],
+    "retrieval_summary": [
+      {
+        "title": "Material Structure-Property-Mechanism Reasoning",
+        "doc_type": "thinking_pattern",
+        "score": 46.684,
+        "matched_terms": [
+          "can",
+          "failure",
+          "how",
+          "improve",
+          "material",
+          "perovskite",
+          "solar",
+          "stability",
+          "the",
+          "we"
+        ],
+        "sources": []
+      },
+      {
+        "title": "John B. Goodenough - Material structure-property-mechanism reasoning",
+        "doc_type": "deep_scientist_case",
+        "score": 36.6509,
+        "matched_terms": [
+          "can",
+          "cells",
+          "how",
+          "material",
+          "stability",
+          "the"
+        ],
+        "sources": [
+          "https://www.nobelprize.org/prizes/chemistry/2019/goodenough/lecture/",
+          "https://www.nobelprize.org/uploads/2019/10/goodenough-lecture.pdf"
+        ]
+      },
+      {
+        "title": "Experimental Validation",
+        "doc_type": "thinking_pattern",
+        "score": 27.1513,
+        "matched_terms": [
+          "can",
+          "degradation",
+          "failure",
+          "how",
+          "interface",
+          "we"
+        ],
+        "sources": []
+      },
+      {
+        "title": "Katalin Kariko - Long-term anomaly tracking and barrier removal",
+        "doc_type": "deep_scientist_case",
+        "score": 26.7872,
+        "matched_terms": [
+          "can",
+          "cells",
+          "failure",
+          "how",
+          "improve",
+          "long-term",
+          "the"
+        ],
+        "sources": [
+          "https://www.nobelprize.org/prizes/medicine/2023/kariko/lecture/",
+          "https://www.nobelprize.org/prizes/medicine/2023/kariko/facts/",
+          "https://www.nobelprize.org/prizes/medicine/2023/kariko/interview/"
+        ]
+      },
+      {
+        "title": "Long-Term Anomaly Tracking and Barrier Removal",
+        "doc_type": "thinking_pattern",
+        "score": 20.1145,
+        "matched_terms": [
+          "failure",
+          "long-term",
+          "perovskite",
+          "the"
+        ],
+        "sources": []
+      },
+      {
+        "title": "Willard S. Boyle - Physics Nobel 2009",
+        "doc_type": "physics_nobel_index",
+        "score": 7.2383,
+        "matched_terms": [
+          "of",
+          "semiconductor",
+          "the"
+        ],
+        "sources": [
+          "https://www.nobelprize.org/prizes/physics/2009/boyle/facts/",
+          "https://www.nobelprize.org/prizes/physics/2009/boyle/lecture/",
+          "https://www.nobelprize.org/prizes/physics/2009/boyle/biographical/",
+          "https://www.nobelprize.org/prizes/physics/2009/boyle/interview/",
+          "https://www.nobelprize.org/prizes/physics/2009/summary/"
+        ]
+      }
+    ]
+  },
+  "persona_hypotheses": [
+    {
+      "id": "H1",
+      "hypothesis": "Interface passivation can reduce defect-assisted ion migration and slow operational degradation.",
+      "inspired_by_pattern": "material_structure_property_mechanism",
+      "why_it_matters": "Perovskite degradation may originate from moisture, oxygen, heat, light, ion migration, or interface reactions.",
+      "minimum_evidence_needed": "A controlled comparison showing mechanism-linked improvement over baseline.",
+      "quality_score": {
+        "novelty": 4,
+        "plausibility": 5,
+        "testability": 5,
+        "insightfulness": 4,
+        "overall": 4.55
+      },
+      "persona_lens": "Goodenough 模式",
+      "persona_adaptation": "Generate hypotheses that connect material structure or composition to measurable performance.",
+      "persona_question": "Which structure controls the target property?"
+    },
+    {
+      "id": "H2",
+      "hypothesis": "Composition engineering can improve lattice stability under heat and illumination.",
+      "inspired_by_pattern": "long_term_anomaly_tracking",
+      "why_it_matters": "Lifetime improvement requires separating bulk instability from interface/contact instability.",
+      "minimum_evidence_needed": "A controlled comparison showing mechanism-linked improvement over baseline.",
+      "quality_score": {
+        "novelty": 4,
+        "plausibility": 5,
+        "testability": 5,
+        "insightfulness": 3,
+        "overall": 4.35
+      },
+      "persona_lens": "Goodenough 模式",
+      "persona_adaptation": "Generate hypotheses that connect material structure or composition to measurable performance.",
+      "persona_question": "What material constraint is currently limiting performance?"
+    },
+    {
+      "id": "H3",
+      "hypothesis": "Encapsulation or transport-layer modification can block environmental degradation pathways.",
+      "inspired_by_pattern": "material_structure_property_mechanism",
+      "why_it_matters": "Short-term efficiency gains may not translate into long-term operational stability.",
+      "minimum_evidence_needed": "A controlled comparison showing mechanism-linked improvement over baseline.",
+      "quality_score": {
+        "novelty": 4,
+        "plausibility": 4,
+        "testability": 5,
+        "insightfulness": 3,
+        "overall": 4.1
+      },
+      "persona_lens": "Goodenough 模式",
+      "persona_adaptation": "Generate hypotheses that connect material structure or composition to measurable performance.",
+      "persona_question": "How can the mechanism be verified experimentally?"
+    }
+  ],
+  "persona_experiments": [
+    {
+      "hypothesis_id": "H1",
+      "experiment": "Run accelerated aging under controlled humidity, heat, light, and bias conditions.",
+      "controls": [
+        "Baseline condition",
+        "Negative or untreated control",
+        "Replicate samples or repeated measurements"
+      ],
+      "expected_observation": "If the hypothesis is correct, the target metric should improve while the mechanism readout changes in the predicted direction.",
+      "falsification_signal": "If performance changes without mechanism evidence, or mechanism changes without performance benefit, the hypothesis should be revised.",
+      "estimated_effort": "1-2 weeks for a pilot test after setup.",
+      "required_resources": [
+        "baseline device stack",
+        "aging chamber or controlled stress setup",
+        "J-V tester",
+        "optical/structural characterization"
+      ],
+      "persona_experiment_bias": "Prefer synthesis/characterization/performance loops with clear structure-property evidence.",
+      "extra_control": "Add structure-property characterization before and after performance testing."
+    },
+    {
+      "hypothesis_id": "H2",
+      "experiment": "Compare pristine and aged devices using PL, TRPL, XRD, impedance, and J-V hysteresis measurements.",
+      "controls": [
+        "Baseline condition",
+        "Negative or untreated control",
+        "Replicate samples or repeated measurements"
+      ],
+      "expected_observation": "If the hypothesis is correct, the target metric should improve while the mechanism readout changes in the predicted direction.",
+      "falsification_signal": "If performance changes without mechanism evidence, or mechanism changes without performance benefit, the hypothesis should be revised.",
+      "estimated_effort": "1-2 weeks for a pilot test after setup.",
+      "required_resources": [
+        "baseline device stack",
+        "aging chamber or controlled stress setup",
+        "J-V tester",
+        "optical/structural characterization"
+      ],
+      "persona_experiment_bias": "Prefer synthesis/characterization/performance loops with clear structure-property evidence.",
+      "extra_control": "Add structure-property characterization before and after performance testing."
+    },
+    {
+      "hypothesis_id": "H3",
+      "experiment": "Test passivation or encapsulation variants against a common baseline device stack.",
+      "controls": [
+        "Baseline condition",
+        "Negative or untreated control",
+        "Replicate samples or repeated measurements"
+      ],
+      "expected_observation": "If the hypothesis is correct, the target metric should improve while the mechanism readout changes in the predicted direction.",
+      "falsification_signal": "If performance changes without mechanism evidence, or mechanism changes without performance benefit, the hypothesis should be revised.",
+      "estimated_effort": "1-2 weeks for a pilot test after setup.",
+      "required_resources": [
+        "baseline device stack",
+        "aging chamber or controlled stress setup",
+        "J-V tester",
+        "optical/structural characterization"
+      ],
+      "persona_experiment_bias": "Prefer synthesis/characterization/performance loops with clear structure-property evidence.",
+      "extra_control": "Add structure-property characterization before and after performance testing."
+    }
+  ],
+  "evaluation_planner": {
+    "primary_metrics": [
+      "T80 lifetime",
+      "power conversion efficiency",
+      "J-V hysteresis"
+    ],
+    "secondary_metrics": [
+      "defect density",
+      "retained performance"
+    ],
+    "scoring_rubric": {
+      "novelty": "Does the hypothesis go beyond a standard optimization suggestion?",
+      "plausibility": "Is it consistent with known mechanisms and retrieved cases?",
+      "testability": "Can it be tested with a clear experiment and measurable outcome?",
+      "insightfulness": "Does it reveal a mechanism, not just a parameter tweak?"
+    },
+    "suggested_comparison": [
+      "Baseline GPT answer",
+      "RAG-only answer",
+      "ScientistMind-Agent answer"
+    ]
+  },
+  "risk_analyzer": {
+    "domain_risks": [
+      "Accelerated aging may not map to field lifetime",
+      "Passivation may improve stability but reduce charge transport",
+      "Batch variation can mask mechanism"
+    ],
+    "hypothesis_specific_risks": [
+      {
+        "hypothesis_id": "H1",
+        "risk": "The hypothesis may improve an output metric without proving the proposed mechanism.",
+        "mitigation": "Add at least one mechanism-specific readout and one competing explanation control."
+      },
+      {
+        "hypothesis_id": "H2",
+        "risk": "The hypothesis may improve an output metric without proving the proposed mechanism.",
+        "mitigation": "Add at least one mechanism-specific readout and one competing explanation control."
+      },
+      {
+        "hypothesis_id": "H3",
+        "risk": "The hypothesis may improve an output metric without proving the proposed mechanism.",
+        "mitigation": "Add at least one mechanism-specific readout and one competing explanation control."
+      }
+    ],
+    "project_risks": [
+      "Scope may expand beyond a 6-10 week project.",
+      "RAG context may retrieve analogical cases that are useful but not domain-specific enough.",
+      "Without real LLM generation, current hypotheses are structured seeds rather than polished scientific proposals."
+    ]
+  },
+  "project_timeline": [
+    {
+      "week": "1",
+      "goal": "Refine research question and baseline metrics.",
+      "deliverable": "One-page problem framing and success criteria."
+    },
+    {
+      "week": "2",
+      "goal": "Collect focused literature/case evidence and finalize hypotheses.",
+      "deliverable": "Ranked hypothesis table with evidence links."
+    },
+    {
+      "week": "3-4",
+      "goal": "Run pilot experiment, simulation, or structured analysis.",
+      "deliverable": "Baseline result plus first mechanism readout."
+    },
+    {
+      "week": "5",
+      "goal": "Compare hypotheses and revise experiment plan.",
+      "deliverable": "Evaluation table using novelty/plausibility/testability/insightfulness."
+    },
+    {
+      "week": "6",
+      "goal": "Prepare demo and report.",
+      "deliverable": "ScientistMind-Agent generated report and human-reviewed findings."
+    }
+  ],
+  "base_llm_prompt": "You are ScientistMind-Agent v1. Use the selected scientist thinking patterns and retrieved context.\n\nResearch problem:\nHow can we improve the lifetime of perovskite solar cells?\n\nSelected thinking patterns:\nPattern: Material Structure-Property-Mechanism Reasoning (材料结构-性能-机制推理)\nCore question: What structure or composition would produce the desired physical property?\nSteps:\n- Define performance bottleneck\n- Translate bottleneck into material constraints\n- Analyze structure and redox mechanism\n- Select candidate composition\n- Validate reversible ion/electron behavior\n- Iterate toward practical system\n\nPattern: Long-Term Anomaly Tracking and Barrier Removal (长期异常追踪与障碍清除)\nCore question: What repeated failure pattern is actually pointing to the key mechanism?\nSteps:\n- Persist on high-potential platform\n- Track repeated failure pattern\n- Reframe failure as mechanism clue\n- Identify biological barrier\n- Modify molecular component\n- Validate improved function\n\nRetrieved context:\n[1] Material Structure-Property-Mechanism Reasoning (thinking_pattern, score=46.684)\nMatched terms: can, failure, how, improve, material, perovskite, solar, stability, the, we\nPattern ID: material_structure_property_mechanism\nPattern name: Material Structure-Property-Mechanism Reasoning\nChinese name: 材料结构-性能-机制推理\nDefinition: 从目标性能倒推材料结构、组成、能级和传输机制，再提出候选材料与验证实验。\nCore question: What structure or composition would produce the desired physical property?\nResearch logic: 把宏观性能目标翻译成材料约束。; 识别结构、能级、缺陷、界面或离子/电子传输中的关键瓶颈。; 提出能改变该瓶颈的组成或结构设计。; 用可测指标验证机制是否真的被改变。\nInput signals: 目标是提升电池、催化剂、半导体或光伏性能; 已有材料性能受限但原因不完全清楚; 问题可转化为结构、组分、能级、界面或缺陷控制; 存在明确的评价指标，如容量、寿命、效率、选择性、稳定性\nBest for: battery materials; catalysts; semiconductors; solid-state chemistry\nAvoid when: the target property cannot be measured; there is no clear performance bottleneck\nPattern steps: Define performance bottleneck -> Translate bottleneck into material constraints -> Analyze structure and redox mechanism -> Select candidate composition -> Validate reversible ion/electron behavior -> Iterate toward practical sys...\n\n[2] John B. Goodenough - Material structure-property-mechanism reasoning (deep_scientist_case, score=36.6509)\nMatched terms: can, cells, how, material, stability, the\nScientist: John B. Goodenough\nField: Materials chemistry\nDiscovery: Practical LiCoO2 cathode materials for rechargeable lithium-ion batteries.\nThinking pattern: Material structure-property-mechanism reasoning\nWhat was discovered: Goodenough identified layered oxide cathodes, especially LiCoO2, that enabled high-voltage rechargeable lithium-ion batteries.\nHow it was discovered: He translated the energy-density problem into material constraints: voltage, reversible lithium insertion, redox energy, and structural stability.\nTurning points: Recognized aqueous electrolytes limited battery voltage.; Learned from Whittingham's TiS2 intercalation chemistry but saw its voltage and safety limits.; Shifted from sulfide cathodes to oxide cathodes.; Matched transition-metal redox energies and layered structures to battery requirements.\nHypothesis: A layered transition-metal oxide with suitable redox...\n\n[3] Experimental Validation (thinking_pattern, score=27.1513)\nMatched terms: can, degradation, failure, how, interface, we\nPattern ID: experimental_validation\nPattern name: Experimental Validation\nChinese name: 关键实验验证\nDefinition: 把理论争议或机制猜想变成一个能够区分竞争解释的关键实验。\nCore question: What experiment would distinguish competing explanations?\nResearch logic: 明确至少两个竞争解释。; 找出它们预测不同的变量或条件。; 设计控制系统误差的实验。; 预先定义什么结果支持或反驳哪种解释。\nInput signals: 存在理论争议或多个机制解释; 用户需要判断一个假设是否站得住; 问题可以转化为可测变量差异; 实验设计、对照组、系统误差控制很关键\nBest for: theory dispute; causal mechanism testing; quantum foundations; high-stakes validation\nAvoid when: no discriminating prediction exists; systematic errors cannot be controlled\nPattern steps: translate theory into measurable prediction -> design decisive experiment -> control systematic errors -> compare observations with alternatives -> extract broader implication\nOutput schema: Competing explanations; Discriminating prediction; Experimental setup; Controls and systematic errors; Decision rule\nExample questions: How c...\n\n[4] Katalin Kariko - Long-term anomaly tracking and barrier removal (deep_scientist_case, score=26.7872)\nMatched terms: can, cells, failure, how, improve, long-term, the\nScientist: Katalin Kariko\nField: Biomedicine\nDiscovery: Nucleoside base modifications enabling effective mRNA vaccines.\nThinking pattern: Long-term anomaly tracking and barrier removal\nWhat was discovered: Kariko and Drew Weissman found that nucleoside modifications can reduce unwanted inflammatory reactions and increase protein production from mRNA.\nHow it was discovered: Kariko persisted with mRNA as a therapeutic platform and treated repeated failures as clues to a biological barrier rather than as proof the platform was useless.\nTurning points: Maintained focus on mRNA therapy despite skepticism and career setbacks.; Reframed inflammatory reactions as a specific recognition problem.; Collaborated with Weissman to connect mRNA chemistry and immunology.; Discovered that modified RNA building blocks changed immune response and protein expression.\nHypothesis: If exogenous mRNA fails beca...\n\n[5] Long-Term Anomaly Tracking and Barrier Removal (thinking_pattern, score=20.1145)\nMatched terms: failure, long-term, perovskite, the\nPattern ID: long_term_anomaly_tracking\nPattern name: Long-Term Anomaly Tracking and Barrier Removal\nChinese name: 长期异常追踪与障碍清除\nDefinition: 把反复失败视为机制线索，定位阻碍平台成功的关键屏障，并通过最小修改解除它。\nCore question: What repeated failure pattern is actually pointing to the key mechanism?\nResearch logic: 不把失败简单归因于方向错误，而是记录失败的重复模式。; 判断失败是否来自平台本身、递送方式、免疫识别、界面失稳或环境干扰。; 把失败模式转化为可测试的屏障假设。; 通过小而关键的修改验证能否打开整个平台。\nInput signals: 一个方向长期被质疑但理论潜力很高; 实验反复失败且失败模式相似; 问题表现为低效率、毒性、炎症、降解、失稳或不可重复; 需要找到平台级技术的卡点\nBest for: platform technologies; drug delivery; RNA therapeutics; failure analysis\nAvoid when: failures are random and not reproducible; there is no plausible high-value platform\nPattern steps: Persist on high-potential platform -> Track repeated failure pattern -> Reframe failure as mechanism clue -> Identify biological barrier -> Modify molecular component -> Validate improved function\nOutput schema: Repeated failure patter...\n\n[6] Willard S. Boyle - Physics Nobel 2009 (physics_nobel_index, score=7.2383)\nMatched terms: of, semiconductor, the\nScientist: Willard S. Boyle\nField: Physics\nNobel year: 2009\nOfficial motivation: for the invention of an imaging semiconductor circuit - the CCD sensor\nBroad thinking pattern: instrument-method invention\nAgent template seed: identify measurement or capability bottleneck -> design new apparatus or method -> calibrate against known standards -> use the method to access previously hidden regimes -> turn method into reusable platform\nExtraction questions: What problem did this laureate make tractable?; What prior assumption or technical barrier had to be overcome?; What was the key turning point in the discovery path?; What hypothesis or physical model guided the work?; What experiment, observation, or proof made the result convincing?\nFacts: https://www.nobelprize.org/prizes/physics/2009/boyle/facts/\nLecture/article: https://www.nobelprize.org/prizes/physics/2009/boyle/lecture/\nBiographical...\n\n[7] George E. Smith - Physics Nobel 2009 (physics_nobel_index, score=7.2383)\nMatched terms: of, semiconductor, the\nScientist: George E. Smith\nField: Physics\nNobel year: 2009\nOfficial motivation: for the invention of an imaging semiconductor circuit - the CCD sensor\nBroad thinking pattern: instrument-method invention\nAgent template seed: identify measurement or capability bottleneck -> design new apparatus or method -> calibrate against known standards -> use the method to access previously hidden regimes -> turn method into reusable platform\nExtraction questions: What problem did this laureate make tractable?; What prior assumption or technical barrier had to be overcome?; What was the key turning point in the discovery path?; What hypothesis or physical model guided the work?; What experiment, observation, or proof made the result convincing?\nFacts: https://www.nobelprize.org/prizes/physics/2009/smith/facts/\nLecture/article: https://www.nobelprize.org/prizes/physics/2009/smith/lecture/\nBiographical/...\n\n[8] Jennifer Doudna - Natural mechanism transfer and tool-building (deep_scientist_case, score=6.3348)\nMatched terms: can, how, the\nScientist: Jennifer Doudna\nField: Biochemistry\nDiscovery: CRISPR-Cas9 as a programmable genome editing method.\nThinking pattern: Natural mechanism transfer and tool-building\nWhat was discovered: Doudna helped transform the bacterial CRISPR-Cas immune mechanism into a programmable genome editing technology.\nHow it was discovered: She studied how guide RNA directs Cas9 to DNA, then reframed this natural immune mechanism as an engineerable molecular tool.\nTurning points: Recognized CRISPR-Cas as an RNA-guided DNA targeting system.; Identified guide RNA as the programmable control variable.; Simplified the natural system into a usable editing platform.; Studied Cas9 dynamics to explain target recognition and cutting accuracy.\nHypothesis: If Cas9 targeting is controlled by guide RNA complementarity, then designed guide RNAs can direct Cas9 to chosen DNA sequences.\nValidation: Study Cas9-guide...\n\nReturn a structured research ideation answer with:\n1. Problem decomposition\n2. Key bottlenecks or hidden assumptions\n3. 3 hypotheses\n4. Experiments or validation plan\n5. Evaluation metrics\n6. Risks and failure modes\n7. Which scientist thinking pattern influenced each hypothesis\n8. Which retrieved sources support each hypothesis\n",
+  "persona_llm_prompt": "You are ScientistMind Persona Agent using John B. Goodenough mode.\n\nResearch problem:\nHow can we improve the lifetime of perovskite solar cells?\n\nThinking style: 材料结构-性能-机制推理\n\nCore moves:\n- Define the performance bottleneck\n- Translate target performance into material constraints\n- Reason from structure, composition, redox, transport, and stability\n- Validate using mechanism-linked characterization\n\nGuiding questions:\n- Which structure controls the target property?\n- What material constraint is currently limiting performance?\n- How can the mechanism be verified experimentally?\n\nBase hypotheses:\n- Interface passivation can reduce defect-assisted ion migration and slow operational degradation.\n- Composition engineering can improve lattice stability under heat and illumination.\n- Encapsulation or transport-layer modification can block environmental degradation pathways.\n\nRewrite the research plan so that it follows this persona's scientific reasoning style. Keep the answer testable and include experiments, evaluation metrics, risks, and falsification criteria."
+}
