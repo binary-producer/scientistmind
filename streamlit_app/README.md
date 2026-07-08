@@ -22,7 +22,13 @@
 
 ## 运行方式
 
-在项目根目录或本目录中运行：
+在项目根目录一键创建虚拟环境、安装依赖并启动：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\setup_env.ps1 -RunApp
+```
+
+如果已经安装依赖，也可以在项目根目录或本目录中运行：
 
 ```powershell
 python -m streamlit run streamlit_app/app.py
