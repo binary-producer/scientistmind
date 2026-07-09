@@ -1,6 +1,6 @@
 # ScientistMind-Agent
 
-欢迎来到 ScientistMind 暑研项目。
+欢迎来到伟大的 ScientistMind 暑研项目 ！☆*: .｡. o(≧▽≦)o .｡.:*☆！
 
 ScientistMind-Agent 是一个基于科学家思维模式与本地 RAG 的科研问题辅助系统。它把科学家案例、思维模板、本地检索、CPU embedding 混合检索、Scientist Agent 研究规划、科学家 Persona 切换、自动路由和多层评估整合成一个可运行的暑研项目原型。
 
