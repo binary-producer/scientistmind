@@ -290,6 +290,7 @@ def build_problem_analysis(problem, domain, packet):
             "Translate the bottleneck into 2-3 testable mechanism hypotheses.",
             "Design a minimal validation plan before broad optimization.",
         ],
+        "key_bottlenecks": DOMAIN_OUTPUTS[domain]["bottlenecks"],
         "domain_description": DOMAIN_OUTPUTS[domain]["domain_description"],
         "key_research_questions": DOMAIN_OUTPUTS[domain]["key_questions"],
         "initial_assumptions": [

@@ -237,6 +237,15 @@ def load_personas():
         return {item["id"]: item for item in json.load(f)}
 
 
+def load_pattern_labels():
+    with open(PHASE2 / "thinking_patterns.json", encoding="utf-8") as f:
+        patterns = json.load(f)
+    return {
+        item["id"]: item.get("chinese_name") or item.get("display_name") or item["id"]
+        for item in patterns
+    }
+
+
 def score_natures(problem):
     text = problem.lower()
     scored = []
@@ -311,6 +320,8 @@ def route_research_problem(problem):
     selected_patterns = select_patterns(problem)
     persona_id = choose_persona_from_natures(natures)
     merged_pattern_ids = merge_patterns(natures, selected_patterns)
+    pattern_labels = load_pattern_labels()
+    merged_pattern_labels = [pattern_labels.get(pattern_id, pattern_id) for pattern_id in merged_pattern_ids]
     persona = personas[persona_id]
 
     return {
@@ -326,19 +337,22 @@ def route_research_problem(problem):
         },
         "selected_thinking_patterns": selected_patterns,
         "merged_pattern_ids": merged_pattern_ids,
+        "merged_pattern_labels": merged_pattern_labels,
         "routing_explanation": build_explanation(domain, natures, persona, merged_pattern_ids),
     }
 
 
 def build_explanation(domain, natures, persona, pattern_ids):
     primary = natures[0]
+    pattern_labels = load_pattern_labels()
+    pattern_names = [pattern_labels.get(pattern_id, pattern_id) for pattern_id in pattern_ids]
     return {
         "summary": f"该课题被判定为「{primary['label']}」，因此优先选择 {persona['chinese_name']}。",
         "domain_reason": f"底层领域分类为 `{domain}`。",
         "nature_reason": primary["reason"],
         "matched_keywords": primary["matched_keywords"],
         "why_this_persona": f"{persona['display_name']} 的思维方式是「{persona['thinking_style']}」，适合处理该类课题。",
-        "why_these_patterns": f"推荐组合：{', '.join(pattern_ids)}。",
+        "why_these_patterns": f"推荐组合：{', '.join(pattern_names)}。",
     }
 
 

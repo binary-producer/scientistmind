@@ -265,7 +265,7 @@ def show_tags(items: list[Any]):
 def route_pattern_labels(route: dict[str, Any]) -> list[str]:
     merged_ids = route.get("merged_pattern_ids") or []
     selected = route.get("selected_thinking_patterns") or []
-    label_by_id = {}
+    label_by_id = pattern_label_map()
     for item in selected:
         if isinstance(item, dict):
             pattern_id = item.get("pattern_id")
@@ -281,6 +281,33 @@ def route_pattern_labels(route: dict[str, Any]) -> list[str]:
         else:
             labels.append(label_by_id.get(item, item))
     return labels
+
+
+def pattern_label_map() -> dict[str, str]:
+    all_patterns = load_json(ROOT / "phase2_thinking_patterns" / "thinking_patterns.json", [])
+    labels = {}
+    for item in all_patterns:
+        if isinstance(item, dict):
+            pattern_id = item.get("id")
+            label = item.get("chinese_name") or item.get("display_name") or pattern_id
+            if pattern_id and label:
+                labels[pattern_id] = label
+    return labels
+
+
+def pattern_label(pattern_id: Any) -> str:
+    if not pattern_id:
+        return ""
+    return pattern_label_map().get(str(pattern_id), str(pattern_id))
+
+
+def eval_summary(data: dict[str, Any]) -> dict[str, Any]:
+    if not isinstance(data, dict):
+        return {}
+    summary = data.get("summary")
+    if isinstance(summary, dict):
+        return summary
+    return data
 
 
 def show_stage_grid():
@@ -426,7 +453,7 @@ def page_overview(problem: str):
 
     evals = cached_eval_files()
     comprehensive = evals["comprehensive"].get("summary", {})
-    robustness = evals["robustness"].get("summary", {})
+    robustness = eval_summary(evals["robustness"])
     layered = evals["layered"].get("summary", {})
     comparison = evals["comparison"].get("aggregate_scores", {})
     patterns = load_json(ROOT / "phase2_thinking_patterns" / "thinking_patterns.json", [])
@@ -645,7 +672,13 @@ def page_agent(problem: str):
         show_list(analyzer.get("key_bottlenecks", []))
 
     section("研究假设")
-    show_table(report.get("hypothesis_generator", []), height=310)
+    hypothesis_rows = []
+    for item in report.get("hypothesis_generator", []):
+        if isinstance(item, dict):
+            row = dict(item)
+            row["inspired_by_pattern"] = pattern_label(row.get("inspired_by_pattern"))
+            hypothesis_rows.append(row)
+    show_table(hypothesis_rows, height=310)
 
     section("假设质量评分说明")
     st.caption("每条假设会被启发式评估 novelty、plausibility、testability、insightfulness，用于帮助筛选更值得推进的研究方向。")
@@ -747,7 +780,8 @@ def page_evaluation(problem: str):
     col1, col2, col3 = st.columns(3)
     col1.metric("综合通过率", f"{comprehensive.get('summary', {}).get('pass_rate', 0):.2f}")
     col2.metric("综合平均分", comprehensive.get("summary", {}).get("average_score", 0))
-    col3.metric("鲁棒性平均分", robustness.get("summary", {}).get("average_score", 0))
+    robustness_summary = eval_summary(robustness)
+    col3.metric("鲁棒性平均分", robustness_summary.get("average_score", 0))
 
     left, right = st.columns(2)
     with left:
@@ -755,7 +789,7 @@ def page_evaluation(problem: str):
         show_table(layered_summary_rows(layered.get("summary", {})))
     with right:
         section("鲁棒性评估")
-        st.json(robustness.get("summary", {}))
+        st.json(robustness_summary)
 
     section("结果解读")
     st.markdown(
