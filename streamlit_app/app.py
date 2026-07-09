@@ -63,12 +63,13 @@ st.markdown(
         margin-bottom: 1rem;
     }
     .hero-title {
+        color: #0f172a;
         font-size: 1.8rem;
         font-weight: 760;
         margin-bottom: 0.25rem;
     }
     .hero-subtitle {
-        color: #475569;
+        color: #334155;
         font-size: 0.98rem;
         line-height: 1.6;
     }
