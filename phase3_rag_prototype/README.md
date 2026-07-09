@@ -5,11 +5,23 @@
 ```text
 用户科研问题
 -> 选择科学家思维模式
--> 检索相关案例/模式/物理诺奖资料
+-> 检索相关案例 / 模式 / 物理诺奖资料
 -> 组装上下文
 -> 生成可交给 LLM 的提示词
 -> 输出初步科研问题分析
 ```
+
+## 当前语料规模
+
+当前 RAG 语料包含 87 个文档：
+
+| 文档类型 | 数量 |
+|---|---:|
+| 深度科学家案例 | 12 |
+| 物理诺奖索引 | 60 |
+| 思维模式 | 15 |
+
+统计文件：`rag_corpus_stats.json`
 
 ## 文件说明
 
@@ -17,7 +29,7 @@
 - `rag_corpus.jsonl`：本地检索语料，每行一个文档。
 - `rag_corpus.json`：同一语料的可读 JSON 版本。
 - `rag_corpus_stats.json`：语料统计。
-- `simple_retriever.py`：不依赖外部库的 BM25 风格检索器。
+- `simple_retriever.py`：不依赖外部库的 BM25 风格检索器，包含中英文查询扩展。
 - `build_embedding_index.py`：用本地 CPU embedding 模型构建向量索引。
 - `vector_retriever.py`：基于本地向量索引做语义检索。
 - `hybrid_retriever.py`：合并 BM25 与向量检索结果。
@@ -80,6 +92,17 @@ BM25 检索：
 .\.venv\Scripts\python.exe phase3_rag_prototype\evaluate_rag.py
 ```
 
+## 新增样例查询
+
+数据库扩展后，可以测试这些新方向：
+
+```powershell
+.\.venv\Scripts\python.exe phase3_rag_prototype\simple_retriever.py "artemisinin malaria traditional herb active compound"
+.\.venv\Scripts\python.exe phase3_rag_prototype\simple_retriever.py "penicillin mold contamination bacterial inhibition"
+.\.venv\Scripts\python.exe phase3_rag_prototype\simple_retriever.py "protein sequence fragments insulin"
+.\.venv\Scripts\python.exe phase3_rag_prototype\simple_retriever.py "x-ray diffraction crystal structure Hodgkin"
+```
+
 ## embedding 索引说明
 
 `build_embedding_index.py` 会生成：
@@ -101,3 +124,17 @@ phase3_rag_prototype\embedding_index_meta.json
 - FAISS 向量库
 - LlamaIndex / LangChain retriever
 - Streamlit 前端
+
+## 数据库扩展后的同步
+
+运行以下脚本会自动重建本阶段语料：
+
+```powershell
+.\.venv\Scripts\python.exe tools\expand_scientistmind_database.py
+```
+
+如果只手动修改了第一阶段或第二阶段 JSON，也可以单独运行：
+
+```powershell
+.\.venv\Scripts\python.exe phase3_rag_prototype\build_rag_corpus.py
+```
