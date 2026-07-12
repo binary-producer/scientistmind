@@ -1,0 +1,15 @@
+{
+  "enabled_sources": {
+    "openalex": true,
+    "semantic_scholar": false,
+    "crossref": false,
+    "arxiv": false
+  },
+  "email": "",
+  "semantic_scholar_api_key": "",
+  "semantic_scholar_api_key_env": "SEMANTIC_SCHOLAR_API_KEY",
+  "max_results_per_source": 10,
+  "year_from": "",
+  "year_to": "",
+  "request_timeout_seconds": 20
+}

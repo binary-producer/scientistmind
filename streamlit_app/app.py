@@ -31,6 +31,10 @@ for phase_dir in PHASE_DIRS:
     sys.path.insert(0, str(phase_dir))
 
 from auto_router import route_research_problem  # noqa: E402
+from academic_ingest import accept_candidate, load_accepted, load_pending, reject_candidate  # noqa: E402
+from academic_rank import ACCEPTED_PATH, PENDING_PATH  # noqa: E402
+from academic_search import CONFIG_LOCAL_PATH, DEFAULT_CONFIG, append_pending, load_config, save_local_config, search_academic_sources  # noqa: E402
+from build_embedding_index import DEFAULT_CORPUS_PATH, DEFAULT_INDEX_PATH, DEFAULT_META_PATH, DEFAULT_MODEL_NAME, build_index  # noqa: E402
 from compare_personas import compare  # noqa: E402
 from persona_agent import build_persona_report, load_personas  # noqa: E402
 from research_assistant import build_analysis_packet  # noqa: E402
@@ -154,6 +158,7 @@ PAGE_OPTIONS = [
     "研究方案",
     "科学家人格",
     "人格对比",
+    "资料进化",
     "评估结果",
     "数据库浏览",
 ]
@@ -195,6 +200,32 @@ def load_json(path: pathlib.Path, default: Any) -> Any:
         return default
     except json.JSONDecodeError:
         return default
+
+
+def file_sha256(path: pathlib.Path) -> str:
+    import hashlib
+
+    if not path.exists():
+        return ""
+    digest = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def embedding_index_status() -> dict[str, Any]:
+    meta = load_json(DEFAULT_META_PATH, {})
+    accepted_hash = file_sha256(ACCEPTED_PATH)
+    return {
+        "index_exists": DEFAULT_INDEX_PATH.exists() and DEFAULT_META_PATH.exists(),
+        "document_count": meta.get("document_count", 0),
+        "embedding_dim": meta.get("embedding_dim", 0),
+        "includes_user_index": bool(meta.get("include_user_index")),
+        "accepted_hash_matches": meta.get("accepted_user_index_sha256", "") == accepted_hash,
+        "accepted_user_index_sha256": accepted_hash,
+        "indexed_user_index_sha256": meta.get("accepted_user_index_sha256", ""),
+    }
 
 
 def stringify_cell(value: Any) -> Any:
@@ -803,6 +834,131 @@ def page_evaluation(problem: str):
         st.json(cached_route(problem))
 
 
+def page_academic_evolution(problem: str):
+    render_header(
+        "资料进化",
+        "联网搜索学术元数据，先进入候选队列，人工确认后再加入本地 RAG 用户索引。",
+    )
+
+    config = load_config()
+    pending = load_pending()
+    accepted = load_accepted()
+    status = embedding_index_status()
+
+    c1, c2, c3, c4 = st.columns(4)
+    c1.metric("候选资料", len(pending))
+    c2.metric("用户索引", len(accepted))
+    c3.metric("索引包含用户资料", "是" if status["includes_user_index"] else "否")
+    c4.metric("索引状态", "最新" if status["index_exists"] and status["accepted_hash_matches"] else "需重建")
+
+    section("API 配置")
+    with st.form("academic_config_form"):
+        enabled = config.get("enabled_sources", {})
+        col1, col2, col3, col4 = st.columns(4)
+        openalex_enabled = col1.checkbox("OpenAlex", value=enabled.get("openalex", True))
+        semantic_enabled = col2.checkbox("Semantic Scholar", value=enabled.get("semantic_scholar", False))
+        crossref_enabled = col3.checkbox("Crossref", value=enabled.get("crossref", False))
+        arxiv_enabled = col4.checkbox("arXiv", value=enabled.get("arxiv", False))
+
+        email = st.text_input("邮箱 / User-Agent mailto", value=config.get("email", ""))
+        semantic_key = st.text_input("Semantic Scholar API key（可选，本地保存）", value=config.get("semantic_scholar_api_key", ""), type="password")
+        col1, col2, col3 = st.columns(3)
+        max_results = col1.number_input("每个来源最多结果数", min_value=1, max_value=20, value=int(config.get("max_results_per_source") or 10))
+        year_from = col2.text_input("起始年份", value=str(config.get("year_from") or ""))
+        year_to = col3.text_input("结束年份", value=str(config.get("year_to") or ""))
+
+        if st.form_submit_button("保存本地配置"):
+            next_config = {
+                **DEFAULT_CONFIG,
+                "enabled_sources": {
+                    "openalex": openalex_enabled,
+                    "semantic_scholar": semantic_enabled,
+                    "crossref": crossref_enabled,
+                    "arxiv": arxiv_enabled,
+                },
+                "email": email,
+                "semantic_scholar_api_key": semantic_key,
+                "semantic_scholar_api_key_env": config.get("semantic_scholar_api_key_env", "SEMANTIC_SCHOLAR_API_KEY"),
+                "max_results_per_source": int(max_results),
+                "year_from": year_from.strip(),
+                "year_to": year_to.strip(),
+                "request_timeout_seconds": int(config.get("request_timeout_seconds") or 20),
+            }
+            save_local_config(next_config)
+            st.success(f"已保存到本地配置：{CONFIG_LOCAL_PATH}")
+
+    section("联网搜索")
+    search_query = st.text_input("搜索 query", value=problem)
+    if st.button("搜索并加入候选队列"):
+        with st.spinner("正在搜索学术元数据..."):
+            candidates, errors = search_academic_sources(search_query, config=load_config())
+            pending_after = append_pending(candidates)
+        st.success(f"新增候选 {len(candidates)} 条；当前候选队列 {len(pending_after)} 条。")
+        if errors:
+            st.warning("部分来源搜索失败。")
+            st.json(errors)
+        st.cache_data.clear()
+
+    section("候选队列")
+    pending = load_pending()
+    if pending:
+        rows = [
+            {
+                "id": item.get("id"),
+                "来源": item.get("source_api"),
+                "年份": item.get("year"),
+                "标题": item.get("title"),
+                "DOI": item.get("doi"),
+                "质量分": item.get("quality_score"),
+                "理由": item.get("score_reason"),
+            }
+            for item in pending
+        ]
+        show_table(rows, height=260)
+        labels = {f"{item.get('title')} ({item.get('source_api')}, {item.get('year')})": item for item in pending}
+        selected_label = st.selectbox("选择一个候选进行审核", list(labels))
+        selected = labels[selected_label]
+        st.json(selected)
+        left, right = st.columns(2)
+        if left.button("接受入库", key="accept_academic_candidate"):
+            accept_candidate(selected["id"])
+            st.success("已加入用户索引。请重建 embedding 索引以启用向量检索。")
+            st.cache_data.clear()
+            st.rerun()
+        if right.button("拒绝 / 标记重复", key="reject_academic_candidate"):
+            reject_candidate(selected["id"])
+            st.info("已从候选队列移除。")
+            st.cache_data.clear()
+            st.rerun()
+    else:
+        st.info("暂无候选资料。")
+
+    section("用户索引")
+    accepted = load_accepted()
+    accepted_rows = [
+        {
+            "来源": item.get("source_api"),
+            "年份": item.get("year"),
+            "标题": item.get("title"),
+            "DOI": item.get("doi"),
+            "作者": ", ".join(item.get("authors") or []),
+            "URL": item.get("url"),
+            "入库时间": item.get("accepted_at"),
+        }
+        for item in accepted
+    ]
+    show_table(accepted_rows, height=300)
+
+    section("索引状态")
+    st.json(status)
+    if st.button("重建本地 embedding 索引（包含用户索引）"):
+        with st.spinner("正在重建 CPU embedding 索引..."):
+            meta = build_index(DEFAULT_CORPUS_PATH, DEFAULT_INDEX_PATH, DEFAULT_META_PATH, DEFAULT_MODEL_NAME, include_user_index=True)
+        st.success("索引已重建。")
+        st.json(meta)
+        st.cache_data.clear()
+
+
 def page_database(problem: str):
     render_header(
         "数据库浏览",
@@ -867,6 +1023,8 @@ def main():
         page_persona(problem)
     elif page == "人格对比":
         page_compare(problem)
+    elif page == "资料进化":
+        page_academic_evolution(problem)
     elif page == "评估结果":
         page_evaluation(problem)
     elif page == "数据库浏览":

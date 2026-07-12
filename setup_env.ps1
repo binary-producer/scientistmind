@@ -40,7 +40,7 @@ Write-Host "  . `"$VenvActivate`""
 if ($BuildEmbeddingIndex) {
     Write-Host ""
     Write-Host "Building local CPU embedding index..."
-    & $VenvPython (Join-Path $ProjectRoot "phase3_rag_prototype\build_embedding_index.py")
+    & $VenvPython (Join-Path $ProjectRoot "phase3_rag_prototype\build_embedding_index.py") --include-user-index
 }
 
 if ($RunApp) {

@@ -77,6 +77,12 @@ powershell -ExecutionPolicy Bypass -File .\setup_env.ps1 -BuildEmbeddingIndex
 .\.venv\Scripts\python.exe phase3_rag_prototype\build_embedding_index.py
 ```
 
+如果已经在 Streamlit 的 `资料进化` 页面接受了联网搜索到的学术资料，请把用户索引一起纳入 embedding：
+
+```powershell
+.\.venv\Scripts\python.exe phase3_rag_prototype\build_embedding_index.py --include-user-index
+```
+
 不要直接运行 `python phase3_rag_prototype\build_embedding_index.py`，因为系统 Python 可能没有 `numpy`、`fastembed` 等项目依赖。
 
 构建成功后会生成：

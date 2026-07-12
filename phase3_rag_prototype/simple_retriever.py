@@ -2,7 +2,13 @@ import json
 import math
 import pathlib
 import re
+import sys
 from collections import Counter, defaultdict
+
+try:
+    from academic_rank import load_accepted_docs
+except ImportError:
+    from .academic_rank import load_accepted_docs
 
 
 BASE = pathlib.Path(__file__).resolve().parent
@@ -82,6 +88,7 @@ CHINESE_EXPANSIONS = {
 
 DOC_TYPE_BOOSTS = {
     "deep_scientist_case": 1.35,
+    "academic_source": 1.2,
     "thinking_pattern": 1.15,
     "physics_nobel_index": 1.0,
 }
@@ -107,13 +114,15 @@ def expand_query(query):
     return [tok.lower() for tok in expanded]
 
 
-def load_corpus(path=None):
+def load_corpus(path=None, include_user_index=True):
     path = pathlib.Path(path) if path else BASE / "rag_corpus.jsonl"
     docs = []
     with open(path, encoding="utf-8") as f:
         for line in f:
             if line.strip():
                 docs.append(json.loads(line))
+    if include_user_index:
+        docs.extend(load_accepted_docs())
     return docs
 
 
@@ -173,19 +182,23 @@ class SimpleBM25Retriever:
         ]
 
 
-def search(query, top_k=6):
-    return SimpleBM25Retriever(load_corpus()).search(query, top_k=top_k)
+def search(query, top_k=6, include_user_index=True):
+    return SimpleBM25Retriever(load_corpus(include_user_index=include_user_index)).search(query, top_k=top_k)
 
 
 def main():
     import argparse
 
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+
     parser = argparse.ArgumentParser(description="Search the ScientistMind local RAG corpus.")
     parser.add_argument("query", nargs="+", help="Research question or keywords")
     parser.add_argument("--top-k", type=int, default=6)
+    parser.add_argument("--no-user-index", action="store_true", help="Search only the built-in corpus")
     args = parser.parse_args()
 
-    results = search(" ".join(args.query), top_k=args.top_k)
+    results = search(" ".join(args.query), top_k=args.top_k, include_user_index=not args.no_user_index)
     print(json.dumps(results, ensure_ascii=False, indent=2))
 
 
