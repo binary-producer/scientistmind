@@ -1,6 +1,7 @@
 import json
 import pathlib
 import sys
+from html import escape
 from typing import Any
 
 
@@ -315,13 +316,11 @@ def show_stage_grid():
     cards = []
     for stage, name, desc in PROJECT_STAGES:
         cards.append(
-            f"""
-            <div class="stage-card">
-                <div class="stage-kicker">{stage}</div>
-                <div class="stage-name">{name}</div>
-                <div class="stage-desc">{desc}</div>
-            </div>
-            """
+            '<div class="stage-card">'
+            f'<div class="stage-kicker">{escape(str(stage))}</div>'
+            f'<div class="stage-name">{escape(str(name))}</div>'
+            f'<div class="stage-desc">{escape(str(desc))}</div>'
+            "</div>"
         )
     st.markdown(f'<div class="stage-grid">{"".join(cards)}</div>', unsafe_allow_html=True)
 
