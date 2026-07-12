@@ -852,6 +852,10 @@ def page_academic_evolution(problem: str):
     c4.metric("索引状态", "最新" if status["index_exists"] and status["accepted_hash_matches"] else "需重建")
 
     section("API 配置")
+    notice = st.session_state.pop("academic_evolution_notice", "")
+    if notice:
+        st.success(notice)
+
     with st.form("academic_config_form"):
         enabled = config.get("enabled_sources", {})
         col1, col2, col3, col4 = st.columns(4)
@@ -922,7 +926,9 @@ def page_academic_evolution(problem: str):
         left, right = st.columns(2)
         if left.button("接受入库", key="accept_academic_candidate"):
             accept_candidate(selected["id"])
+            st.info("接受资料只更新本地用户索引；如需让向量检索使用新资料，请在本页下方重建 embedding 索引。")
             st.success("已加入用户索引。请重建 embedding 索引以启用向量检索。")
+            st.session_state["academic_evolution_notice"] = "资料已加入用户索引。请重建 embedding 索引，让新资料进入向量检索。"
             st.cache_data.clear()
             st.rerun()
         if right.button("拒绝 / 标记重复", key="reject_academic_candidate"):
@@ -956,7 +962,9 @@ def page_academic_evolution(problem: str):
             meta = build_index(DEFAULT_CORPUS_PATH, DEFAULT_INDEX_PATH, DEFAULT_META_PATH, DEFAULT_MODEL_NAME, include_user_index=True)
         st.success("索引已重建。")
         st.json(meta)
+        st.session_state["academic_evolution_notice"] = "embedding 索引已重建，accepted 用户资料现在会参与 RAG 检索。"
         st.cache_data.clear()
+        st.rerun()
 
 
 def page_database(problem: str):
